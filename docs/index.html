@@ -23,11 +23,17 @@
 <li data-pt="O que está na primeira página do Hacker News?">What is on the Hacker News front page?</li>
 </ul>
 
+<h2 data-pt="Pesquisar no catálogo">Search the catalog</h2>
+<input id="query" type="search" placeholder="Skills, agents, plugins, MCP..." data-pt-hint="Habilidades, agentes, plugins, MCP...">
+<p id="status" class="note"></p>
+<div id="results"></div>
+
 <h2 data-pt="Ligar ao Claude">Connect it to Claude</h2>
 <p data-pt="Precisa do Python 3.10 ou mais novo. Baixe, descompacte e rode, trocando o caminho:">You need Python 3.10 or newer. Download, unzip and run, changing the path:</p>
 <pre>claude mcp add hubpro -- python C:\HUBPro\run.py</pre>
 <p class="note" data-pt="Habilidade de terceiro só carrega depois do seu ok, com o risco à mostra. Verde não é garantia de segurança.">A third-party skill loads only after your approval, with the risk shown. Green is not a safety guarantee.</p>
 </main>
 <script src="lang.js"></script>
+<script src="search.js"></script>
 </body>
 </html>
