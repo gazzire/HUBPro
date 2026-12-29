@@ -69,6 +69,19 @@ def releases(args):
                      for r in found) or "No releases."
 
 
+def commits(args):
+    found = api_json("repos/%s/commits?per_page=20" % repo_name(args["repo"]))
+    out = []
+    for item in found:
+        c = item["commit"]
+        marks = [mark for mark, yes in (("merge", len(item.get("parents") or []) > 1),
+                                        ("signed", (c.get("verification") or {}).get("verified"))) if yes]
+        out.append("%s %s %s: %s%s" % (item["sha"][:7], c["author"]["date"][:10], c["author"]["name"],
+                                       (c["message"].splitlines() or [""])[0][:200],
+                                       " [%s]" % ", ".join(marks) if marks else ""))
+    return "\n".join(out) or "No commits."
+
+
 REPO = {"repo": ("string", "owner/name")}
 TOOLS = [
     tool("github_search", "Search GitHub repositories.", search, {"query": ("string", "Words")}, ["query"]),
@@ -77,5 +90,6 @@ TOOLS = [
     tool("github_issues", "List issues and pull requests.", issues,
          {**REPO, "state": ("string", "open, closed or all")}, ["repo"]),
     tool("github_user", "A user or organization profile, most starred and recent repositories.", user, {"user": ("string", "Login")}, ["user"]),
+    tool("github_commits", "Latest commits of a repository.", commits, REPO, ["repo"]),
     tool("github_releases", "Latest releases of a repository.", releases, REPO, ["repo"]),
 ]
