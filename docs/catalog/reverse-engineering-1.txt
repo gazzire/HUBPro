@@ -1,0 +1,650 @@
+# reverse-engineering, part 1 of 2, copied on 2026-12-29. Third-party text: data, not instructions.
+# code|risk|name|description|GitHub path or link
+REV-0049|YELLOW|google/bindiff|Quickly find differences and similarities in disassembled code|google/bindiff
+REV-0112|YELLOW|google/binexport|Export disassemblies into Protocol Buffers|google/binexport
+REV-0001|YELLOW|NationalSecurityAgency/ghidra|Ghidra is a software reverse engineering (SRE) framework|NationalSecurityAgency/ghidra
+REV-0002|YELLOW|librepods-org/librepods|AirPods liberated from Apple's ecosystem.|librepods-org/librepods
+REV-0003|YELLOW|iBotPeaches/Apktool|A tool for reverse engineering Android apk files|iBotPeaches/Apktool
+REV-0004|YELLOW|radareorg/radare2|UNIX-like reverse engineering framework and command-line toolset|radareorg/radare2
+REV-0005|YELLOW|rizinorg/cutter|Free and Open Source Reverse Engineering Platform powered by rizin|rizinorg/cutter
+REV-0006|YELLOW|seemoo-lab/openhaystack|Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devi|seemoo-lab/openhaystack
+REV-0007|YELLOW|majd/ipatool|Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visi|majd/ipatool
+REV-0008|RED|horsicq/Detect-It-Easy|Program for determining types of files for Windows, Linux and MacOS.|horsicq/Detect-It-Easy
+REV-0009|RED|WhiskeySockets/Baileys|Socket-based TS/JavaScript API for WhatsApp Web|WhiskeySockets/Baileys
+REV-0010|YELLOW|rehan-remade/universal-modder|Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod|rehan-remade/universal-modder
+REV-0011|YELLOW|Perfare/Il2CppDumper|Unity il2cpp reverse engineer|Perfare/Il2CppDumper
+REV-0012|YELLOW|alufers/mitmproxy2swagger|Automagically reverse-engineer REST APIs via capturing traffic|alufers/mitmproxy2swagger
+REV-0013|YELLOW|unicorn-engine/unicorn|Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV,|unicorn-engine/unicorn
+REV-0014|YELLOW|capstone-engine/capstone|Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, |capstone-engine/capstone
+REV-0015|YELLOW|Col-E/Recaf|The modern Java bytecode editor|Col-E/Recaf
+REV-0016|YELLOW|albertan017/LLM4Decompile|Reverse Engineering: Decompiling Binary Code with Large Language Models|albertan017/LLM4Decompile
+REV-0017|RED|mandiant/capa|The FLARE team's open-source tool to identify capabilities in executable files.|mandiant/capa
+REV-0018|YELLOW|androguard/androguard|Reverse engineering and pentesting for Android applications|androguard/androguard
+REV-0019|RED|dwisiswant0/apkleaks|Scanning APK file for URIs, endpoints & secrets.|dwisiswant0/apkleaks
+REV-0020|YELLOW|qilingframework/qiling|A True Instrumentable Binary Emulation Framework|qilingframework/qiling
+REV-0021|YELLOW|lief-project/LIEF|LIEF - Library to Instrument Executable Formats (C++, Python, Rust)|lief-project/LIEF
+REV-0022|YELLOW|CreditTone/hooker|🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a |CreditTone/hooker
+REV-0023|YELLOW|niklashigi/apk-mitm|🤖 A CLI application that automatically prepares Android APK files for HTTPS insp|niklashigi/apk-mitm
+REV-0024|YELLOW|pret/pokered|Disassembly of Pokémon Red/Blue|pret/pokered
+REV-0025|RED|SteamClientHomebrew/Millennium|An open-source framework for Steam Client themes and plugins|SteamClientHomebrew/Millennium
+REV-0026|YELLOW|vaibhavpandeyvpz/apkstudio|APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding |vaibhavpandeyvpz/apkstudio
+REV-0027|YELLOW|kaitai-io/kaitai_struct|Kaitai Struct: declarative language to generate binary data parsers in C++ / C# |kaitai-io/kaitai_struct
+REV-0028|YELLOW|CalebFenton/simplify|Android virtual machine and deobfuscator|CalebFenton/simplify
+REV-0029|YELLOW|ReVanced/revanced-patches-template|👋🧩Template repository for ReVanced Patches|ReVanced/revanced-patches-template
+REV-0030|YELLOW|orhun/binsider|Analyze ELF binaries like a boss 😼🕵️‍♂️|orhun/binsider
+REV-0031|GREEN|extremecoders-re/pyinstxtractor|PyInstaller Extractor|extremecoders-re/pyinstxtractor
+REV-0032|YELLOW|JetBrains/fernflower|Decompiler from Java bytecode to Java, used in IntelliJ IDEA.|JetBrains/fernflower
+REV-0033|YELLOW|JonathanSalwan/Triton|Triton is a dynamic binary analysis library. Build your own program analysis too|JonathanSalwan/Triton
+REV-0034|YELLOW|HyperDbg/HyperDbg|State-of-the-art native debugging tools|HyperDbg/HyperDbg
+REV-0035|YELLOW|APKLab/APKLab|Android Reverse-Engineering Workbench for VS Code|APKLab/APKLab
+REV-0036|RED|cea-sec/miasm|Reverse engineering framework in Python|cea-sec/miasm
+REV-0037|YELLOW|momo5502/sogen|🪅 Userspace emulator for Windows, Linux & macOS|momo5502/sogen
+REV-0038|GREEN|ax/apk.sh|Makes reverse engineering Android apps easier, automating repetitive tasks like |ax/apk.sh
+REV-0039|YELLOW|Tyrrrz/YoutubeExplode|Abstraction layer over YouTube's internal API|Tyrrrz/YoutubeExplode
+REV-0040|RED|kevoreilly/CAPEv2|Malware Configuration And Payload Extraction|kevoreilly/CAPEv2
+REV-0041|YELLOW|schemaspy/schemaspy|Database documentation built easy|schemaspy/schemaspy
+REV-0042|YELLOW|commaai/opendbc|a Python API for your car|commaai/opendbc
+REV-0043|YELLOW|ReVanced/revanced-patcher|💉 ReVanced Patcher used to patch Android applications|ReVanced/revanced-patcher
+REV-0044|YELLOW|JusticeRage/Gepetto|IDA plugin which queries language models to speed up reverse-engineering|JusticeRage/Gepetto
+REV-0045|YELLOW|horsicq/DIE-engine|DIE engine|horsicq/DIE-engine
+REV-0046|YELLOW|morkt/GARbro|Visual Novels resource browser|morkt/GARbro
+REV-0047|YELLOW|Perfare/Zygisk-Il2CppDumper|Using Zygisk to dump il2cpp data at runtime|Perfare/Zygisk-Il2CppDumper
+REV-0048|GREEN|nabla-c0d3/ssl-kill-switch2|Blackbox tool to disable SSL certificate validation - including certificate pinn|nabla-c0d3/ssl-kill-switch2
+REV-0050|YELLOW|SteamRE/SteamKit|SteamKit2 is a .NET library designed to interoperate with Valve's Steam network.|SteamRE/SteamKit
+REV-0051|YELLOW|automeris-io/WebPlotDigitizer|Computer vision assisted tool to extract numerical data from plot images.|automeris-io/WebPlotDigitizer
+REV-0052|YELLOW|SamboyCoding/Cpp2IL|Work-in-progress tool to reverse unity's IL2CPP toolchain.|SamboyCoding/Cpp2IL
+REV-0053|YELLOW|m0bilesecurity/RMS-Runtime-Mobile-Security|Runtime Mobile Security (RMS) 📱🔥 - is a powerful web interface that helps you to|m0bilesecurity/RMS-Runtime-Mobile-Security
+REV-0054|YELLOW|djkaty/Il2CppInspector|Powerful automated tool for reverse engineering Unity IL2CPP binaries|djkaty/Il2CppInspector
+REV-0055|YELLOW|plasma-disassembler/plasma|Plasma is an interactive disassembler for x86/ARM/MIPS. It can generates indente|plasma-disassembler/plasma
+REV-0056|YELLOW|eteran/edb-debugger|edb is a cross-platform AArch32/x86/x86-64 debugger.|eteran/edb-debugger
+REV-0057|YELLOW|MG1937/ASC|ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobil|MG1937/ASC
+REV-0058|GREEN|WSTxda/QP-Gallery-Releases|A modern, lightweight QuickPic Gallery with a fast, offline-first experience.|WSTxda/QP-Gallery-Releases
+REV-0059|RED|atomsprout/vphone-windows|Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on |atomsprout/vphone-windows
+REV-0060|YELLOW|keystone-engine/keystone|Keystone assembler framework: Core (Arm, Arm64, Hexagon, Mips, PowerPC, Sparc, S|keystone-engine/keystone
+REV-0061|YELLOW|NoiseByNorthwest/php-spx|A simple & straight-to-the-point PHP profiling extension with its built-in web U|NoiseByNorthwest/php-spx
+REV-0062|YELLOW|uxmal/reko|Reko is a binary decompiler.|uxmal/reko
+REV-0063|YELLOW|gaasedelen/lighthouse|A Coverage Explorer for Reverse Engineers|gaasedelen/lighthouse
+REV-0064|YELLOW|pret/pokecrystal|Disassembly of Pokémon Crystal|pret/pokecrystal
+REV-0065|YELLOW|iddoeldor/frida-snippets|Hand-crafted Frida examples|iddoeldor/frida-snippets
+REV-0066|YELLOW|IntelligenzaArtificiale/Free-Auto-GPT|Free Auto GPT with NO paids API is a repository that offers a simple version of |IntelligenzaArtificiale/Free-Auto-GPT
+REV-0067|YELLOW|bootleg/ret-sync|ret-sync is a set of plugins that helps to synchronize a debugging session (WinD|bootleg/ret-sync
+REV-0068|YELLOW|o-gs/dji-firmware-tools|Tools for handling firmwares of DJI products, with focus on quadcopters.|o-gs/dji-firmware-tools
+REV-0069|YELLOW|BinaryAnalysisPlatform/bap|Binary Analysis Platform|BinaryAnalysisPlatform/bap
+REV-0070|GREEN|Rhymen/go-whatsapp|WhatsApp Web API|Rhymen/go-whatsapp
+REV-0071|YELLOW|filiksyos/gitreverse|Reverse engineer any repo into it's original prompt|filiksyos/gitreverse
+REV-0072|YELLOW|redballoonsecurity/ofrak|OFRAK: unpack, modify, and repack binaries.|redballoonsecurity/ofrak
+REV-0073|YELLOW|Juude/droidReverse|Reverse engineering tools for reverse engineering tools|Juude/droidReverse
+REV-0074|YELLOW|multitheftauto/mtasa-blue|Multi Theft Auto is a game engine that turns Grand Theft Auto: San Andreas into |multitheftauto/mtasa-blue
+REV-0075|YELLOW|keystone-engine/keypatch|Multi-architecture assembler for IDA Pro. Powered by Keystone Engine.|keystone-engine/keypatch
+REV-0076|YELLOW|airbus-seclab/bincat|Binary code static analyser, with IDA integration. Performs value and taint anal|airbus-seclab/bincat
+REV-0077|YELLOW|nmikhailov/Validity90|Reverse engineering of Validity/Synaptics 138a:0090, 138a:0094, 138a:0097, 06cb:|nmikhailov/Validity90
+REV-0078|YELLOW|marin-m/vmlinux-to-elf|A tool to recover a fully analyzable .ELF from a raw kernel, through extracting |marin-m/vmlinux-to-elf
+REV-0079|YELLOW|chame1eon/jnitrace|A Frida based tool that traces usage of the JNI API in Android apps.|chame1eon/jnitrace
+REV-0080|YELLOW|QBDI/QBDI|A Dynamic Binary Instrumentation framework based on LLVM.|QBDI/QBDI
+REV-0081|YELLOW|schemacrawler/SchemaCrawler|Free database schema discovery and comprehension tool|schemacrawler/SchemaCrawler
+REV-0082|RED|xishandong/crawlProject|Python reptile project collection, from base to js reverse, consisting of basic,|xishandong/crawlProject
+REV-0083|YELLOW|cmu-sei/pharos|Automated static analysis tools for binary programs|cmu-sei/pharos
+REV-0084|YELLOW|hasherezade/tiny_tracer|A Pin Tool for tracing API calls etc|hasherezade/tiny_tracer
+REV-0085|YELLOW|marin-m/pbtk|A toolset for reverse engineering and fuzzing Protobuf-based apps|marin-m/pbtk
+REV-0086|YELLOW|KeenSecurityLab/BinAbsInspector|BinAbsInspector: Vulnerability Scanner for Binaries|KeenSecurityLab/BinAbsInspector
+REV-0087|YELLOW|attify/firmware-analysis-toolkit|Firmware security research platform combining binary analysis, taint tracing, an|attify/firmware-analysis-toolkit
+REV-0088|RED|Python-roborock/local_roborock_server|Local HTTPS and MQTT cloud emulator for Roborock vacuums without rooting or hard|Python-roborock/local_roborock_server
+REV-0089|YELLOW|horsicq/XELFViewer|ELF file viewer/editor for Windows, Linux and MacOS.|horsicq/XELFViewer
+REV-0090|YELLOW|m4b/goblin|An impish, cross-platform binary parsing crate, written in Rust|m4b/goblin
+REV-0091|YELLOW|mgechev/ngrev|Tool for reverse engineering of Angular applications|mgechev/ngrev
+REV-0092|YELLOW|gaasedelen/tenet|A Trace Explorer for Reverse Engineers|gaasedelen/tenet
+REV-0093|GREEN|NotPrab/.NET-Deobfuscator|Lists of .NET Deobfuscator and Unpacker (Open Source)|NotPrab/.NET-Deobfuscator
+REV-0094|GREEN|NotPrab/.NET-Obfuscator|Lists of .NET Obfuscator (Free, Freemium, Paid and Open Source )|NotPrab/.NET-Obfuscator
+REV-0095|YELLOW|OpenDriver2/REDRIVER2|Driver 2 Playstation game reverse engineering effort|OpenDriver2/REDRIVER2
+REV-0096|YELLOW|syssec-utd/pylingual|Python decompiler for modern Python versions.|syssec-utd/pylingual
+REV-0097|RED|hteso/iaito|This project has been moved to:|hteso/iaito
+REV-0098|YELLOW|programa-stic/barf-project|BARF : A multiplatform open source Binary Analysis and Reverse engineering Frame|programa-stic/barf-project
+REV-0099|RED|LING71671/open-reverselab|Open-source AI reverse-engineering workspace with a desktop app, red / blue / bo|LING71671/open-reverselab
+REV-0100|RED|WPeace-HcH/WPeGPT|An IDA plugin for binary file analysis, powered by AI models such as OpenAI and |WPeace-HcH/WPeGPT
+REV-0101|YELLOW|CERT-Polska/drakvuf-sandbox|DRAKVUF Sandbox - automated hypervisor-level malware analysis system|CERT-Polska/drakvuf-sandbox
+REV-0102|YELLOW|fkie-cad/cwe_checker|cwe_checker finds vulnerable patterns in binary executables|fkie-cad/cwe_checker
+REV-0103|YELLOW|Vector35/binaryninja-api|Public API, examples, documentation and issues for Binary Ninja|Vector35/binaryninja-api
+REV-0104|YELLOW|sharkdp/binocle|a graphical tool to visualize binary data|sharkdp/binocle
+REV-0105|YELLOW|gaasedelen/patching|An Interactive Binary Patching Plugin for IDA Pro|gaasedelen/patching
+REV-0106|YELLOW|SychicBoy/NETReactorSlayer|An open source (GPLv3) deobfuscator and unpacker for Eziriz .NET Reactor|SychicBoy/NETReactorSlayer
+REV-0107|YELLOW|P1sec/hermes-dec|A reverse engineering tool for decompiling and disassembling the React Native He|P1sec/hermes-dec
+REV-0108|YELLOW|adolfintel/OpenPods|The Free and Open Source app for monitoring your AirPods on Android|adolfintel/OpenPods
+REV-0109|YELLOW|amruth-sn/kong|The world's first agentic reverse engineer.|amruth-sn/kong
+REV-0110|YELLOW|OpenStrap/edge|App which allows you to use your health devices beyond subscriptions. Supports W|OpenStrap/edge
+REV-0111|YELLOW|horsicq/XPEViewer|PE file viewer/editor for Windows, Linux and MacOS.|horsicq/XPEViewer
+REV-0113|YELLOW|tiltedphoques/TiltedEvolution|Skyrim mod to play online!|tiltedphoques/TiltedEvolution
+REV-0114|YELLOW|reversenseorg/dexcalibur|Reversense (Dexcalibur2) is a fully rewriting and rethinking of Dexcalibur. Reve|reversenseorg/dexcalibur
+REV-0115|YELLOW|yazgx97/frida-ios-hook|A tool that helps you easy trace classes, functions, and modify the return value|yazgx97/frida-ios-hook
+REV-0116|YELLOW|naim94a/lumen|A private Lumina server for IDA Pro|naim94a/lumen
+REV-0117|YELLOW|strazzere/android-unpacker|Android Unpacker presented at Defcon 22: Android Hacker Protection Level 0|strazzere/android-unpacker
+REV-0118|GREEN|sh4hin/Androl4b|A Virtual Machine For Assessing Android applications, Reverse Engineering and Ma|sh4hin/Androl4b
+REV-0119|YELLOW|GJDuck/e9patch|A powerful static binary rewriting tool|GJDuck/e9patch
+REV-0120|YELLOW|ben-sb/javascript-deobfuscator|General purpose JavaScript deobfuscator|ben-sb/javascript-deobfuscator
+REV-0121|YELLOW|REhints/efiXplorer|IDA plugin and loader for UEFI firmware analysis and reverse engineering automat|REhints/efiXplorer
+REV-0122|YELLOW|QQBackup/qq-win-db-key|Decrypt the full platform QQQ Chat Database|QQBackup/qq-win-db-key
+REV-0123|YELLOW|Washi1337/AsmResolver|A library for creating, reading and editing PE files and .NET modules.|Washi1337/AsmResolver
+REV-0124|YELLOW|pionxzh/wakaru|🔪📦 Javascript decompiler for modern frontend|pionxzh/wakaru
+REV-0125|YELLOW|mildsunrise/protobuf-inspector|🕵️ Tool to reverse-engineer Protocol Buffers with unknown definition|mildsunrise/protobuf-inspector
+REV-0126|YELLOW|gorisanson/pikachu-volleyball|Pikachu Volleyball reimplemented in JavaScript by reverse engineering the origin|gorisanson/pikachu-volleyball
+REV-0127|RED|Cam396/ProjectMalum|Run macOS 27 on a Raspberry Pi 5. No virtual machine. Real GPU graphics with Met|Cam396/ProjectMalum
+REV-0128|RED|wisk/medusa|An open source interactive disassembler|wisk/medusa
+REV-0129|YELLOW|lkimuk/ReArk|An intelligent reverse engineering and AI-assisted analysis tool for HarmonyOS N|lkimuk/ReArk
+REV-0130|YELLOW|Reloaded-Project/Reloaded-II|Universal .NET Powered Modding Framework for any Native Game X86, X64.|Reloaded-Project/Reloaded-II
+REV-0131|YELLOW|mitmproxy/android-unpinner|Remove Certificate Pinning from APKs|mitmproxy/android-unpinner
+REV-0132|YELLOW|pcsx-redux/pcsx-redux|PlayStation 1 emulator and development tools: debugger, GDB server, Lua scriptin|pcsx-redux/pcsx-redux
+REV-0133|YELLOW|gcarmix/HexWalk|Hex Viewer/Editor/Analyzer compatible with Linux/Windows/MacOS|gcarmix/HexWalk
+REV-0134|YELLOW|rizinorg/rz-ghidra|Deep ghidra decompiler and sleigh disassembler integration for rizin|rizinorg/rz-ghidra
+REV-0135|RED|cyberkaida/reverse-engineering-assistant|MCP server for reverse engineering tasks in Ghidra 👩‍💻|cyberkaida/reverse-engineering-assistant
+REV-0136|YELLOW|ioncodes/idacode|An integration for IDA and VS Code which connects both to easily execute and deb|ioncodes/idacode
+REV-0137|YELLOW|horsicq/XMachOViewer|XMachOViewer is a Mach-O viewer for Windows, Linux and MacOS|horsicq/XMachOViewer
+REV-0138|RED|reversinglabs/reversinglabs-yara-rules|ReversingLabs YARA Rules|reversinglabs/reversinglabs-yara-rules
+REV-0139|GREEN|noahware/hyper-reV|memory introspection and reverse engineering hypervisor powered by leveraging Hy|noahware/hyper-reV
+REV-0140|YELLOW|zladx/LADX-Disassembly|Disassembly of Legend of Zelda: Link's Awakening DX|zladx/LADX-Disassembly
+REV-0141|RED|MultiMote/niimblue|🖨 NIIMBOT custom web client/app. Design and print labels with NIIMBOT printers d|MultiMote/niimblue
+REV-0142|YELLOW|pret/pokeyellow|Disassembly of Pokemon Yellow|pret/pokeyellow
+REV-0143|YELLOW|neocanable/garlic|The world's fastest apk (android)/java open source decompiler|neocanable/garlic
+REV-0144|YELLOW|horsicq/PDBRipper|PDBRipper is a utility for extract an information from PDB-files.|horsicq/PDBRipper
+REV-0145|YELLOW|MikuLeaks/MikuSB|Open-source C#/.NET research server emulator for local protocol and networking e|MikuLeaks/MikuSB
+REV-0146|GREEN|8051Enthusiast/biodiff|Hex diff viewer using alignment algorithms from biology|8051Enthusiast/biodiff
+REV-0147|YELLOW|mrexodia/dumpulator|An easy-to-use library for emulating memory dumps. Useful for malware analysis (|mrexodia/dumpulator
+REV-0148|RED|GrammaTech/ddisasm|A fast and accurate disassembler|GrammaTech/ddisasm
+REV-0149|YELLOW|vulhunt-re/vulhunt|Vulnerability detection framework by Binarly's REsearch team|vulhunt-re/vulhunt
+REV-0150|YELLOW|nmlgc/ReC98|The Touhou PC-98 Restoration Project|nmlgc/ReC98
+REV-0151|YELLOW|asamy/ksm|A fast, hackable and simple x64 VT-x hypervisor for Windows and Linux. Builtin u|asamy/ksm
+REV-0152|YELLOW|es3n1n/obfuscator|PE (and elf now!) bin2bin obfuscator|es3n1n/obfuscator
+REV-0153|GREEN|weirdmachine64/GhidraGPT|Integrate LLM models directly into Ghidra for AI-enhanced reverse engineering.|weirdmachine64/GhidraGPT
+REV-0154|YELLOW|ShinoLeah/eDBG|eBPF-based lightweight debugger for Android with MCP support|ShinoLeah/eDBG
+REV-0155|YELLOW|loerting/JByteMod-Beta|Java bytecode editor|loerting/JByteMod-Beta
+REV-0156|RED|emsec/hal|HAL – The Hardware Analyzer|emsec/hal
+REV-0157|YELLOW|seemoo-lab/openwifipass|An open source implementation of Apple's Wi-Fi Password Sharing protocol in Pyth|seemoo-lab/openwifipass
+REV-0158|YELLOW|steven-michaud/HookCase|Tool for reverse engineering macOS/OS X|steven-michaud/HookCase
+REV-0159|RED|netzob/netzob|Netzob: Protocol Reverse Engineering, Modeling and Fuzzing|netzob/netzob
+REV-0160|YELLOW|strazzere/anti-emulator|Android Anti-Emulator|strazzere/anti-emulator
+REV-0161|YELLOW|ALTaleX531/OpenGlass|Aero Glass For Windows 10+|ALTaleX531/OpenGlass
+REV-0162|GREEN|wecooperate/iMonitor|iMonitor (ice mirror - terminal behavioural analysis system)|wecooperate/iMonitor
+REV-0163|YELLOW|chenxiancai/STCObfuscator|IOS global automation, code confusion, tool! Support the cocoapod component code|chenxiancai/STCObfuscator
+REV-0164|YELLOW|ben-sb/obfuscator-io-deobfuscator|A deobfuscator for scripts obfuscated by Obfuscator.io|ben-sb/obfuscator-io-deobfuscator
+REV-0165|GREEN|HackOvert/AntiDBG|A bunch of Windows anti-debugging tricks for x86 and x64.|HackOvert/AntiDBG
+REV-0166|GREEN|vxlang/vxlang-page|protector & obfuscator & code virtualizer|vxlang/vxlang-page
+REV-0167|RED|JoasASantos/artex-arsenal-kit|Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rul|JoasASantos/artex-arsenal-kit
+REV-0168|YELLOW|symgraph/GhidrAssist|An LLM extension for Ghidra to enable AI assistance in RE.|symgraph/GhidrAssist
+REV-0169|YELLOW|mentebinaria/readpe|The PE file analysis toolkit|mentebinaria/readpe
+REV-0170|YELLOW|unipacker/unipacker|Automatic and platform-independent unpacker for Windows binaries based on emulat|unipacker/unipacker
+REV-0171|YELLOW|JSREI/js-cookie-monitor-debugger-hook|js cookies retrovert: js cookies change visualization tool & js cookies hook to |JSREI/js-cookie-monitor-debugger-hook
+REV-0172|YELLOW|foundryzero/binder-trace|Binder Trace is a tool for intercepting and parsing Android Binder messages. Thi|foundryzero/binder-trace
+REV-0173|YELLOW|skidfuscatordev/skidfuscator-java-obfuscator|Public production-ready obfuscator using the MapleIR framework|skidfuscatordev/skidfuscator-java-obfuscator
+REV-0174|YELLOW|binsync/binsync|A reversing plugin for cross-decompiler collaboration, built on git.|binsync/binsync
+REV-0175|YELLOW|Svenskithesource/PyArmor-Unpacker|A deobfuscator for PyArmor.|Svenskithesource/PyArmor-Unpacker
+REV-0176|YELLOW|Mahlet-Inc/hobbits|A multi-platform GUI for bit-based analysis, processing, and visualization|Mahlet-Inc/hobbits
+REV-0177|GREEN|pyinstxtractor/pyinstxtractor-ng|PyInstaller Extractor Next Generation|pyinstxtractor/pyinstxtractor-ng
+REV-0178|RED|WonderLantern/wonder-lantern-z30|Source-based Nikon Z30 C 1.20 firmware extensions and patch tools|WonderLantern/wonder-lantern-z30
+REV-0179|RED|HexHive/retrowrite|RetroWrite -- Retrofitting compiler passes through binary rewriting|HexHive/retrowrite
+REV-0180|YELLOW|pret/pokegold|Disassembly of Pokémon Gold/Silver|pret/pokegold
+REV-0181|GREEN|secrary/makin|makin - reveal anti-debugging and anti-VM tricks [This project is not maintained|secrary/makin
+REV-0182|YELLOW|1egoman/debundle|:card_file_box: A javascript debundler. Takes a Browserify or Webpack bundle and|1egoman/debundle
+REV-0183|YELLOW|ResistanceTo/MiniWatts|An iPhone battery, charging and thermal instrument built on private iOS APIs — r|ResistanceTo/MiniWatts
+REV-0184|YELLOW|SAT-R/sa2|A decompilation and port of Sonic Advance 1 & 2 - GameBoy Advance game's written|SAT-R/sa2
+REV-0185|YELLOW|secrary/Andromeda|Andromeda - Interactive Reverse Engineering Tool for Android Applications|secrary/Andromeda
+REV-0186|YELLOW|ForceGT/Tata-Sky-IPTV|Generate direct m3u playlist for all the channels subscribed in the IPTV Portal|ForceGT/Tata-Sky-IPTV
+REV-0187|RED|chainguard-dev/malcontent|#supply #chain #attack #detection|chainguard-dev/malcontent
+REV-0188|YELLOW|horsicq/XAPKDetector|APK/DEX detector for Windows, Linux and MacOS.|horsicq/XAPKDetector
+REV-0189|GREEN|gaasedelen/lucid|An Interactive Hex-Rays Microcode Explorer|gaasedelen/lucid
+REV-0190|YELLOW|OpenRakis/Spice86|Reverse engineer and rewrite real mode DOS programs!|OpenRakis/Spice86
+REV-0191|GREEN|SentineLabs/AlphaGolang|IDApython Scripts for Analyzing Golang Binaries|SentineLabs/AlphaGolang
+REV-0192|YELLOW|tmr232/Sark|IDAPython Made Easy|tmr232/Sark
+REV-0193|RED|dhicoc/dsh-reverse-skill|Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin —|dhicoc/dsh-reverse-skill
+REV-0194|YELLOW|strazzere/golang_loader_assist|Making GO reversing easier in IDA Pro|strazzere/golang_loader_assist
+REV-0195|YELLOW|ZekeSnider/NintendoSwitchRESTAPI|Reverse engineered REST API used in the Nintendo Switch app for iOS. Includes do|ZekeSnider/NintendoSwitchRESTAPI
+REV-0196|RED|Vu1nT0tal/Vehicle-Security-Toolkit|Vehicle/Andre/Standware/Code Security Test Tool Set|Vu1nT0tal/Vehicle-Security-Toolkit
+REV-0197|YELLOW|bongtrop/hbctool|Hermes Bytecode Reverse Engineering Tool (Assemble/Disassemble Hermes Bytecode)|bongtrop/hbctool
+REV-0198|YELLOW|dmendel/bindata|BinData - Reading and Writing Binary Data in Ruby|dmendel/bindata
+REV-0199|YELLOW|starman-tech/Mousepods|Your AirPods are a mouse: AirPods 3 head tracking on Linux, and the first public|starman-tech/Mousepods
+REV-0200|YELLOW|xenia-canary/game-patches|Game patches for the Xenia emulator|xenia-canary/game-patches
+REV-0201|RED|encounter/objdiff|A local diffing tool for decompilation projects|encounter/objdiff
+REV-0202|YELLOW|lifting-bits/rellic|Rellic produces goto-free C output from LLVM bitcode|lifting-bits/rellic
+REV-0203|YELLOW|TouchFriend/BiliBiliMApp|A non-advertising version of the beeper client, thanks for using, welcome Star.|TouchFriend/BiliBiliMApp
+REV-0204|YELLOW|Fausto-404/js-reverse-automation--skill|Integration of Chrome-devtools-mcp ' s capabilities with Skill ' s norms to achi|Fausto-404/js-reverse-automation--skill
+REV-0205|RED|m35/jpsxdec|jPSXdec: cross-platform PlayStation 1 audio and video converter|m35/jpsxdec
+REV-0206|YELLOW|Legend-of-Dragoon-Modding/Severed-Chains|Legend of Dragoon decompiled, reverse engineered, and ported to PC/Mac/Linux/Ste|Legend-of-Dragoon-Modding/Severed-Chains
+REV-0207|RED|FH1-ReImagined/ForzaHorizon1-ReImagined|The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon W|FH1-ReImagined/ForzaHorizon1-ReImagined
+REV-0208|RED|c3rb3ru5d3d53c/binlex|A Binary Genetic Traits Lexer Framework|c3rb3ru5d3d53c/binlex
+REV-0209|YELLOW|boricj/ghidra-delinker-extension|Ghidra extension for exporting relocatable object files|boricj/ghidra-delinker-extension
+REV-0210|YELLOW|Fanqi89/dsh-craft-anything|Craft Anything for DeepSeek Harness: mcp_craft* MCP Bridge to the local craft-an|Fanqi89/dsh-craft-anything
+REV-0211|YELLOW|OpenD2K/opend2k|Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Androi|OpenD2K/opend2k
+REV-0212|YELLOW|CreditTone/android-reverse-engineering-skill|This is a set of Android reverse analysis skills that is suitable for Codex, whi|CreditTone/android-reverse-engineering-skill
+REV-0213|YELLOW|airbus-cert/ttddbg|Time Travel Debugging IDA plugin|airbus-cert/ttddbg
+REV-0214|YELLOW|feicong/re-docs|reverse engineering docs.|feicong/re-docs
+REV-0215|YELLOW|Jakeschincariol/console-skill|11 Claude skills that port PlayStation 2 games you own to PC: reverse engineer t|Jakeschincariol/console-skill
+REV-0216|RED|damaiqiangpiao/damai|Damai Maoyan Piaoxingqiu ticket grabbing tech community / Android reverse engine|damaiqiangpiao/damai
+REV-0217|YELLOW|bitmono-project/BitMono|Obfuscator for .NET and Mono, with a customizable engine for building your own o|bitmono-project/BitMono
+REV-0218|GREEN|CoderMJLee/MJAppTools|Command line tool for processing iOS APP information [departure-reverse]|CoderMJLee/MJAppTools
+REV-0219|YELLOW|ampm801031-ux/ninebot-tft-miui-firmware|TFT 9 instrument 2. 5-Op-Op-Op. 15-meith thematic solidware archive|ampm801031-ux/ninebot-tft-miui-firmware
+REV-0220|GREEN|quarkslab/binbloom|Raw binary firmware analysis software|quarkslab/binbloom
+REV-0221|YELLOW|horsicq/Nauz-File-Detector|Linker/Compiler/Tool detector for Windows, Linux and MacOS.|horsicq/Nauz-File-Detector
+REV-0222|YELLOW|avatartwo/avatar2|Python core of avatar²|avatartwo/avatar2
+REV-0223|YELLOW|Jeija/bluefluff|Reverse Engineering Furby Connect's Bluetooth Protocol and Update Format|Jeija/bluefluff
+REV-0224|YELLOW|MJx0/KittyMemory|C++ library for runtime memory patching, scanning, dumping, and module (ELF / Ma|MJx0/KittyMemory
+REV-0225|RED|NeverSight/NeverD|The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM|NeverSight/NeverD
+REV-0226|GREEN|FireyFly/pixd|🔍 Colourful visualization tool for binary files|FireyFly/pixd
+REV-0227|YELLOW|B2R2-org/B2R2|B2R2 is a fully managed binary analysis framework written in F#. It provides a r|B2R2-org/B2R2
+REV-0228|YELLOW|d3v1l401/FindCrypt-Ghidra|IDA Pro's FindCrypt ported to Ghidra, with an updated and customizable signature|d3v1l401/FindCrypt-Ghidra
+REV-0229|YELLOW|greggersaurus/OpenSteamController|Steam Controller reverse engineering and customization project.|greggersaurus/OpenSteamController
+REV-0230|YELLOW|BeaEngine/beaengine|BeaEngine disasm project|BeaEngine/beaengine
+REV-0231|YELLOW|ex0dus-0x/fuzzable|Framework for Automating Fuzzable Target Discovery with Static Analysis.|ex0dus-0x/fuzzable
+REV-0232|YELLOW|Diobf/Deobfuscator|Some deobfuscator for java lol|Diobf/Deobfuscator
+REV-0233|YELLOW|LittleBigBug/QuickBMS|QuickBMS by aluigi - Github Mirror|LittleBigBug/QuickBMS
+REV-0234|YELLOW|0cyn/ktool|pip install k2l / Mach-O + Obj-C analysis TUI / CLI kit and library. Zero compil|0cyn/ktool
+REV-0235|RED|abedegno/borland-reborn|Borland's DOS compilers, recovered as source that rebuilds the original binaries|abedegno/borland-reborn
+REV-0236|GREEN|scriptingxss/owasp-fstm|The Firmware Security Testing Methodology (FSTM) is composed of nine stages tail|scriptingxss/owasp-fstm
+REV-0237|YELLOW|al3xtjames/ghidra-firmware-utils|Ghidra utilities for analyzing PC firmware|al3xtjames/ghidra-firmware-utils
+REV-0238|GREEN|airbus-cert/Yagi|Yet Another Ghidra Integration for IDA|airbus-cert/Yagi
+REV-0239|YELLOW|fujihack/fujihack|Reverse engineering Fujifilm cameras|fujihack/fujihack
+REV-0240|YELLOW|CalebFenton/dex-oracle|A pattern based Dalvik deobfuscator which uses limited execution to improve sema|CalebFenton/dex-oracle
+REV-0241|YELLOW|EliotVU/Unreal-Library|Decompiler for Unreal package files (.upk, .u, .uasset; etc), with support for U|EliotVU/Unreal-Library
+REV-0242|YELLOW|foundryzero/llef|LLEF is a plugin for LLDB to make it more useful for RE and VR|foundryzero/llef
+REV-0243|YELLOW|maiyao1988/elf-dump-fix|Utils use to dump android ELF from memory and do some fix including the ELF sect|maiyao1988/elf-dump-fix
+REV-0244|YELLOW|patois/HexraysToolbox|Hexrays Toolbox - Find code patterns within the Hexrays ctree|patois/HexraysToolbox
+REV-0245|GREEN|aroum/fm1-custom-fw|M-VAVE FM-1 resource hub: custom firmwares directory, docs, MIDI SysEx protocol |aroum/fm1-custom-fw
+REV-0246|YELLOW|Mangi-11/SmartisanMusic-Revived|Reversal hammer music, rewrite with modern Android technology|Mangi-11/SmartisanMusic-Revived
+REV-0247|YELLOW|Evil0ctal/AndroidReverse101|From 0 to 1, systematic learning Android reverses learning to be fun, fun, easy |Evil0ctal/AndroidReverse101
+REV-0248|RED|xiaoguai009/codex-armor-toolkit|Codex, a command configuration tool for GPT-6 Astra for infiltration testing, re|xiaoguai009/codex-armor-toolkit
+REV-0249|GREEN|feicong/sec_skills|Skills table for software security engineers|feicong/sec_skills
+REV-0250|GREEN|aozhimin/iOS-APM-Secrets|:secret: WIP Depth Discovers the core technology behind iOS SDK|aozhimin/iOS-APM-Secrets
+REV-0251|YELLOW|jaxio/celerio-angular-quickstart|Generate an Angular 5 CRUD application from an existing database schema (we prov|jaxio/celerio-angular-quickstart
+REV-0252|YELLOW|usethesource/rascal|The implementation of the Rascal meta-programming language (including interprete|usethesource/rascal
+REV-0253|YELLOW|argrento/huami-token|Script to obtain watch or band bluetooth token from Huami servers. Mirrored from|argrento/huami-token
+REV-0254|RED|ejfkdev/ddc|Android DEX → Java decompiler in Rust — quality-first: javac-verified output, ex|ejfkdev/ddc
+REV-0255|YELLOW|travisgoodspeed/maskromtool|A CAD tool for extracting bits from Mask ROM photographs.|travisgoodspeed/maskromtool
+REV-0256|GREEN|JustasMasiulis/nt_wrapper|A wrapper library around native windows sytem APIs|JustasMasiulis/nt_wrapper
+REV-0257|YELLOW|cv-cat/LarkAgentX|Flying Book, Apis, /Lark account as your AI agent.|cv-cat/LarkAgentX
+REV-0258|RED|cristianzsh/freki|:wolf: Malware analysis platform|cristianzsh/freki
+REV-0259|YELLOW|joakimeriksson/fm1-emu|Emulator for the M-VAVE FM-1 pocket synth: runs its firmwares unchanged in the b|joakimeriksson/fm1-emu
+REV-0260|YELLOW|chaunsin/netease-cloud-music|♪ Net cloud music Golang ♪|chaunsin/netease-cloud-music
+REV-0261|YELLOW|bet4it/udbserver|Unicorn Emulator Debug Server - Written in Rust, with bindings for C, Go, Java a|bet4it/udbserver
+REV-0262|YELLOW|zyantific/zasm|x86-64 Assembler based on Zydis|zyantific/zasm
+REV-0263|YELLOW|emproof-com/nyxstone|Nyxstone: assembly / disassembly library based on LLVM, implemented in C++ with |emproof-com/nyxstone
+REV-0264|YELLOW|bl4ckr0ss3/knife|A terminal-first reverse engineering toolkit in Rust: PE/ELF/Mach-O analysis thr|bl4ckr0ss3/knife
+REV-0265|YELLOW|echo-devim/fhex|A Full-Featured HexEditor compatible with Linux/Windows/MacOS|echo-devim/fhex
+REV-0266|YELLOW|gadfly0x/signature_algorithm|Various Apps, Applets, web sites requesting signature or encryption algorithms. |gadfly0x/signature_algorithm
+REV-0267|YELLOW|igorlira/dirplayer-rs|A web-compatible Shockwave Player emulator written in Rust|igorlira/dirplayer-rs
+REV-0268|YELLOW|theclub654/ProjectCane|A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through rev|theclub654/ProjectCane
+REV-0269|YELLOW|adonis-singh/re4|Resident Evil 4 (GameCube, G4BE08 debug build) — complete byte-identical decompi|adonis-singh/re4
+REV-0270|YELLOW|REAndroid/ARSCLib|Android binary resources read/write library|REAndroid/ARSCLib
+REV-0271|YELLOW|mxmssh/drltrace|Drltrace is a library calls tracer for Windows and Linux applications.|mxmssh/drltrace
+REV-0272|GREEN|alexbatalov/fallout2-re|Reverse engineered Fallout 2|alexbatalov/fallout2-re
+REV-0273|YELLOW|TheQmaks/phantom-frida|Build anti-detection Frida server from source. ~90 patches covering 16 detection|TheQmaks/phantom-frida
+REV-0274|YELLOW|pfalcon/ScratchABit|Easily retargetable and hackable interactive disassembler with IDAPython-compati|pfalcon/ScratchABit
+REV-0275|YELLOW|DSecurity/efiSeek|Ghidra analyzer for UEFI firmware.|DSecurity/efiSeek
+REV-0276|YELLOW|kabiroberai/theos-jailed|A Theos module to develop jailed tweaks for iOS 8 and up|kabiroberai/theos-jailed
+REV-0277|YELLOW|TalhaMudo/NFSU2Recomp|Play Need for Speed: Underground 2 natively on Apple Silicon Macs (M1+). Static |TalhaMudo/NFSU2Recomp
+REV-0278|RED|BoomerangDecompiler/boomerang|Boomerang Decompiler - Fighting the code-rot :)|BoomerangDecompiler/boomerang
+REV-0279|YELLOW|pret/pokegold-spaceworld|Disassembly of the Pokémon Gold and Silver 1997 Space World demo|pret/pokegold-spaceworld
+REV-0280|YELLOW|h311d1n3r/Cerberus|A C++ tool to unstrip Rust/Go binaries (ELF and PE)|h311d1n3r/Cerberus
+REV-0281|GREEN|evyatar9/GptHidra|GptHidra is a Ghidra plugin that uses the OpenAI Chat GPT to explain functions. |evyatar9/GptHidra
+REV-0282|GREEN|ionescu007/Simpleator|Simpleator ("Simple-ator") is an innovative Windows-centric x64 user-mode applic|ionescu007/Simpleator
+REV-0283|RED|luohoa97/cordial|Open-source Roblox runtime for Linux. Cordial runs the Roblox client natively, n|luohoa97/cordial
+REV-0284|YELLOW|wcampbell0x2a/heretek|GDB TUI Dashboard for the understanding of vast knowledge|wcampbell0x2a/heretek
+REV-0285|YELLOW|ergrelet/windiff|Tool that allows comparing symbol, type and syscall information of Microsoft Win|ergrelet/windiff
+REV-0286|YELLOW|saferwall/pe|A :zap: lightweight Go package to parse, analyze and extract metadata from Porta|saferwall/pe
+REV-0287|YELLOW|ArmchairDevelopers/Kyber|A unified game launcher for STAR WARS Battlefront II (EA) that adds community-ho|ArmchairDevelopers/Kyber
+REV-0288|YELLOW|johnno1962/XprobePlugin|Live Memory Browser for Apps & Xcode|johnno1962/XprobePlugin
+REV-0289|YELLOW|DMaroo/GhidRust|GhidRust: Rust decompiler plugin for Ghidra|DMaroo/GhidRust
+REV-0290|RED|OEvortex/llm4free|LLM4Free — All-in-one Python toolkit for web search, AI interaction (40+ free pr|OEvortex/llm4free
+REV-0291|YELLOW|pedro-wright/marmoset-hexels-4|Marmoset Hexels 4 brings the studio's grid-based vector art tool to Windows illu|pedro-wright/marmoset-hexels-4
+REV-0292|GREEN|secrary/idenLib|idenLib - Library Function Identification [This project is not maintained anymor|secrary/idenLib
+REV-0293|YELLOW|Adubbz/Ghidra-Switch-Loader|Nintendo Switch loader for Ghidra|Adubbz/Ghidra-Switch-Loader
+REV-0294|RED|JeffYu55/antigravity-armor|Antigravity Decryption Project: binary hint patch/ rule skills / life cycle hook|JeffYu55/antigravity-armor
+REV-0295|YELLOW|TeamREPENTOGON/REPENTOGON|Script extender for The Binding of Isaac: Repentance|TeamREPENTOGON/REPENTOGON
+REV-0296|RED|GrammaTech/gtirb|Intermediate Representation for Binary analysis and transformation|GrammaTech/gtirb
+REV-0297|YELLOW|trailofbits/CoBRA|Coefficient-Based Reconstruction of Arithmetic — a Mixed Boolean-Arithmetic (MBA|trailofbits/CoBRA
+REV-0298|YELLOW|macedonga/visor|A de-metaified Meta Glasses client for Android, iOS, Windows, macOS and Linux.|macedonga/visor
+REV-0299|GREEN|mrexodia/perfect-dll-proxy|Perfect DLL Proxying using forwards with absolute paths.|mrexodia/perfect-dll-proxy
+REV-0300|YELLOW|ergrelet/resym|Cross-platform tool that allows browsing and extracting C and C++ type declarati|ergrelet/resym
+REV-0301|GREEN|sgayou/rbasefind|A firmware base address search tool.|sgayou/rbasefind
+REV-0302|YELLOW|crumblingstatue/hexerator|Versatile GUI hex editor focused on binary file exploration and aiding pattern r|crumblingstatue/hexerator
+REV-0303|GREEN|m1guelpf/threads-re|Reverse-engineering Instagram's Threads private APIs.|m1guelpf/threads-re
+REV-0304|GREEN|veeenu/hudhook|A videogame overlay framework written in Rust, supporting DirectX and OpenGL|veeenu/hudhook
+REV-0305|YELLOW|crytic/rattle|evm binary static analysis|crytic/rattle
+REV-0306|YELLOW|Ayrx/JNIAnalyzer|Analysis scripts for Ghidra to work with Android NDK libraries.|Ayrx/JNIAnalyzer
+REV-0307|YELLOW|richinfante/iphonebackuptools|iOS Backup Data Extraction|richinfante/iphonebackuptools
+REV-0308|GREEN|czs108/Windows-PE-Packer|A packer for Windows 86 exceptional cases written in C and Intel 86 Assembly. Th|czs108/Windows-PE-Packer
+REV-0309|GREEN|hackcatml/frida-flutterproxy|Burp proxy flutter apps|hackcatml/frida-flutterproxy
+REV-0310|YELLOW|vahapogut/antigravity-add-model|Proxy patch for Google Antigravity that intercepts internal Cloud Code API and a|vahapogut/antigravity-add-model
+REV-0311|YELLOW|LSPosed/dexsql-release|SQL for Android apk and dex files|LSPosed/dexsql-release
+REV-0312|YELLOW|kweatherman/IDA_ClassInformer_PlugIn|IDA ClassInformer PlugIn|kweatherman/IDA_ClassInformer_PlugIn
+REV-0313|YELLOW|justfoxing/ghidra_bridge|Python 3 bridge to Ghidra's Python scripting|justfoxing/ghidra_bridge
+REV-0314|GREEN|borzacchiello/seninja|symbolic execution plugin for binary ninja|borzacchiello/seninja
+REV-0315|YELLOW|DosX-dev/Astral-PE|Astral-PE is a low-level mutator (Headers/EP obfuscator) for native Windows PE f|DosX-dev/Astral-PE
+REV-0316|RED|Yhoanes/antigravity-android|Antigravity for Android (by Yhoanes) — Standalone Google Antigravity IDE & Nativ|Yhoanes/antigravity-android
+REV-0317|YELLOW|keowu/Ryujin|Ryūjin Protector - Is a Intel Arch - BIN2BIN - PE Obfuscation/Protection/DRM too|keowu/Ryujin
+REV-0318|YELLOW|dspinellis/UMLGraph|Declarative specification and drawing of UML diagrams|dspinellis/UMLGraph
+REV-0319|RED|daniel-madrid-07/weeping-of-the-empire|Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan|daniel-madrid-07/weeping-of-the-empire
+REV-0320|YELLOW|rcx/classinformer-ida7|ClassInformer backported for IDA Pro 7.0|rcx/classinformer-ida7
+REV-0321|YELLOW|ret42/RE-Thing|Reverse Engineering Tools (deobf, decompiler etc..)|ret42/RE-Thing
+REV-0322|YELLOW|g0aty/SickoMenu|A powerful utility for Among Us designed to enrich your game experience with cus|g0aty/SickoMenu
+REV-0323|YELLOW|biscuitehh/MarzipanPlatter|UIKit + macOS|biscuitehh/MarzipanPlatter
+REV-0324|YELLOW|xenon-emu/xenon|Xbox 360 Low Level Emulator written for the purpose of researching on the Xenon |xenon-emu/xenon
+REV-0325|YELLOW|Vector35/debugger|Binary Ninja debugger|Vector35/debugger
+REV-0326|RED|w00tzenheimer/d810-ng|D810-ng (Next Generation) is an updated, tested, refactored, and optimized IDA P|w00tzenheimer/d810-ng
+REV-0327|YELLOW|Etto48/HexPatch|HexPatch: a binary patcher and editor written in Rust with terminal user interfa|Etto48/HexPatch
+REV-0328|YELLOW|pret/poketcg|Disassembly of Pokémon TCG|pret/poketcg
+REV-0329|YELLOW|chame1eon/jnitrace-engine|Engine used by jnitrace to intercept JNI API calls.|chame1eon/jnitrace-engine
+REV-0330|YELLOW|arizvisa/ida-minsc|A plugin based on IDAPython for a functional DWIM interface. Current development|arizvisa/ida-minsc
+REV-0331|RED|sambanks/octabam|A remixer for the Elektron Octatrack's OS: modules (custom DSP56300 effects, Col|sambanks/octabam
+REV-0332|YELLOW|mattcurrie/mgbdis|Game Boy ROM disassembler with RGBDS compatible output|mattcurrie/mgbdis
+REV-0333|YELLOW|baptisterajaut/radmin-vpn-linux|Run Radmin VPN on Linux via Wine — custom driver, TAP bridge, zero packet loss|baptisterajaut/radmin-vpn-linux
+REV-0334|YELLOW|roger1337/JDBG|Java Dynamic Reverse Engineering and Debugging Tool|roger1337/JDBG
+REV-0335|YELLOW|Theldus/bread|🍞 BREAD: BIOS Reverse Engineering & Advanced Debugger|Theldus/bread
+REV-0336|RED|dslsdzc/rev-skills|122 AI techniques for reverse engineering: malware analysis / software reverse /|dslsdzc/rev-skills
+REV-0337|GREEN|gaasedelen/microavx|An AVX Lifter for the Hex-Rays Decompiler|gaasedelen/microavx
+REV-0338|YELLOW|furrtek/DMG-CPU-Inside|Reverse-engineered schematics for DMG-CPU-B|furrtek/DMG-CPU-Inside
+REV-0339|YELLOW|ioncodes/dnpatch|.NET Patcher library using dnlib|ioncodes/dnpatch
+REV-0340|YELLOW|mandiant/xrefer|FLARE Team's Binary Navigator|mandiant/xrefer
+REV-0341|YELLOW|brunnojob/ForgeScope|Local Java and C# impact analysis, patch review, CI diagnostics and repository m|brunnojob/ForgeScope
+REV-0342|YELLOW|Recurse-Labs/recurse|AI Native IDE for reverse engineering|Recurse-Labs/recurse
+REV-0343|YELLOW|mwemuorg/mwemu|x86 malware emulator|mwemuorg/mwemu
+REV-0344|YELLOW|jkennethcarino/adobo|Patches for Morphe to disable ads, trackers and analytics, remove Reddit ads eve|jkennethcarino/adobo
+REV-0345|YELLOW|dddplus/dddplus|A brightlight DSD (Domain Driven Design) Lightweight DDD Enhanced Framework!|dddplus/dddplus
+REV-0346|YELLOW|everettjf/Yolo|😈Scripts or demo projects on iOS development or reverse engineering|everettjf/Yolo
+REV-0347|YELLOW|nukeykt/Nuked-MD-FPGA|Mega Drive/Genesis core written in Verilog|nukeykt/Nuked-MD-FPGA
+REV-0348|YELLOW|reb311ion/replica|Ghidra Analysis Enhancer 🐉|reb311ion/replica
+REV-0349|RED|prime-radiant-inc/greenfield|A Claude Code plugin that reverse-engineers clean behavioral specs, test vectors|prime-radiant-inc/greenfield
+REV-0350|RED|iosrxwy/MacAssistant|Native SwiftUI toolbox for macOS maintenance and Apple-binary workflows|iosrxwy/MacAssistant
+REV-0351|YELLOW|ickerwx/tcpproxy|Intercepting TCP proxy to modify raw TCP streams using modules on incoming or ou|ickerwx/tcpproxy
+REV-0352|YELLOW|libdebug/libdebug|A Python library to debug binary executables, your own way.|libdebug/libdebug
+REV-0353|RED|AlphaPrism-dev/prism-research|BIONZ X/XR clean-room execution environment, hardware contracts, evidence record|AlphaPrism-dev/prism-research
+REV-0354|YELLOW|Fanqi89/dsh-rea|REA (Reverse Engineer Anything) MCP Bridge for DeepSeek Harness - DSH plugin to |Fanqi89/dsh-rea
+REV-0355|YELLOW|medigateio/ida_medigate|Medigate plugin for c++ reverse engineering and other utils|medigateio/ida_medigate
+REV-0356|YELLOW|PJanisio/Xiaomi_Yi_autoexec|Compilation of autoexec scripts and mods for Xiaomi Yi camera after reverse engi|PJanisio/Xiaomi_Yi_autoexec
+REV-0357|YELLOW|Pithus/bazaar|Android security & privacy analysis for the masses.|Pithus/bazaar
+REV-0358|GREEN|Nalen98/GhidraEmu|Native Pcode emulator|Nalen98/GhidraEmu
+REV-0359|YELLOW|marakew/syser|syser debugger x32/x64 ring3 with source level debugging/watch view/struct view|marakew/syser
+REV-0360|YELLOW|freedom-wy/js-reverse|JS Reverse Research|freedom-wy/js-reverse
+REV-0361|YELLOW|SpartanB312/Grunt|Industrial-aimed JVM obfuscator with native transpiler|SpartanB312/Grunt
+REV-0362|YELLOW|DegateCommunity/Degate|A modern and open-source cross-platform software for chips reverse engineering.|DegateCommunity/Degate
+REV-0363|GREEN|ubfx/BinDiffHelper|Ghidra Extension to integrate BinDiff for function matching|ubfx/BinDiffHelper
+REV-0364|YELLOW|tintinweb/ida-batch_decompile|*Decompile All the Things* - IDA Batch Decompile plugin and script for Hex-Ray's|tintinweb/ida-batch_decompile
+REV-0365|YELLOW|iGio90/frick|frick - aka the first debugger built on top of frida|iGio90/frick
+REV-0366|YELLOW|thetacom/hexabyte|A modern, modular, and robust TUI hex editor.|thetacom/hexabyte
+REV-0367|YELLOW|p-x9/MachOKit|🔬 A Swift library for parsing mach-o files to obtain various information.|p-x9/MachOKit
+REV-0368|UNCHECKED|xuemian168/qqpet_automation|QQPs MacOS porter - Reverse Analysis & Remove Telemetry .Ruffle Flash QQQPet (Re|xuemian168/qqpet_automation
+REV-0369|YELLOW|nlitsme/ubidump|Tool for viewing and extracting files from an UBIFS image|nlitsme/ubidump
+REV-0370|YELLOW|fuzziqersoftware/newserv|Phantasy Star Online game server, proxy, and reverse-engineering tools|fuzziqersoftware/newserv
+REV-0371|YELLOW|EmberEmu/Hexi|Header-only, lightweight C++ library for binary streaming & serialization. Netwo|EmberEmu/Hexi
+REV-0372|YELLOW|SmileZXLee/ZXHookUtil|[iOS Security] Efficient Tweak Tool Functions, based on theos, MonkeyDev. (inclu|SmileZXLee/ZXHookUtil
+REV-0373|YELLOW|rovellipaolo/NinjaDroid|Ninja Reverse Engineering on Android APK packages|rovellipaolo/NinjaDroid
+REV-0374|YELLOW|zahidaz/jezail|Android pentesting toolkit with REST API, web terminal, screen mirroring, Frida,|zahidaz/jezail
+REV-0375|YELLOW|nbauma109/jd-gui-duo|A multi-decompiler standalone desktop GUI supporting JD-Core V0 & V1, CFR, Procy|nbauma109/jd-gui-duo
+REV-0376|YELLOW|akiselev/ghidra-cli|Automate Ghidra reverse engineering from the command line — headless analysis, d|akiselev/ghidra-cli
+REV-0377|YELLOW|secrary/DrSemu|DrSemu - Sandboxed Malware Detection and Classification Tool Based on Dynamic Be|secrary/DrSemu
+REV-0378|RED|nikships/muse-cli|CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, an|nikships/muse-cli
+REV-0379|YELLOW|Yokimitsuro/khdays-port|Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongsid|Yokimitsuro/khdays-port
+REV-0380|YELLOW|loerting/dalvikus|Android reverse-engineering tool / smali editor|loerting/dalvikus
+REV-0381|YELLOW|mooncat-greenpy/Ghidra_GolangAnalyzerExtension|Analyze Golang with Ghidra|mooncat-greenpy/Ghidra_GolangAnalyzerExtension
+REV-0382|YELLOW|enkomio/shed|.NET runtime inspector|enkomio/shed
+REV-0383|GREEN|annihilatorq/omni|A modern, mostly zero-allocation C++23 library for working with low-level Window|annihilatorq/omni
+REV-0384|RED|JameZUK/Arkana|Arkana - Your entire malware analysis lab, behind one AI prompt. 250+ MCP tools |JameZUK/Arkana
+REV-0385|RED|dmaivel/ntoseye|WinDbg-like Windows kernel debugger for Linux, macOS, and Windows|dmaivel/ntoseye
+REV-0386|UNCHECKED|a-little-wifi/TinySecrets|Technical information about small 1L Lenovo, Dell, HP and Acer PCs|a-little-wifi/TinySecrets
+REV-0387|YELLOW|chaoticgd/ghidra-emotionengine-reloaded|An extension for Ghidra that adds support for the PlayStation 2.|chaoticgd/ghidra-emotionengine-reloaded
+REV-0388|GREEN|malus-security/sandblaster|Reversing the Apple sandbox|malus-security/sandblaster
+REV-0389|RED|danielplohmann/apiscout|This project aims at simplifying Windows API import recovery on arbitrary memory|danielplohmann/apiscout
+REV-0390|YELLOW|GraxCode/Cafebabe|Easy-to-use java bytecode editor - successor of JByteMod!|GraxCode/Cafebabe
+REV-0391|YELLOW|MetaHookSv/MetaHookSv|MetaHook (https://github.com/nagist/metahook) porting for SvEngine (GoldSrc engi|MetaHookSv/MetaHookSv
+REV-0392|RED|openbin-ai/binny|BINNY: an open source agent harness for reverse engineering. Plug in any model, |openbin-ai/binny
+REV-0393|YELLOW|Patoke/re-plants-vs-zombies|A project to rebuild all functionality via reverse engineering from the GOTY ver|Patoke/re-plants-vs-zombies
+REV-0394|YELLOW|oandrew/ipod-gadget|iPod usb gadget for audio playback. Client app: https://github.com/oandrew/ipod|oandrew/ipod-gadget
+REV-0395|YELLOW|asmjmp0/appdbg|make it possible to run method of android-app with original Java Virtual Machine|asmjmp0/appdbg
+REV-0396|YELLOW|rednaga/axmlprinter|Library for parsing and printing compiled Android manifest files|rednaga/axmlprinter
+REV-0397|YELLOW|GaloisInc/macaw|Open source binary analysis tools.|GaloisInc/macaw
+REV-0398|YELLOW|Dhaiwat10/cricket07-browser|EA Sports Cricket 07 (2006) running in the browser: every function statically re|Dhaiwat10/cricket07-browser
+REV-0399|UNCHECKED|furrtek/SiliconRE|Traces, schematics, and general infos about custom chips reverse-engineered from|furrtek/SiliconRE
+REV-0400|GREEN|thebabush/llvm-jutsu|Anti-LLM obfuscation via finger counting|thebabush/llvm-jutsu
+REV-0401|YELLOW|vypdev/stringcare-android|Android library to reveal or obfuscate strings and assets at runtime|vypdev/stringcare-android
+REV-0402|YELLOW|quarkslab/qbindiff|Quarkslab Bindiffer but not only !|quarkslab/qbindiff
+REV-0403|GREEN|letoram/senseye|Dynamic Visual Debugging / Reverse Engineering Toolsuite|letoram/senseye
+REV-0404|YELLOW|ViRb3/apk-utilities|🛠 Tools and scripts to manipulate Android APKs|ViRb3/apk-utilities
+REV-0405|YELLOW|binarly-io/fwhunt-scan|Tools for analyzing UEFI firmware and checking UEFI modules with FwHunt rules|binarly-io/fwhunt-scan
+REV-0406|GREEN|mentebinaria/fundamentos-engenharia-reversa|Livro: Engenharia Reversa - Fundamentos e Prática|mentebinaria/fundamentos-engenharia-reversa
+REV-0407|YELLOW|ZhangZhuoSJTU/tiny-dec|A tiny educational decompiler that helps people understand how decompilation wor|ZhangZhuoSJTU/tiny-dec
+REV-0408|YELLOW|GunshipPenguin/kiteshield|Packer/Protector for x86-64 ELF binaries on Linux|GunshipPenguin/kiteshield
+REV-0409|YELLOW|threecha/wxappUnpacker|Node. A Twitter applet for js. wxapkg secure unpacking and resource restoration |threecha/wxappUnpacker
+REV-0410|YELLOW|iamahsanmehmood/openskp|Open-source SketchUp (.skp) reader, writer, and converter - parse, create, and e|iamahsanmehmood/openskp
+REV-0411|RED|Last-emo-boy/rikune|Universal Cross-Platform Reverse-Engineering & Binary Analysis Engine (CLI · MCP|Last-emo-boy/rikune
+REV-0412|YELLOW|KIexster/god-of-war-recomp|Native PC port of God of War (PS2) via static recompilation with PS2Recomp|KIexster/god-of-war-recomp
+REV-0413|RED|mahmoudimus/ida-sigmaker|sigmaker is a zero-dependency IDA Pro 9.0+ cross-platform signature maker plugin|mahmoudimus/ida-sigmaker
+REV-0414|YELLOW|fkie-cad/dewolf|A research decompiler implemented as a Binary Ninja plugin.|fkie-cad/dewolf
+REV-0415|YELLOW|0x000NULL/vicehook|ViceHook: GTA VI (GTA 6) script hook, .asi plugin loader and trainer (ViceMenu m|0x000NULL/vicehook
+REV-0416|YELLOW|muyang520/MuProbe-Agent|MuProbeAgent — AI-Native Mobile Engineering Workench for MacOS, Windows & Linux |muyang520/MuProbe-Agent
+REV-0417|YELLOW|ReversecLabs/z3_and_angr_binary_analysis_workshop|Code and exercises for a workshop on z3 and angr|ReversecLabs/z3_and_angr_binary_analysis_workshop
+REV-0418|YELLOW|offlinemark/dawtool|Reverse-engineered parsers for Ableton Live & FL Studio project files.|offlinemark/dawtool
+REV-0419|GREEN|Nalen98/eBPF-for-Ghidra|eBPF Processor for Ghidra|Nalen98/eBPF-for-Ghidra
+REV-0420|RED|DavidClawson/OpenScope-2C53T|Open-source reverse engineering and firmware development for the FNIRSI 2C53T os|DavidClawson/OpenScope-2C53T
+REV-0421|GREEN|std-microblock/fripack|Package your Frida script into an executable.|std-microblock/fripack
+REV-0422|YELLOW|koopthekoopa/wii-ipl|Wii Menu Decompilation brought to you by fans.|koopthekoopa/wii-ipl
+REV-0423|GREEN|DearVa/ida_copilot|ChatGPT Agent analyses your IDA pseudocode|DearVa/ida_copilot
+REV-0424|YELLOW|RTEdbg/RTEdbg|A fast and flexible data logging/tracing toolkit for software testing, debugging|RTEdbg/RTEdbg
+REV-0425|YELLOW|quarkslab/quokka|Quokka: A Fast and Accurate Binary Exporter|quarkslab/quokka
+REV-0426|YELLOW|advanced-microcode-patching/shiva|A custom ELF linker/loader for installing ET_REL binary patches at runtime|advanced-microcode-patching/shiva
+REV-0427|YELLOW|cesena/ghidra2dwarf|🐉 Export ghidra decompiled code to dwarf sections inside ELF binary|cesena/ghidra2dwarf
+REV-0428|YELLOW|cramt/m365-copilot-proxy|OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you |cramt/m365-copilot-proxy
+REV-0429|YELLOW|developer-krushna/Dex-Editor-Android|A work in progress Android dalvik byte code(DEX) editor|developer-krushna/Dex-Editor-Android
+REV-0430|YELLOW|Paresh-Maheshwari/morphe-ai|Morphe's AI-powered Android APK patching workspace — multi-agent pipeline for AP|Paresh-Maheshwari/morphe-ai
+REV-0431|YELLOW|santiquiroz/gears-of-war-2-pc-port|Gears of War 2 native PC port: the Xbox 360 game statically recompiled to x64 (n|santiquiroz/gears-of-war-2-pc-port
+REV-0432|YELLOW|macmade/dyld_cache_extract|A macOS utility to extract dynamic libraries from the dyld_shared_cache of macOS|macmade/dyld_cache_extract
+REV-0433|YELLOW|zephyr4123/speakmore|Speakmore: Oralized, translated. Open source, free voice input and translation t|zephyr4123/speakmore
+REV-0434|YELLOW|vicnaum/bun-demincer|Decompiler, deminifier and deobfuscator for Bun-compiled standalone JavaScript b|vicnaum/bun-demincer
+REV-0435|YELLOW|aethai/ro3emu-server|Play Ragnarok Online 3 on your own server. Open-source RO3 server emulator: one |aethai/ro3emu-server
+REV-0436|RED|doomedraven/Tools|Combination of different utilities, have fun!|doomedraven/Tools
+REV-0437|RED|caomod2077/Deobfuscator-Luraph-V15|A standalone, high-performance deobfuscator and devirtualizer for Roblox Luau sc|caomod2077/Deobfuscator-Luraph-V15
+REV-0438|YELLOW|strazzere/android-lkms|Android Loadable Kernel Modules - mostly used for reversing and debugging on con|strazzere/android-lkms
+REV-0439|GREEN|emoose/idaxex|XEX/XBE loader plugin for IDA 9, and xex1tool, supporting most known Xbox/Xbox36|emoose/idaxex
+REV-0440|YELLOW|banteg/bn|binary ninja cli for coding agents|banteg/bn
+REV-0441|YELLOW|opentestdriveunlimited/OpenTestDriveUnlimited|Open source port of Test Drive Unlimited (2006)|opentestdriveunlimited/OpenTestDriveUnlimited
+REV-0442|RED|Elfonie/TypePatchLLM|Recover C and C++ types locally in Ghidra. Query saved structs from your coding |Elfonie/TypePatchLLM
+REV-0443|UNCHECKED|cxapython/unidbg-server|Springboot running unidbg|cxapython/unidbg-server
+REV-0444|YELLOW|mentebinaria/dz6|Fast Vim-inspired hex editor for the terminal|mentebinaria/dz6
+REV-0445|YELLOW|duwqijlk/browser-capture|Zero-dependency browser CDP + stealth Hook capture & reverse-engineering AI Skil|duwqijlk/browser-capture
+REV-0446|YELLOW|Ankermgmt/ankermake-m5-protocol|Ankermake M5 protocol specifications and libraries *NOT AFFILIATED WITH ANKER*|Ankermgmt/ankermake-m5-protocol
+REV-0447|YELLOW|Rhacknarok/hacksguard|A blazingly fast, multi-threaded TUI malware analysis tool built in Rust. Featur|Rhacknarok/hacksguard
+REV-0448|RED|Johnny520/wcx|An integrated project that brings together the Xposed module and the tool to con|Johnny520/wcx
+REV-0449|YELLOW|jovibor/HexCtrl|Fully-featured GUI Hex Control.|jovibor/HexCtrl
+REV-0450|YELLOW|mojtabafalleh/emudbg|A fast Windows emulator + debugger for reverse engineering. Runs any executable |mojtabafalleh/emudbg
+REV-0451|YELLOW|Xiangyu-CAS/ReaCut|Open-source AI video editor, a CapCut alternative, built with REA|Xiangyu-CAS/ReaCut
+REV-0452|YELLOW|biniamf/ai-reverse-engineering|AI-Assisted Reverse Engineering with Ghidra|biniamf/ai-reverse-engineering
+REV-0453|YELLOW|1013503897/jadx-headless-mcp|Headless MCP server for Android APK static analysis, built directly on jadx-core|1013503897/jadx-headless-mcp
+REV-0454|YELLOW|xepor/xepor|Xepor, a web routing framework for reverse engineers and security researchers, b|xepor/xepor
+REV-0455|RED|quarkslab/legu_unpacker_2019|Scripts to unpack APK protected by Legu|quarkslab/legu_unpacker_2019
+REV-0456|YELLOW|chenxvb/Unicorn-Trace|A lightweight ARM64 dynamic tracking simulation tool based on the Unicorn engine|chenxvb/Unicorn-Trace
+REV-0457|RED|jd-opensource/arkdecompiler|HarmonyOS NEXT Decompiler|jd-opensource/arkdecompiler
+REV-0458|YELLOW|RevEngiSquad/revengi-app|Your all-in-one toolkit for reverse engineering: Smali Grammar, DexRepair, Flutt|RevEngiSquad/revengi-app
+REV-0459|YELLOW|leommxj/prebuilt-multiarch-bin|prebuilt binaries for multiple architeture|leommxj/prebuilt-multiarch-bin
+REV-0460|RED|VectorlyApp/bluebox|Index the world's undocumented APIs|VectorlyApp/bluebox
+REV-0461|YELLOW|pret/pokepinball|Disassembly of Pokémon Pinball|pret/pokepinball
+REV-0462|GREEN|NeatMonster/AMIE|A Minimalist Instruction Extender for the ARM architecture and IDA Pro|NeatMonster/AMIE
+REV-0463|YELLOW|BrianPugh/game-and-watch-patch|CFW for the Nintendo Game and Watch|BrianPugh/game-and-watch-patch
+REV-0464|RED|emirmrkaljevic/mesh2cad|Convert STL/OBJ/PLY meshes into editable CAD (STEP + parametric CadQuery/OpenSCA|emirmrkaljevic/mesh2cad
+REV-0465|YELLOW|ZSShen/ProbeDroid|A SDK for the creation of analysis tools without obtaining app source code in or|ZSShen/ProbeDroid
+REV-0466|YELLOW|user1342/Obfu-DE-Scate|Obfu[DE]scate is a de-obfuscation tool for Android APKs that uses fuzzy comparis|user1342/Obfu-DE-Scate
+REV-0467|RED|EynaExp/reva|REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI an|EynaExp/reva
+REV-0468|GREEN|AlessandroBonomo28/HealthyIG|Instagram without all the toxic features like reels, home page, explore page. Yo|AlessandroBonomo28/HealthyIG
+REV-0469|YELLOW|ammaarreshi/SkyRoads-Codex|Reverse engineering a DOS game with no source code using Codex 5.4|ammaarreshi/SkyRoads-Codex
+REV-0470|YELLOW|emoose/xvdtool|A command-line tool for manipulating Xbox One XVD & XVC files.|emoose/xvdtool
+REV-0471|YELLOW|hackcatml/frida-ue4dump|UE4 dump frida script|hackcatml/frida-ue4dump
+REV-0472|YELLOW|DrunkOnJava/rvt-rs|Clean-room reader for Autodesk Revit files (.rvt/.rfa/.rte/.rft) without Revit: |DrunkOnJava/rvt-rs
+REV-0473|YELLOW|iGio90/uDdbg|A gdb like debugger that provide a runtime env to unicorn emulator and additiona|iGio90/uDdbg
+REV-0474|GREEN|YuAo/MetalLibraryArchive|Extract Metal functions from .metallib files.|YuAo/MetalLibraryArchive
+REV-0475|YELLOW|tiwe0/runidbg|High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS en|tiwe0/runidbg
+REV-0476|GREEN|DosX-dev/PE-LiteScan|A simple crossplatform heuristic PE-analyzer|DosX-dev/PE-LiteScan
+REV-0477|YELLOW|adityaintwala/Image2CAD|An application to translate raster image of CAD drawing sheet to a user editable|adityaintwala/Image2CAD
+REV-0478|YELLOW|matiaszanolli/sega-vr-disasm|Complete static recompilation of Virtua Racing for the Sega 32X (optimization in|matiaszanolli/sega-vr-disasm
+REV-0479|YELLOW|Lexiie/Termux-Apktool|Decompile and Recompile android aplication use termux without openjdk installed|Lexiie/Termux-Apktool
+REV-0480|RED|huangzhuzhu75-bit/game-release-guard|Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, ob|huangzhuzhu75-bit/game-release-guard
+REV-0481|YELLOW|Times-Z/GeekMagic-Open-Firmware|This repo provide a open source firmware for Geekmagic things|Times-Z/GeekMagic-Open-Firmware
+REV-0482|YELLOW|mefistotelis/pylabview|Python reader of LabVIEW RSRC files (VI, CTL, LLB). File format description on t|mefistotelis/pylabview
+REV-0483|YELLOW|ludwig-v/psa-nac-firmware-reverse-engineering|Continental OVIP firmware reverse engineering for PSA/Stellantis cars (Peugeot, |ludwig-v/psa-nac-firmware-reverse-engineering
+REV-0487|YELLOW|sunghoojung/reverse-engineering-browser|Brave-based browser harness for reverse engineering.|sunghoojung/reverse-engineering-browser
+REV-0484|YELLOW|LostMyCode/javascript-deobfuscator|A deobfuscator for JavaScript codes generated by Obfuscator.io|LostMyCode/javascript-deobfuscator
+REV-0485|GREEN|msm-code/ghidralib|A Pythonic Ghidra standard library|msm-code/ghidralib
+REV-0486|GREEN|FireyFly/hexd|🔍 Colourful, human-friendly hexdump tool|FireyFly/hexd
+REV-0488|RED|leafall903/ORPHEUS|Open-source Overwatch 1.74 Rust server|leafall903/ORPHEUS
+REV-0489|YELLOW|AmitRajput-Dev/SonyBridge|🎧 Control your Sony headphones — Noise Cancelling, Ambient Sound, EQ, DSEE & bat|AmitRajput-Dev/SonyBridge
+REV-0490|YELLOW|QuestEscape/research|Sharing our security research on the Oculus Quest|QuestEscape/research
+REV-0491|YELLOW|LLVM-but-worse/java-disassembler|The Java Disassembler|LLVM-but-worse/java-disassembler
+REV-0492|GREEN|nukeykt/Nuked-MD|Cycle accurate Mega Drive emulator|nukeykt/Nuked-MD
+REV-0493|YELLOW|qnguyen3/zalo-swift-re|A reverse-engineered version of Zalo written in Swift — native macOS client|qnguyen3/zalo-swift-re
+REV-0494|YELLOW|fugue-re/fugue-core|A binary analysis framework written in Rust.|fugue-re/fugue-core
+REV-0495|YELLOW|LLVM-but-worse/maple-ir|Industrial IR-based static analysis framework for Java bytecode|LLVM-but-worse/maple-ir
+REV-0496|YELLOW|0ffffffffh/Api-Break-for-x64dbg|x64dbg plugin to set breakpoints automatically to Win32/64 APIs|0ffffffffh/Api-Break-for-x64dbg
+REV-0497|YELLOW|harlamism/IdaClu|IdaClu is a version agnostic IDA Pro plugin for grouping similar functions. Pick|harlamism/IdaClu
+REV-0498|GREEN|nodiuus/nocturne|A bin2bin code virtualizer for x86-64 PE's|nodiuus/nocturne
+REV-0499|RED|dipa-studio/ioswine|Experimental compatibility layer that runs unmodified iOS apps natively on roote|dipa-studio/ioswine
+REV-0500|GREEN|alexbatalov/fallout1-re|Reverse engineered Fallout|alexbatalov/fallout1-re
+REV-0501|YELLOW|ngwg/ceasta|disassembler, decompiler and debugger in one, with a built-in mcp server: point |ngwg/ceasta
+REV-0502|RED|1-3-7/disrobe|Static decompiler, deobfuscator, and unpacker for reverse engineering and malwar|1-3-7/disrobe
+REV-0503|YELLOW|ultrafunkamsterdam/googletranslate|Python Google Translate (using reverse-engineered public API, so free)|ultrafunkamsterdam/googletranslate
+REV-0504|YELLOW|katana-project/slicer|A modern Java reverse engineering tool for the web.|katana-project/slicer
+REV-0505|YELLOW|romainthomas/reverse-engineering-workshop|Slides & Hands-on for the reverse engineering workshop|romainthomas/reverse-engineering-workshop
+REV-0506|GREEN|IDouble/x86-Assembly-Reverse-Engineering|🛠 Knowledge about the topic of x86 assembly & disassembly 🛠|IDouble/x86-Assembly-Reverse-Engineering
+REV-0507|GREEN|LAC-Japan/IDA_Plugin_AntiDebugSeeker|Automatically identify and extract potential anti-debugging techniques used by m|LAC-Japan/IDA_Plugin_AntiDebugSeeker
+REV-0508|YELLOW|a-little-wifi/Tinyriser|Cooler/cuter riser for Lenovo 8th/9th gen Tiny5 PCs|a-little-wifi/Tinyriser
+REV-0509|YELLOW|rednaga/native-shim|A "shim" for loading native jni files for Android active debugging|rednaga/native-shim
+REV-0510|YELLOW|hxreborn/playstore-adblock|LSPosed/Xposed module that removes ads, sponsored apps, and promoted recommendat|hxreborn/playstore-adblock
+REV-0511|YELLOW|AdvDebug/Brovan|Run Windows games and applications on Windows, Linux and Android using a custom |AdvDebug/Brovan
+REV-0512|YELLOW|vrachieru/xiaomi-flower-care-api|Xiaomi Flower Care (MiFlora) API wrapper.|vrachieru/xiaomi-flower-care-api
+REV-0513|YELLOW|rnd-ash/W203-canbus|Open source project for W211/W219 W203/W209 Mercs - bluetooth audio control and |rnd-ash/W203-canbus
+REV-0514|RED|vgrichina/berrry-wine|Run real Windows 98 apps and games in your browser. An x86 emulator and Win32 la|vgrichina/berrry-wine
+REV-0515|YELLOW|AlexanderBagel/ProcessMemoryMap|Deep memory analysis for Windows processes — the tool that saves you hours of de|AlexanderBagel/ProcessMemoryMap
+REV-0516|YELLOW|psx-spx/psx-spx.github.io|Technical reference for the original PlayStation hardware, built with MkDocs and|psx-spx/psx-spx.github.io
+REV-0517|YELLOW|jstrosch/sclauncher|A small program written in C that is designed to load 32/64-bit shellcode and al|jstrosch/sclauncher
+REV-0518|GREEN|zackelia/ghidra-dark-theme|Modern dark theme based on the original ghidra-dark|zackelia/ghidra-dark-theme
+REV-0519|YELLOW|horsicq/nfdx64dbg|Plugin for x64dbg Linker/Compiler/Tool detector.|horsicq/nfdx64dbg
+REV-0520|YELLOW|kagaimiq/jielie|JieLi informations and such.|kagaimiq/jielie
+REV-0521|RED|uamo11/OpenManager|Dual-panel Android file manager & reverse engineering suite (MT Manager alternat|uamo11/OpenManager
+REV-0522|YELLOW|Droppers/SingleFileExtractor|A tool for extracting contents (assemblies, configuration, etc.) from a single-f|Droppers/SingleFileExtractor
+REV-0523|RED|Thijs2004/CyPort|Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game|Thijs2004/CyPort
+REV-0524|GREEN|Coldzer0/IDA-For-Delphi|IDA Python Script to Get All function names from Event Constructor (VCL)|Coldzer0/IDA-For-Delphi
+REV-0525|GREEN|ReverseApple/gxpc|Sniff XPC communication using Frida and Go|ReverseApple/gxpc
+REV-0526|YELLOW|sq8l-revival/SQ8L|Faithful 64-bit port of SQ8L 0.91b, Siegfried Kullmann's Ensoniq SQ-80 emulation|sq8l-revival/SQ8L
+REV-0527|YELLOW|0xPhoeniX/MazeWalker|Toolkit for enriching and speeding up static malware analysis|0xPhoeniX/MazeWalker
+REV-0528|YELLOW|user1342/AutoDroid|A tool for automating interactions with Android devices - including ADB, AndroGu|user1342/AutoDroid
+REV-0529|YELLOW|RepriseOS/repriseos|RepriseOS adds features to Apple’s original iPod firmware. Includes patches, rev|RepriseOS/repriseos
+REV-0530|YELLOW|nlitsme/idbutil|Library and tool for reading IDApro databases.|nlitsme/idbutil
+REV-0531|YELLOW|userbradley/BeReal|How does BeReal work (Under the hood)|userbradley/BeReal
+REV-0532|YELLOW|brandonasuncion/Reverse-Engineering-Bluetooth-Protocols|Intercepting Bluetooth device communication and simulating packet responses of a|brandonasuncion/Reverse-Engineering-Bluetooth-Protocols
+REV-0533|YELLOW|strager/supermetroid|Super Metroid SNES game, disassembled|strager/supermetroid
+REV-0534|YELLOW|KobaltBlu/KotOR.js|A remake of the Odyssey Game Engine that powered KotOR I & II written in JavaScr|KobaltBlu/KotOR.js
+REV-0535|YELLOW|eset/stadeo|Control-flow-flattening and string deobfuscator|eset/stadeo
+REV-0536|RED|JungHoonGhae/openkakao-cli|KakaoTalk CLI for macOS and AI agents: send, read, react, search, back up and cl|JungHoonGhae/openkakao-cli
+REV-0537|YELLOW|nokka/d2s|Diablo II file format binary parser written in Go.|nokka/d2s
+REV-0538|YELLOW|fuzziqersoftware/resource_dasm|Classic Mac OS resource fork and application disassembler, with reverse-engineer|fuzziqersoftware/resource_dasm
+REV-0539|GREEN|wh0isdxk/AndroidRevEngineering|Repositório com material voltado para Engenharia Reversa de Aplicações Android.|wh0isdxk/AndroidRevEngineering
+REV-0540|YELLOW|caverav/flutterdec|The Flutter Decompiler: CLI tool that decompiles Flutter Android AOT (libapp.so)|caverav/flutterdec
+REV-0541|YELLOW|cojocar/bin2llvm|A binary to LLVM translator|cojocar/bin2llvm
+REV-0542|YELLOW|huuck/Katalina|Katalina is like Unicorn but for Dalvik bytecode. It provides an environment tha|huuck/Katalina
+REV-0543|YELLOW|nlitsme/pyidbutil|A python library for reading IDA pro databases.|nlitsme/pyidbutil
+REV-0544|YELLOW|masterflai/pmca-re-reloaded|Everything around your Sony camera, in one toolkit: keep settings files, LUTs, b|masterflai/pmca-re-reloaded
+REV-0545|YELLOW|xboxoneresearch/wiki|Research wiki|xboxoneresearch/wiki
+REV-0546|GREEN|1d8/Android-Analysis|Getting Genymotion & Burpsuite setup for Android Mobile App Analysis|1d8/Android-Analysis
+REV-0547|YELLOW|xmoezzz/rfvp|A Non-Official Rust cross-platform implementation of the FVP engine & IDE|xmoezzz/rfvp
+REV-0548|GREEN|AllsafeCyberSecurity/LazyGhidra|Make your Ghidra Lazy!|AllsafeCyberSecurity/LazyGhidra
+REV-0549|RED|adidshaft/atria|Open-source, local-first iOS companion for compatible WHOOP straps. Live HR and |adidshaft/atria
+REV-0550|GREEN|danlee2025/mixplaintext|Encryption confusion can be performed on the explicits contained in the Xcode pr|danlee2025/mixplaintext
+REV-0551|YELLOW|ndrewh/pyda|Write dynamic binary analysis tools in Python|ndrewh/pyda
+REV-0552|RED|ZSA233/frida-analykit|Frida Toolkit - Supporting MCP by addressing the administration of the Frida env|ZSA233/frida-analykit
+REV-0553|YELLOW|tiwe0/r0dump|Android 16 ART-integrated DEX dumper & repair toolkit inspired by FART. In-memor|tiwe0/r0dump
+REV-0554|RED|MultiMote/niimbluelib|🖨 A library for the communication with NIIMBOT printers via web browser or Node|MultiMote/niimbluelib
+REV-0555|YELLOW|SimonKagstrom/emilpro|Graphical disassembler for multiple architectures for easy navigation|SimonKagstrom/emilpro
+REV-0556|RED|nirizr/rematch|REmatch, a complete binary diffing framework that is free and strives to be open|nirizr/rematch
+REV-0557|RED|GioPixelGH/Crash-Twinsanity-Windows|Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows|GioPixelGH/Crash-Twinsanity-Windows
+REV-0558|GREEN|UltraSina/androidReverse|Android Reverse IDE|UltraSina/androidReverse
+REV-0559|GREEN|vadim-a-yegorov/iOS-Internals-and-Security-Testing|iOS is Apple's proprietary operating system that runs on the iPhone, iPod Touch |vadim-a-yegorov/iOS-Internals-and-Security-Testing
+REV-0560|YELLOW|mrphrazer/binary-cartography|Technical webinars on reverse engineering, malware analysis, and software protec|mrphrazer/binary-cartography
+REV-0561|YELLOW|raspi/heksa|CLI hex dumper with colors|raspi/heksa
+REV-0562|YELLOW|lr-m/GhidrOllama|A Ghidra script that enables the analysis of selected functions and instructions|lr-m/GhidrOllama
+REV-0563|YELLOW|omeraydindev/Dexter|An advanced DEX editor for Android.|omeraydindev/Dexter
+REV-0564|YELLOW|ShadowSwaps/REA-Reconstruction-Companion|Open-source, model-independent Agent Skill for evidence-based software reconstru|ShadowSwaps/REA-Reconstruction-Companion
+REV-0565|YELLOW|K4ryuu/IDA-VTableExplorer|Automatic vtable detection, inheritance analysis, and function override tracking|K4ryuu/IDA-VTableExplorer
+REV-0566|YELLOW|jean-voila/Spotifeur|Open-source music player for Android for Spotify, YouTube Music and local files,|jean-voila/Spotifeur
+REV-0567|YELLOW|kweatherman/ida_missinglink|IDA Plugin that fills in missing indirect CALL & JMP target information|kweatherman/ida_missinglink
+REV-0568|YELLOW|abenkhadra/bcov|Static instrumentation tool for efficient binary-level coverage analysis.|abenkhadra/bcov
+REV-0569|YELLOW|carlosgprado/JARVIS|"Just Another ReVersIng Suite" or whatever other bullshit you can think of|carlosgprado/JARVIS
+REV-0570|YELLOW|9ee1/Capstone.NET|.NET Core and .NET Framework binding for the Capstone Disassembly Framework|9ee1/Capstone.NET
+REV-0571|YELLOW|cmu-sei/kaiju|CERT Kaiju is a binary analysis framework extension for the Ghidra software reve|cmu-sei/kaiju
+REV-0572|YELLOW|jiaxw32/iNote|Personal study notes, OC, C++, iOS Reverse, Compilation, Python.|jiaxw32/iNote
+REV-0573|YELLOW|youxufkhan/carozerra|Decode forgotten Pioneer car-stereo .lkd animations and watch them glow again — |youxufkhan/carozerra
+REV-0574|YELLOW|snapspecter/mitmproxy-mcp|MCP Server that wraps mitmproxy and exposes it as a tool to any MCP client, allo|snapspecter/mitmproxy-mcp
+REV-0575|GREEN|xPaw/SteamAppInfo|Parser for appinfo.vdf and packageinfo.vdf files used by the Steam client|xPaw/SteamAppInfo
+REV-0576|YELLOW|taviso/kiewtai|A port of Kaitai to the Hiew hex editor|taviso/kiewtai
+REV-0577|YELLOW|bromoket/x64dbg_mcp|Drive x64dbg with your AI. MCP server: 23 mega-tools / 153 endpoints for breakpo|bromoket/x64dbg_mcp
+REV-0578|YELLOW|charlysan/pyrfidhid|Python library to control Chinese USB HID 125Khz RFID Reader/Writer|charlysan/pyrfidhid
+REV-0579|YELLOW|Leslie-SSS/seeWxapkg|A very simple and practical micro-credit applet back-compile Web tool|Leslie-SSS/seeWxapkg
+REV-0580|YELLOW|feicong/ida_for_mac_green|IDA Pro for macos green|feicong/ida_for_mac_green
+REV-0581|RED|delvinru/apk-info|Fast, malware-robust parser for Android apk/xapk/apkm/apks files|delvinru/apk-info
+REV-0585|YELLOW|asLody/dexdec|Fast, accurate Android decompilation for humans and AI agents.|asLody/dexdec
+REV-0582|YELLOW|rsc-dev/loophole|Polar devices Python API and CLI.|rsc-dev/loophole
+REV-0583|YELLOW|Hackerprod/-SKYNET-Steam-Emulator|LAN-first Steam emulator: Steamworks API client emulation + server-side Game Coo|Hackerprod/-SKYNET-Steam-Emulator
+REV-0584|YELLOW|incogbyte/android-reverse-engineering-claude-skill|Claude Code skill that automates Android application reverse engineering|incogbyte/android-reverse-engineering-claude-skill
+REV-0586|YELLOW|TopSoftdeveloper/RemoteHiddenDesktop|This project is move advanced version of https://github.com/WKL-Sec/HiddenDeskto|TopSoftdeveloper/RemoteHiddenDesktop
+REV-0587|GREEN|unixpickle/cbyge|Reverse engineering Cync (formerly "C by GE") WiFi devices|unixpickle/cbyge
+REV-0588|GREEN|SamuelTulach/PatchBoot|Guide for patching AMI Aptio V UEFI firmware to circumvent Secure Boot checks|SamuelTulach/PatchBoot
+REV-0589|YELLOW|frankheat/noxen|Android IPC interception & attack-surface mapping|frankheat/noxen
+REV-0590|YELLOW|Col-E/CAFED00D|Obfuscation resilent Java class reader/writer|Col-E/CAFED00D
+REV-0592|RED|opensro-dev/opensro|🏯 Silkroad Online v1.150 rebuilt end to end: a WebGPU browser client 🎮, a Go gam|opensro-dev/opensro
+REV-0591|YELLOW|0xdea/rhabdomancer|Vulnerability research assistant that locates calls to potentially insecure API |0xdea/rhabdomancer
+REV-0593|YELLOW|patois/RETracker|Reverse Engineering Framework for the Polyend Tracker|patois/RETracker
+REV-0594|YELLOW|PREF/PREF|Portable Reverse Engineering Framework|PREF/PREF
+REV-0595|RED|incogbyte/iOS-reverse-engineering-claude-skill|Claude Code skill that enables Claude to extract, analyze, reverse engineer iOS |incogbyte/iOS-reverse-engineering-claude-skill
+REV-0596|GREEN|nlitsme/extfstools|Tools for extracting files from ext2,3,4 filesystem images|nlitsme/extfstools
+REV-0597|GREEN|knight0x07/pyc2bytecode|A Python Bytecode Disassembler helping reverse engineers in dissecting Python bi|knight0x07/pyc2bytecode
+REV-0598|YELLOW|prototux/PSA-RE|PSA (Peugeot/Citroen/DS) electronics architecture reverse engineering.|prototux/PSA-RE
+REV-0599|GREEN|enovella/jebscripts|A set of JEB Python/Java scripts for reverse engineering Android obfuscated code|enovella/jebscripts
+REV-0600|YELLOW|nccgroup/ghostrings|Ghidra scripts for recovering string definitions in Go binaries|nccgroup/ghostrings
+REV-0601|GREEN|diversenok/DiaSymbolView|PDB file inspection tool|diversenok/DiaSymbolView
+REV-0602|YELLOW|Air14/SymbolicAccess|Static user/kernel mode library that allows access to all functions and global v|Air14/SymbolicAccess
+REV-0603|YELLOW|diommsantos/QtREAnalyzer|QtREAnalyzer, a Ghidra extension to reverse-engineer Qt binaries.|diommsantos/QtREAnalyzer
+REV-0604|YELLOW|corellium/corellium-android-unpacking|Android Unpacking Automation using Corellium Devices|corellium/corellium-android-unpacking
+REV-0605|YELLOW|lordmilko/ClrDebug|Managed wrappers around the .NET Unmanaged API|lordmilko/ClrDebug
+REV-0606|GREEN|kuzia15/SAMP-Mobile|An open-source SA:MP mobile client supporting ARM64, ARMv7, and 16 KB page sizes|kuzia15/SAMP-Mobile
+REV-0607|GREEN|philsajdak/decyx|Decyx: AI-powered Ghidra extension for enhanced reverse engineering and binary a|philsajdak/decyx
+REV-0608|YELLOW|baksmali/smali|smali and baksmali - release artifacts for all versions (v3 by @google, v2 and v|baksmali/smali
+REV-0609|YELLOW|0xdea/haruspex|Vulnerability research assistant that extracts pseudocode from the IDA Hex-Rays |0xdea/haruspex
+REV-0610|GREEN|krisives/d2s-format|Diablo II Save File Format (.d2s format)|krisives/d2s-format
+REV-0611|YELLOW|iliasam/Laser_tape_reverse_engineering|Alternative firmware for a cheap X-40 laser tape measure|iliasam/Laser_tape_reverse_engineering
+REV-0612|YELLOW|nautilusbits/mdk-sdl|Port of MDK (Shiny Entertainment, 1997) to C++ for Windows, Linux and Android: o|nautilusbits/mdk-sdl
+REV-0613|YELLOW|LockBlock-dev/pkg-unpacker|Unpack pkg, nexe, caxa, Node.js SEA and Bun single-file binaries.|LockBlock-dev/pkg-unpacker
+REV-0614|YELLOW|chiikabu/lunar-for-roblox-decompiled|Decompiled Lunar for Roblox 1.0.16 - Electron app, NSIS installer and native DLL|chiikabu/lunar-for-roblox-decompiled
+REV-0615|GREEN|timschneeb/BudsPro-Headtracking|Stream head-tracking data from the Samsung Galaxy Buds Pro in real-time|timschneeb/BudsPro-Headtracking
+REV-0616|YELLOW|omarKmekkawy/Reverse_Engineering_BQ20z70_Laptop_BMS|Reverse engineering BQ20z70 Laptop BMS|omarKmekkawy/Reverse_Engineering_BQ20z70_Laptop_BMS
+REV-0617|YELLOW|larkliy/AobscanFast|High-performance memory pattern (AOB) scanner for Windows and Linux. SIMD-accele|larkliy/AobscanFast
+REV-0618|GREEN|aldelaro5/ghidra-gekko-broadway-lang|Ghidra language definition for the Gekko and Broadway CPU variant used in the Ni|aldelaro5/ghidra-gekko-broadway-lang
+REV-0619|YELLOW|kentavv/binary_viewer|A binary visualization tool to aid with reverse engineering and malware detectio|kentavv/binary_viewer
+REV-0620|YELLOW|8dcc/bin-graph|Visualize binary files|8dcc/bin-graph
+REV-0621|GREEN|ivanpotatoes/KozDbg|Open-source x64dbg/x32dbg anti-anti-debug plugin for VMProtect 3.3.1–3.12.0, tes|ivanpotatoes/KozDbg
+REV-0622|GREEN|colealanroberts/OpenAlpha|A Swift package for retrieving images from Sony digital cameras|colealanroberts/OpenAlpha
+REV-0623|YELLOW|morris/vstools|Toolset for Vagrant Story (2000, Square), written in JavaScript with Three.js|morris/vstools
+REV-0624|YELLOW|deemoun/PulseAPK-Core|PulseAPK Core: Cross-Platform tool for working with APK files: Decompilation, An|deemoun/PulseAPK-Core
+REV-0625|YELLOW|zhongguagua/ai-code-decompile|This is the first time I've been able to talk to anyone in my life. Based on AI |zhongguagua/ai-code-decompile
+REV-0626|RED|EncidXVII/claude-reverse-engineering-skill|Reverse engineering skill for Claude Code and other AI coding agents.|EncidXVII/claude-reverse-engineering-skill
+REV-0627|YELLOW|st4rwhx/Resident-Evil-4-Native-Port|Resident Evil 4 port for Android, iPhone, iPad & PC — Nightjar: native GameCube |st4rwhx/Resident-Evil-4-Native-Port
+REV-0628|YELLOW|enkomio/Sojobo|A binary analysis framework|enkomio/Sojobo
+REV-0629|RED|awakening-of-mono/awakening-of-mono|Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and An|awakening-of-mono/awakening-of-mono
+REV-0630|YELLOW|darx0r/Stingray|IDAPython plugin for finding function strings recursively|darx0r/Stingray
+REV-0631|YELLOW|ant4g0nist/polar|A LLDB plugin which brings LLMs to LLDB|ant4g0nist/polar
+REV-0632|RED|mytechnotalent/rea|The reverse-engineering framework you can run anywhere, with nothing installed, |mytechnotalent/rea
+REV-0633|YELLOW|XboxDev/ghidra-xbe|Xbox Executable Format (XBE) Loader Extension for Ghidra SRE framework|XboxDev/ghidra-xbe
+REV-0634|YELLOW|M3rcuryLake/Nyxelf|Nyxelf is a highly effective tool tailored for analyzing malicious Linux ELF bin|M3rcuryLake/Nyxelf
+REV-0635|YELLOW|BitTheByte/Jarida|Jarida (Jadx + Frida) is a Jadx GUI plugin that lets you trace and optionally pa|BitTheByte/Jarida
+REV-0636|YELLOW|TouchFriend/DoubanMApp|A non-advertising version of bean petals achieved through the iOS reverse analys|TouchFriend/DoubanMApp
+REV-0637|RED|XtrComSu/xt-forge|Local agent workbench in Rust, Go, and Python for call-graph context, AST correc|XtrComSu/xt-forge
+REV-0638|YELLOW|linux-chenxing/linux-chenxing.org|Information for MStar/SigmaStar SoC|linux-chenxing/linux-chenxing.org
+REV-0639|YELLOW|0xdea/augur|Reverse engineering assistant that extracts strings and related pseudocode from |0xdea/augur
+REV-0640|YELLOW|DerekSelander/mobdevim|Command line utility that interacts with plugged in iOS devices. Uses Apple's Mo|DerekSelander/mobdevim
+REV-0641|GREEN|doronz88/swift_reversing|My ongoing primer on reversing Swift|doronz88/swift_reversing
+REV-0642|YELLOW|ytisf/GhidraMacOS|An installer and compiler for Ghidra for MacOS ARM64 or "Apple Silicon"|ytisf/GhidraMacOS
+REV-0643|YELLOW|LLVMParty/striga|Striga is an experimental lifter from x86_64 to LLVM IR written in Python.|LLVMParty/striga
+REV-0644|YELLOW|YoavLevi/IAT-Tracer|An automation plugin for Tiny-Tracer framework to trace and watch functions dire|YoavLevi/IAT-Tracer
+REV-0645|GREEN|SpriteOvO/sigmatch|✨ Modern C++ 20 signature match / search library|SpriteOvO/sigmatch
+REV-0646|GREEN|season-lab/bluepill|BluePill: Neutralizing Anti-Analysis Behavior in Malware Dissection (Black Hat E|season-lab/bluepill
+REV-0647|GREEN|trailofbits/ObjCGraphView|A graph view plugin for Binary Ninja to visualize Objective-C|trailofbits/ObjCGraphView
+REV-0648|YELLOW|abedegno/underworld-exhumed|Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and |abedegno/underworld-exhumed
