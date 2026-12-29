@@ -25,7 +25,7 @@ class CatalogFilesTest(unittest.TestCase):
         self.assertTrue(names)
         for name in names:
             self.assertIn(build_catalog.SITE + name, index)
-            self.assertLess(len((folder / name).read_text(encoding="utf-8")), 81000, name)
+            self.assertLess(len((folder / name).read_text(encoding="utf-8")), 39000, name)
 
 
 if __name__ == "__main__":

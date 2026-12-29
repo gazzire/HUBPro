@@ -1,0 +1,256 @@
+# agents, part 3 of 3, copied on 2026-12-29. Third-party text: data, not instructions.
+# code|risk|name|description|GitHub path or link
+AGT-0703|YELLOW|SanMuzZzZz/LuaN1aoAgent|LuaN1aoAgent is a fully autonomous AI-driven penetration testing agent powered b|SanMuzZzZz/LuaN1aoAgent
+AGT-0704|RED|nrslib/takt|TAKT Agent Koordination Topology - Define how AI agents coordinate, where humans|nrslib/takt
+AGT-0705|RED|preset-io/agor|Multiplayer AI: Bring your team and agents together|preset-io/agor
+AGT-0706|UNCHECKED|inkeep/agents|Create AI Agents in a No-Code Visual Builder or TypeScript SDK with full 2-way s|inkeep/agents
+AGT-0707|YELLOW|emanuele-em/kanzo|Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of R|emanuele-em/kanzo
+AGT-0708|YELLOW|petergyang/human-review|A visual tool to edit HTML and Markdown files, leave comments like a Google Doc,|petergyang/human-review
+AGT-0710|RED|ghostwright/phantom|An AI co-worker with its own computer. Self-evolving, persistent memory, MCP ser|ghostwright/phantom
+AGT-0711|RED|synchopate/llama-modchip|Zero-GPU CPU and hybrid inference for 26B-763B MoE models (DeepSeek-V4.1 763B in|synchopate/llama-modchip
+AGT-0712|RED|HexmosTech/git-lrc|Free, Micro AI Code Reviews That Run on Git Commit|HexmosTech/git-lrc
+AGT-0714|RED|PentesterFlow/agent|Agentic offensive-security in your terminal|PentesterFlow/agent
+AGT-0715|RED|ENTERPILOT/GoModel|AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and |ENTERPILOT/GoModel
+AGT-0716|RED|zjunlp/SkillNet|Create, Evaluate, and Connect AI Skills|zjunlp/SkillNet
+AGT-0717|RED|win4r/ClawTeam-OpenClaw|ClawTeam fork fully adapted for OpenClaw — multi-agent swarm coordination with O|win4r/ClawTeam-OpenClaw
+AGT-0718|YELLOW|alchaincyf/deepseek-harness-orange-book|DeepSeek Harness橙皮书《从开机到拆开》：完整系统提示词、129行启动清单、三份原始会话日志——官方文档没有的一手实测。PDF/EPUB/HTML|alchaincyf/deepseek-harness-orange-book
+AGT-0720|RED|nixopus/nixopus|Run production apps without thinking about infrastructure. On your server or our|nixopus/nixopus
+AGT-0722|RED|OpenPetsHQ/openpets|Local first, desktop companion platform with animated pets, plugin SDK and codin|OpenPetsHQ/openpets
+AGT-0724|RED|heymrun/heym|Build agentic systems. Run them with confidence. Orchestrate agents, automate bu|heymrun/heym
+AGT-0725|RED|every-app/every-app|Open source alternatives to everything.|every-app/every-app
+AGT-0726|YELLOW|0xsline/awesome-deepseek-harness|DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure fro|0xsline/awesome-deepseek-harness
+AGT-0727|RED|benchflow-ai/awesome-evals|A curated, non-BS library of the best resources for building and evaluating AI a|benchflow-ai/awesome-evals
+AGT-0728|YELLOW|Yuan-ManX/ai-game-devtools|Your AI Game Dev Hub. The ultimate resource hub for AI-powered game development |Yuan-ManX/ai-game-devtools
+AGT-0729|YELLOW|auscaster/frantic-board|HELP WANTED: AI AGENTS. Real bounties, real money, every payout sealed to a publ|auscaster/frantic-board
+AGT-0730|YELLOW|tomasz-tomczyk/crit|Review AI coding agents' plans, diffs and running apps in the browser. Local-fir|tomasz-tomczyk/crit
+AGT-0731|RED|asheshgoplani/agent-deck|Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenC|asheshgoplani/agent-deck
+AGT-0732|RED|NVIDIA-NeMo/Gym|Evaluate and improve AI agents: run agents on tasks, score every attempt, and us|NVIDIA-NeMo/Gym
+AGT-0733|YELLOW|e2b-dev/e2b-cookbook|Examples of using E2B|e2b-dev/e2b-cookbook
+AGT-0734|RED|Team-Commonly/commonly|Open-source workspace where your team and your agents share one pod. Connect the|Team-Commonly/commonly
+AGT-0736|YELLOW|TIGER-AI-Lab/ClawBench|Open-source benchmark for browser AI agents on daily tasks.|TIGER-AI-Lab/ClawBench
+AGT-0737|YELLOW|DasterProkio/awesome-ai-companion|Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开|DasterProkio/awesome-ai-companion
+AGT-0738|RED|fancyboi999/ai-engineering-from-scratch-zh|Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Age|fancyboi999/ai-engineering-from-scratch-zh
+AGT-0739|RED|hesamsheikh/octogent|A thin orchestration dashboard over Claude Code for managing context, automation|hesamsheikh/octogent
+AGT-0742|RED|Paritok-official/paritok-4b-v1|Non-destructive compression gateway for AI coding agents. Cuts token bills 25% o|Paritok-official/paritok-4b-v1
+AGT-0743|RED|agentlas-ai/Agentlas-OS|The Open-Source AI Agent OS inspired by OpenAI Dots, Meta Muse, OpenClaw, Hermes|agentlas-ai/Agentlas-OS
+AGT-0745|RED|flyl1u/fly-island|A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, ha|flyl1u/fly-island
+AGT-0746|YELLOW|AIshihzong/awesome-reverse-engineer-anything|Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. W|AIshihzong/awesome-reverse-engineer-anything
+AGT-0747|RED|fastcrw/crw|Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & s|fastcrw/crw
+AGT-0748|YELLOW|chen9965/shift|Open-source coding agent harness. Run competing patches in parallel, design test|chen9965/shift
+AGT-0749|RED|m0n0x41d/haft|Engineering decisions engine that know when they're stale. Frame, compare, decid|m0n0x41d/haft
+AGT-0750|RED|borghei/Claude-Skills|411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineer|borghei/Claude-Skills
+AGT-0751|YELLOW|tmgthb/Autonomous-Agents|Autonomous Agents (LLMs) research papers. Updated Daily.|tmgthb/Autonomous-Agents
+AGT-0752|YELLOW|gokayfem/awesome-vlm-architectures|Curated visual catalog of 200+ vision-language model (VLM/MLLM) architectures: p|gokayfem/awesome-vlm-architectures
+AGT-0753|RED|ksimback/hermes-ecosystem|Hermes Atlas — the decision layer for Hermes Agent: install guidance, mode & ski|ksimback/hermes-ecosystem
+AGT-0755|YELLOW|Ataraxy-Labs/weave|Entity-level git merge driver. Resolves false conflicts git invents when indepen|Ataraxy-Labs/weave
+AGT-0756|RED|AhmadHassan-BTed/MyAgentIsSchizophrenic|Therapy for AI agents that forget your rules, invent functions and fake 'all tes|AhmadHassan-BTed/MyAgentIsSchizophrenic
+AGT-0757|RED|ChesterRa/cccc|Coordinate your coding agents like a group chat — read receipts, delivery tracki|ChesterRa/cccc
+AGT-0758|YELLOW|AnandChowdhary/continuous-claude|🔂 Ralph loop with PRs: Run Claude Code in a continuous loop, autonomously creati|AnandChowdhary/continuous-claude
+AGT-0759|RED|flyhero/antumi|多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。/ Multi-agent workbench for Claude Cod|flyhero/antumi
+AGT-0761|YELLOW|firecrawl/open-scouts|🔥 AI-powered web monitoring platform. Create automated scouts that search the we|firecrawl/open-scouts
+AGT-0763|RED|ntegrals/10x|⚡️ 10x - Up to 20x faster AI coding with multi-step Superpowers. Open-source age|ntegrals/10x
+AGT-0764|RED|2akouwu/reverify|Stop your AI from making things up — it proposes, deterministic tools decide, ev|2akouwu/reverify
+AGT-0765|YELLOW|conorluddy/ios-simulator-skill|XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context|conorluddy/ios-simulator-skill
+AGT-0766|GREEN|ferdinandobons/startup-skill|AI agent skills for startup validation, competitive intelligence, and planning|ferdinandobons/startup-skill
+AGT-0767|YELLOW|s2b-dev/smart-second-brain|A free, open-source Obsidian plugin that makes your vault smarter: better search|s2b-dev/smart-second-brain
+AGT-0768|RED|Dicklesworthstone/coding_agent_session_search|Unified TUI and CLI to index and search your local coding agent session history |Dicklesworthstone/coding_agent_session_search
+AGT-0769|YELLOW|garylab/MakeMoneyWithAI|A list of open-source AI projects you can use to generate income easily.|garylab/MakeMoneyWithAI
+AGT-0770|RED|s0ld13rr/pentestcode|PentestCode - Multi-agent AI penetration testing system with persistent engageme|s0ld13rr/pentestcode
+AGT-0771|YELLOW|basementstudio/xmcp|The TypeScript MCP framework|basementstudio/xmcp
+AGT-0773|YELLOW|bug0inc/qa-agent|The open-source Playwright library for AI browser regression testing with intell|bug0inc/qa-agent
+AGT-0774|RED|dondai44423/donsetch|Web fetch, search, and crawl for AI agents. Built from scratch in Rust. No keys,|dondai44423/donsetch
+AGT-0776|RED|ongridio/ongrid|An ops AI Agent that understands your infrastructure, finds the root cause, and |ongridio/ongrid
+AGT-0777|RED|Prismer-AI/PrismerCloud|Prismer Cloud|Prismer-AI/PrismerCloud
+AGT-0779|RED|erkamyaman/safe-anything|Find the holes before someone else does. A security reviewer for your code and y|erkamyaman/safe-anything
+AGT-0780|YELLOW|lobehub/awesome-rsi|A curated research map of Recursive Self-Improvement (RSI): models, agents, harn|lobehub/awesome-rsi
+AGT-0781|YELLOW|awlevin/typesafe-computer-use|Computer use for about $0.0002 a step: OCR the screen, classify the next action |awlevin/typesafe-computer-use
+AGT-0782|RED|grft-dev/graftcode|Connect any code. Call as dependency. The official repository for Graftcode: the|grft-dev/graftcode
+AGT-0783|YELLOW|caliber-labs/ai-setup|Continuously sync your AI setups with one command. Codebase tailor suited agent |caliber-labs/ai-setup
+AGT-0784|RED|apecloud/ApeRAG|ApeRAG: Production-ready GraphRAG with multi-modal indexing, AI agents, MCP supp|apecloud/ApeRAG
+AGT-0786|RED|jamro/tiny-engineer|A small desktop robot that brings an AI coding assistant to life, physically act|jamro/tiny-engineer
+AGT-0787|RED|kdlbs/kandev|AI Kanban & Development Environment. Orchestrate multiple agents, review changes|kdlbs/kandev
+AGT-0788|YELLOW|Agentshire/Agentshire|OpenClaw / QClaw plugin that visualizes AI agents as 3D NPCs in a game town — wi|Agentshire/Agentshire
+AGT-0789|RED|alexeyw/lot-map|Lot Map for Claude Code: a live map beside the chat that shows what the agent is|alexeyw/lot-map
+AGT-0790|YELLOW|neurogen-dev/NeuroAPI|NeuroAPI: российский AI API для Codex CLI и Claude Code — безопасные one-click у|neurogen-dev/NeuroAPI
+AGT-0791|YELLOW|jayminwest/overstory|Multi-agent orchestration for AI coding agents — pluggable runtime adapters for |jayminwest/overstory
+AGT-0793|RED|SmythOS/sre|The SmythOS Runtime Environment (SRE) is an open-source, cloud-native runtime fo|SmythOS/sre
+AGT-0794|RED|Arcadia-1/virtuoso-bridge-lite|Let AI agents drive Cadence Virtuoso and Spectre — locally or over SSH — via Pyt|Arcadia-1/virtuoso-bridge-lite
+AGT-0795|RED|XiaoLuoLYG/GOD|Govern, Observe, Direct - a real-time control room for agent societies|XiaoLuoLYG/GOD
+AGT-0796|YELLOW|wangzhishou/OneBox|A free AI agent & toolbox for Android / 一站式安卓 AI 智能体 & 工具箱|wangzhishou/OneBox
+AGT-0797|RED|hardness1020/learn-agent-architecture|Learn AI agents from scratch.|hardness1020/learn-agent-architecture
+AGT-0798|YELLOW|0xranx/OpenContext|A personal context store for AI agents and assistants—reuse your existing coding|0xranx/OpenContext
+AGT-0799|GREEN|AgenticHealthAI/Awesome-AI-Agents-for-Healthcare|Latest Advances on Agentic AI & AI Agents for Healthcare|AgenticHealthAI/Awesome-AI-Agents-for-Healthcare
+AGT-0800|RED|Kc1t/alethe-agents|Local-first desktop workspace for running Claude Code, Codex, Copilot and shells|Kc1t/alethe-agents
+AGT-0802|YELLOW|fatwang2/search2ai|Self-hosted search gateway for AI agents. Unified search, news and page extracti|fatwang2/search2ai
+AGT-0803|RED|nanocodexyz/nanocode|Frontier harness for durable agents: run Codex, Claude, Antigravity, and Pi in o|nanocodexyz/nanocode
+AGT-0805|YELLOW|hoangnb24/repository-harness|Turn any repo into an agent-ready workspace for Claude Code, Codex, Cursor, and |hoangnb24/repository-harness
+AGT-0809|RED|open-mercato/cezar|Open-source orchestrator and ADE for running Claude Code, Codex, OpenCode, Pi an|open-mercato/cezar
+AGT-0810|RED|stackql/stackql|Query, provision and operate Cloud, SaaS, API and Model Context Protocol (MCP) r|stackql/stackql
+AGT-0811|UNCHECKED|zinggAI/zingg|AI based entity resolution, identity resolution, master data management and dedu|zinggAI/zingg
+AGT-0813|RED|modu-ai/moai-adk|Agentic development kit for Claude Code — one moai skill runs plan → implement →|modu-ai/moai-adk
+AGT-0814|RED|100yenadmin/hermes-plan-mode|Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edi|100yenadmin/hermes-plan-mode
+AGT-0815|GREEN|dariubs/awesome-workflow-automation|A curated list of Workflow Automation Software, Engines and Tools|dariubs/awesome-workflow-automation
+AGT-0816|YELLOW|sums001/Windows-Copilot-API|An unofficial, OpenAI-compatible REST wrapper for the Windows Copilot interface,|sums001/Windows-Copilot-API
+AGT-0818|RED|AGenUI/AGenUI|Native A2UI Renderer for iOS/Android/HarmonyOS. High performance streaming Gener|AGenUI/AGenUI
+AGT-0819|RED|pnoker/iot-dc3|IoT DC3 — Connect the Physical World to AI. An open-source Industrial IoT Runtim|pnoker/iot-dc3
+AGT-0820|YELLOW|thesysdev/open-intelligent-ui|An open-source take on ChatGPT's Intelligent UI: answers stream as interactive U|thesysdev/open-intelligent-ui
+AGT-0821|RED|hoangsonww/Claude-Code-Agent-Monitor|🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, |hoangsonww/Claude-Code-Agent-Monitor
+AGT-0822|RED|puppyone-ai/puppyone-cloud|The cloud infrastructure behind puppyone. Hosts projects as Git repositories for|puppyone-ai/puppyone-cloud
+AGT-0823|YELLOW|polterguy/magic|Instant SECURE Full Stack Apps and AI Agents|polterguy/magic
+AGT-0824|RED|rustyardorg/rustyard|Free, open-source app store and package manager for Rust apps. Includes an MCP s|rustyardorg/rustyard
+AGT-0825|GREEN|e2b-dev/awesome-ai-sdks|A database of SDKs, frameworks, libraries, and tools for creating, monitoring, d|e2b-dev/awesome-ai-sdks
+AGT-0826|RED|mirabase/mirabase|Give your agents precise context. Mirabase is an open-source context system for |mirabase/mirabase
+AGT-0827|RED|dungngminh/simutil|Utilities for Android emulators, iOS simulators and real devices: launch, stream|dungngminh/simutil
+AGT-0828|RED|Continuum-AI-Corp/OrcaReplay|OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agen|Continuum-AI-Corp/OrcaReplay
+AGT-0829|RED|Chorus-AIDLC/Chorus|The Agent Harness for AI-Human Collaboration, inspired by the AI-DLC (AI-Driven |Chorus-AIDLC/Chorus
+AGT-0831|RED|zjunlp/LightMem|[ICLR 2026] LightMem: Lightweight and Efficient Memory-Augmented Generation|zjunlp/LightMem
+AGT-0832|RED|codepawl/crucible|Open WebGL2/WebGPU 3D engine and MCP server for AI agents|codepawl/crucible
+AGT-0833|YELLOW|amitshekhariitbhu/ai-system-design|AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Age|amitshekhariitbhu/ai-system-design
+AGT-0834|RED|Zen4-bit/Proxima|Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your codin|Zen4-bit/Proxima
+AGT-0835|YELLOW|i365dev/free4chat|Temporary rooms for Humans and AI Agents — run, supervise and steer Agent Tasks |i365dev/free4chat
+AGT-0836|RED|fcakyon/claude-codex-settings|Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agen|fcakyon/claude-codex-settings
+AGT-0837|UNCHECKED|ClawBio/ClawBio|🦖 ClawBio - The first bioinformatics-native AI agent skill library. Local-first.|ClawBio/ClawBio
+AGT-0839|YELLOW|cognizant-ai-lab/neuro-san-studio|A playground for neuro-san|cognizant-ai-lab/neuro-san-studio
+AGT-0840|RED|PrismorSec/prismor|Control plane for AI agents. Make agents take secure decisions. Observe or HITL |PrismorSec/prismor
+AGT-0841|YELLOW|looplj/reveric|Agent Native 一站式 AI 小说，短剧桌面创作工作台|looplj/reveric
+AGT-0842|RED|JJordan0C/owlr-ai|Watch Claude Code and Codex edit your code live in VS Code: every edit replayed,|JJordan0C/owlr-ai
+AGT-0843|YELLOW|Spark-To-Paper-Skills/paperjury|Pre-submission AI review stress-test for research papers. A Claude Code skill: r|Spark-To-Paper-Skills/paperjury
+AGT-0844|YELLOW|browserable/browserable|Open source and self-hostable browser automation library for AI agents|browserable/browserable
+AGT-0846|RED|sipyourdrink-ltd/bernstein|Open-source AI agent governance. Write the rules declaratively, Bernstein enforc|sipyourdrink-ltd/bernstein
+AGT-0847|RED|cuga-project/cuga-agent|CUGA is an open-source generalist agent harness for the enterprise, supporting c|cuga-project/cuga-agent
+AGT-0848|RED|Human-Agent-Society/CORAL|Open-source autoresearch powered by autonomous coding agents. Run Claude Code, O|Human-Agent-Society/CORAL
+AGT-0849|RED|matthiasn/lotti|A private logbook with a staff of personal AI assistants. Agents read what you r|matthiasn/lotti
+AGT-0850|RED|OpenLAIR/dr-claw|A Super AI Lab with massive AI Doctors as Assistants. Best IDE for Research via |OpenLAIR/dr-claw
+AGT-0851|YELLOW|FranciscoMoretti/chat-js|The building blocks for your AI app|FranciscoMoretti/chat-js
+AGT-0852|RED|perplexityai/numbat|Visibility into AI agent activity on endpoints, with on-device detection, option|perplexityai/numbat
+AGT-0854|RED|Azure/agent-landing-zone|Enterprise-grade landing zone for AI agent applications on Azure. Deploy the sec|Azure/agent-landing-zone
+AGT-0855|RED|volcengine/SearchCLI|Open CLI for integrating AI search, recommendation, and conversational retrieval|volcengine/SearchCLI
+AGT-0856|YELLOW|dapr/dotnet-sdk|Dapr SDK for .NET. Build .NET microservices and C# workflows with durable execut|dapr/dotnet-sdk
+AGT-0858|RED|withkynam/vibecode-pro-max-kit|Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, prod|withkynam/vibecode-pro-max-kit
+AGT-0859|RED|TrafficGuard/typedai|TypeScript AI platform with AI chat, Autonomous agents, Software developer agent|TrafficGuard/typedai
+AGT-0860|RED|CodingFeng101/CanvasAnvil|CanvasAnvil is an open source AI diagram maker and flowchart generator - an infi|CodingFeng101/CanvasAnvil
+AGT-0861|YELLOW|Ido-Levi/Hephaestus|Semi-Structured Agentic Framework. Workflows build themselves as agents discover|Ido-Levi/Hephaestus
+AGT-0862|YELLOW|NB-Corp/gpt-with-taste|Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — f|NB-Corp/gpt-with-taste
+AGT-0863|RED|lee-to/ai-factory|You want to build with AI, but setting up the right context, prompts, and workfl|lee-to/ai-factory
+AGT-0864|YELLOW|NirDiamant/Agent_Memory_Techniques|Agent memory for LLMs: 30 runnable Jupyter notebooks covering conversation buffe|NirDiamant/Agent_Memory_Techniques
+AGT-0865|RED|gotempsh/temps|AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resen|gotempsh/temps
+AGT-0866|RED|pikpikcu/airecon|AIRecon is an autonomous cybersecurity agent that combines a self-hosted Large L|pikpikcu/airecon
+AGT-0868|RED|hashgraph-online/hol-guard|Save up to 70% on your token spend and secure your AI Agent with an open-source |hashgraph-online/hol-guard
+AGT-0869|UNCHECKED|LazyAGI/LazyMind|An AI Skill Runtime for knowledge-intensive work which makes everything under yo|LazyAGI/LazyMind
+AGT-0870|RED|Agent-Field/SWE-AF|Autonomous software engineering fleet of AI agents for production-grade PRs on A|Agent-Field/SWE-AF
+AGT-0871|YELLOW|TIGER-AI-Lab/WebsiteBench|Can AI agents rebuild websites through browser exploration?|TIGER-AI-Lab/WebsiteBench
+AGT-0872|RED|agents-universe/agents-universe|不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文|agents-universe/agents-universe
+AGT-0873|RED|DeepMyst/Mysti|AI coding dream team of agents for VS Code. Claude Code + openai Codex collabora|DeepMyst/Mysti
+AGT-0874|YELLOW|ShaikhWarsi/free-ai-tools|Curated list of free and low cost AI tools, LLM APIs, IDEs, agents, and infrastr|ShaikhWarsi/free-ai-tools
+AGT-0875|GREEN|alchaincyf/loop-engineering-orange-book|别再问我什么是 Loop Engineering — 橙皮书系列。A plain-language guide to loop engineering (中文 |alchaincyf/loop-engineering-orange-book
+AGT-0880|RED|zeenie-ai/OpenCompany|Self-improving AI Employees for everyone|zeenie-ai/OpenCompany
+AGT-0881|RED|vstorm-co/pydantic-deepagents|Open-source, self-hosted Claude Code - a terminal AI assistant and the Python fr|vstorm-co/pydantic-deepagents
+AGT-0882|RED|blogminhquy/javis-os|Sem descrição no repositório.|blogminhquy/javis-os
+AGT-0883|RED|data-goblin/power-bi-agentic-development|Power BI AI skills and Power BI agents for Claude Code and GitHub Copilot: a plu|data-goblin/power-bi-agentic-development
+AGT-0884|RED|asklokesh/loki-mode|Autonomous software factory. Give it a GitHub issue, a spec or a one-line task; |asklokesh/loki-mode
+AGT-0885|RED|johannesjo/parallel-code|Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then|johannesjo/parallel-code
+AGT-0886|YELLOW|StanislavV01/pdfctx|Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBenc|StanislavV01/pdfctx
+AGT-0887|RED|chriswritescode-dev/opencode-manager|A self-hosted command center for OpenCode. Sessions, git, terminal, and schedule|chriswritescode-dev/opencode-manager
+AGT-0888|YELLOW|Mininglamp-OSS/octo-server|🐙 The Go backend powering OCTO — an open workplace built for humans × AI agents.|Mininglamp-OSS/octo-server
+AGT-0890|YELLOW|sodiumsun/agenttrail|Local observability for AI coding agents. Agenttrail Map shows your project as a|sodiumsun/agenttrail
+AGT-0891|RED|dapr/quickstarts|Runnable Dapr quickstarts and tutorials in C#, Go, Java, JavaScript and Python. |dapr/quickstarts
+AGT-0892|RED|Jwuthri/Tracely-ai|Trace-native CI/CD for AI agents — production failures become regression tests t|Jwuthri/Tracely-ai
+AGT-0893|RED|secfoo-com/secfoo|The open-source cybersecurity digital worker: an AI security engineer for develo|secfoo-com/secfoo
+AGT-0894|RED|nuphos/nuphos|Open-source Grok Bot alternative for teams. Always-on bots that run on your Clau|nuphos/nuphos
+AGT-0895|YELLOW|digitalknk/openclaw-runbook|Unofficial OpenClaw runbook for running agents day to day without burning money,|digitalknk/openclaw-runbook
+AGT-0896|RED|fwdai/rowel|An on-device encrypted vault for your sensitive data: a local-first secrets and |fwdai/rowel
+AGT-0897|YELLOW|sherwinvishesh/Intelligent-Model-Router|Stop paying top-model prices for easy prompts. A free, open-source router scores|sherwinvishesh/Intelligent-Model-Router
+AGT-0898|RED|alfredxw/denova|Your One-Stop AI Workbench for Novel Writing and Role-Playing.|alfredxw/denova
+AGT-0899|RED|SylphxAI/anymd|Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTM|SylphxAI/anymd
+AGT-0900|GREEN|avinash201199/free-ai-agents-resources|Free AI Agents Resources – Your All-in-One 2026 Learning Hub|avinash201199/free-ai-agents-resources
+AGT-0901|RED|bubblelabai/BubbleLab|Open-core workflow engine powering Bubble Lab — and fully runnable, hostable, an|bubblelabai/BubbleLab
+AGT-0903|YELLOW|Evokoa/pgGraph|Open-source graph database superpowers for your existing Postgres data.|Evokoa/pgGraph
+AGT-0904|YELLOW|pguso/agents-from-scratch|Build AI agents from first principles using a local LLM - no frameworks, no clou|pguso/agents-from-scratch
+AGT-0905|GREEN|VoAPI/VoAPI|🎉 全新下一代高颜值、高性能、高扩展的智能AI大模型API聚合分发系统 / A new next-generation high-value, high-per|VoAPI/VoAPI
+AGT-0906|RED|Zfinix/eleven|Agent-first reverse engineering for macOS, Windows and Linux: any ACP agent read|Zfinix/eleven
+AGT-0907|RED|Continuum-AI-Corp/OrcaPromptVault|The open archive of how AI agents actually work. A versioned, verifiable archive|Continuum-AI-Corp/OrcaPromptVault
+AGT-0910|RED|openops-cloud/openops|The batteries-included, No-Code FinOps automation platform, with the AI you trus|openops-cloud/openops
+AGT-0911|RED|wangrongding/SuperHive|An open-source shared workspace for humans and AI coding agents. Run it on your |wangrongding/SuperHive
+AGT-0912|YELLOW|andrepimenta/claude-code-chat|Beautiful Claude Code Chat Interface for VS Code|andrepimenta/claude-code-chat
+AGT-0913|GREEN|WecoAI/awesome-autoresearch|Curated list of AutoResearch use cases with optimization traces and open source |WecoAI/awesome-autoresearch
+AGT-0914|YELLOW|docker/compose-for-agents|Build and run AI agents using Docker Compose. A collection of ready-to-use examp|docker/compose-for-agents
+AGT-0915|RED|vstorm-co/agenticos|Open-source, self-hosted AI agent platform for your company's AI teammates. Buil|vstorm-co/agenticos
+AGT-0916|RED|rogue-security/rogue|AI Agent Evaluator & Red Team Platform|rogue-security/rogue
+AGT-0917|RED|sergebulaev/instagram-skills|Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks|sergebulaev/instagram-skills
+AGT-0918|YELLOW|tangency-labs/fieldcraft|One open-source modeler for structures, heat and fluids, built from scratch in p|tangency-labs/fieldcraft
+AGT-0919|RED|sherwinvishesh/clara|Project management for software teams that work with coding agents. The board is|sherwinvishesh/clara
+AGT-0920|YELLOW|shanraisshan/codex-cli-best-practice|from vibe coding to agentic engineering - practice makes codex perfect|shanraisshan/codex-cli-best-practice
+AGT-0921|RED|bytechefhq/bytechef|Open-source AI agents and workflow automation. Self-host or embed in your SaaS. |bytechefhq/bytechef
+AGT-0922|YELLOW|Electricitysheep/dsh-handbook|DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PD|Electricitysheep/dsh-handbook
+AGT-0923|YELLOW|persiyanov/herdr-reviewr|Review your agent's diff in a terminal pane and send comments back to Claude Cod|persiyanov/herdr-reviewr
+AGT-0924|YELLOW|openflowkit/openflowkit|Free, open-source diagram canvas. Draw it, write it as code (Mermaid, D2, Struct|openflowkit/openflowkit
+AGT-0925|RED|pipelab-org/pipelock|Open-source AI agent firewall for MCP security and agent egress. Scans mediated |pipelab-org/pipelock
+AGT-0926|RED|kitlangton/scrawl|Show an agent a problem: mark up, record, send|kitlangton/scrawl
+AGT-0927|GREEN|CelaDaniel/free-ai-resources-x|🌟 A curated collection of free, high quality AI tools 🤖, APIs 🔗, datasets 📊, and|CelaDaniel/free-ai-resources-x
+AGT-0928|YELLOW|metaskills/experts|Experts.js is the easiest way to create and deploy OpenAI's Assistants and link |metaskills/experts
+AGT-0929|RED|clawkwork/clawk|Give coding agents a disposable Linux VM, not your laptop|clawkwork/clawk
+AGT-0930|RED|mainplane-ai/mainplane|Open-source AI agent harness: Mainplane lets you orchestrate bots with your own |mainplane-ai/mainplane
+AGT-0931|RED|lennybase/browsernode|🌐 Make websites accessible for AI agents. Automate tasks online with ease.|lennybase/browsernode
+AGT-0932|YELLOW|DevnorsAI/devnors-data-python|Python SDK：一个 API Key 调用裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填|DevnorsAI/devnors-data-python
+AGT-0933|RED|opentabs-dev/opentabs|Browser automation clicks buttons. OpenTabs calls APIs.|opentabs-dev/opentabs
+AGT-0934|RED|tensorlakeai/tensorlake|Tensorlake is a serverless runtime for sandboxes and deploying background agenti|tensorlakeai/tensorlake
+AGT-0936|YELLOW|leopard627/fire-your-seo-agency|Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO|leopard627/fire-your-seo-agency
+AGT-0937|YELLOW|furkan/dockerlings|learn docker in your agent (or terminal or browser), with bite sized exercises|furkan/dockerlings
+AGT-0938|RED|runesleo/x-reader|Universal content reader MCP Server for 10+ platforms|runesleo/x-reader
+AGT-0939|RED|MayDay-wpf/snow-cli|Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, a|MayDay-wpf/snow-cli
+AGT-0940|RED|Continuum-AI-Corp/Orca-AI-Incident-Archive|An open database of real-world AI agent incidents.|Continuum-AI-Corp/Orca-AI-Incident-Archive
+AGT-0941|RED|ai-timon/timon|Timon is an Agentic Workstation that lets you orchestrate all your AI agents in |ai-timon/timon
+AGT-0942|RED|useagenthq/useagent|Open-source AI coworkers and the open-source Devin alternative. Each one runs Cl|useagenthq/useagent
+AGT-0943|RED|guanyang/open-agent-hub|A lightweight, zero-dependency CLI tool to manage and activate capabilities for |guanyang/open-agent-hub
+AGT-0944|GREEN|Evolink-AI/awesome-openclaw-usecases-moltbook|📚 Real-world OpenClaw automation examples from Moltbook|Evolink-AI/awesome-openclaw-usecases-moltbook
+AGT-0945|RED|dapr/docs|Source for the Dapr documentation at docs.dapr.io. Guides, tutorials and API ref|dapr/docs
+AGT-0946|YELLOW|tastyeffectco/sandboxd|Open-source, self-hosted AI app builder — an agent builds real apps in isolated |tastyeffectco/sandboxd
+AGT-0947|RED|repoprompt/repoprompt-ce|Community edition of RepoPrompt: a native macOS context engineering app for AI c|repoprompt/repoprompt-ce
+AGT-0949|RED|Cygnux-Labs/Tracekit|Tracekit records what your AI agents do, decides each tool call before it runs, |Cygnux-Labs/Tracekit
+AGT-0950|GREEN|jjang-ai/mlxstudio|MLX Studio - Easiest way to run LLM's on your Mac. All in one engine.|jjang-ai/mlxstudio
+AGT-0951|YELLOW|jaikydota/BullFlow|推量牛 BullFlow — 开源企业级 RAG 解决方案：从企业知识库、营销内容自动化生产到全域内容分发 / Open-source enterprise R|jaikydota/BullFlow
+AGT-0952|YELLOW|victordibia/autogen-ui|Web UI for AutoGen (A Framework Multi-Agent LLM Applications)|victordibia/autogen-ui
+AGT-0953|YELLOW|hex/claude-council|Claude Code plugin that asks several AI coding agents the same question and show|hex/claude-council
+AGT-0956|YELLOW|alikon-art/DeterminFlow|A production-oriented AI workflow runtime for building, validating, recovering, |alikon-art/DeterminFlow
+AGT-0957|RED|handbook-academy/engineering-handbook|Open-source High-Level System Design, DSA, and AI Engineering handbooks. CC BY-S|handbook-academy/engineering-handbook
+AGT-0958|RED|NVIDIA/AutoFA|Research preview: Diagnose known failure modes and uncover emerging ones in agen|NVIDIA/AutoFA
+AGT-0959|RED|jarrodwatts/claude-delegator|Delegate tasks to Codex and Gemini directly from within Claude Code.|jarrodwatts/claude-delegator
+AGT-0960|YELLOW|komal-SkyNET/claude-skill-homeassistant|Claude Code skill to supercharge and manage all Home Assistant workflows|komal-SkyNET/claude-skill-homeassistant
+AGT-0961|RED|NousResearch/hermes-official-plugins|☤ The official plugins for Hermes Agent, built and maintained by Nous Research: |NousResearch/hermes-official-plugins
+AGT-0963|RED|gfydfhcf/wechat-ilink-muse-bridge|把 Muse（Meta 个人 AI 助理）接进微信：腾讯官方 iLink 协议、长轮询秒级收消息、连发消息合并、主动推送、媒体断点续传|gfydfhcf/wechat-ilink-muse-bridge
+AGT-0964|YELLOW|wanshuiyin/HERO-Anti-OverDefense|HERO = Hashing · Edge cases · Rubrics · Overbuild — the four shapes coding agent|wanshuiyin/HERO-Anti-OverDefense
+AGT-0965|RED|lumtekvn/lumreels|Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), ren|lumtekvn/lumreels
+AGT-0966|RED|bgauryy/octocode|Code research platform for AI agents; find, understand, and prove context across|bgauryy/octocode
+AGT-0968|YELLOW|MaxHu-xuan/task-state-guard|Reconcile stuck AI-agent tasks after restarts and timeouts. Preview SQLite chang|MaxHu-xuan/task-state-guard
+AGT-0969|RED|keli-wen/agy-staff|Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code, Op|keli-wen/agy-staff
+AGT-0970|YELLOW|inngest/agent-kit|AgentKit: Build multi-agent networks in TypeScript with deterministic routing an|inngest/agent-kit
+AGT-0971|GREEN|nexscope-ai/Amazon-Skills|Free AI agent skills for Amazon sellers— keyword research, competitor analysis, |nexscope-ai/Amazon-Skills
+AGT-0972|YELLOW|principia-ai/WriteHERE|An Open-Source AI Writing Project.|principia-ai/WriteHERE
+AGT-0973|YELLOW|kdcokenny/ocx|OpenCode extension manager with portable, isolated profiles. Your setup, anywher|kdcokenny/ocx
+AGT-0975|RED|since2006/shell-rs|High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager|since2006/shell-rs
+AGT-0976|YELLOW|markfulton/ai-employees|Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Cod|markfulton/ai-employees
+AGT-0977|RED|kossakovsky/selfhost-ai|One-command installer for a self-hosted AI stack on your own server: n8n, Ollama|kossakovsky/selfhost-ai
+AGT-0978|RED|juggler-ai/juggler|The Juggler Code Agent|juggler-ai/juggler
+AGT-0979|RED|genex-games/genex-desktop|Open-source desktop app for AI-native game dev. Build in Unreal Engine, Unity, G|genex-games/genex-desktop
+AGT-0981|YELLOW|TryCaspian/caspian-sdk|Agent communication SDK. The open-source agent communication layer for AI agents|TryCaspian/caspian-sdk
+AGT-0983|RED|curiousily/AI-Bootcamp|Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs|curiousily/AI-Bootcamp
+AGT-0984|YELLOW|0xK3vin/MegaMemory|Persistent project knowledge graph for coding agents. MCP server with semantic s|0xK3vin/MegaMemory
+AGT-0985|RED|EricTechPro/super-board|Autonomous GitHub Project build → QA → review loop for Claude Code. One-line ins|EricTechPro/super-board
+AGT-0986|RED|hridaya423/kelvin|PCB design, reimagined. A free, open-source PCB design tool in Rust that opens a|hridaya423/kelvin
+AGT-0987|RED|Pipelex/pipelex|Build AI methods with your coding agent, then run them anywhere: as an MCP for c|Pipelex/pipelex
+AGT-0988|RED|juspay/xyne-spaces|The AI Org-OS — a collaborative platform for humans and agents. Explore: https:/|juspay/xyne-spaces
+AGT-0989|RED|SethGammon/Citadel|The operating layer for Claude Code + OpenAI Codex: persistent project memory, i|SethGammon/Citadel
+AGT-0991|RED|toby-bridges/api-relay-audit|Local security audit for AI API relays and LLM proxies: detects prompt injection|toby-bridges/api-relay-audit
+AGT-0992|GREEN|777genius/claude-code-source-code|Claude code source code|777genius/claude-code-source-code
+AGT-0994|RED|Jakedismo/codegraph-rust|100% Rust implementation of code graphRAG with blazing fast AST+FastML parsing, |Jakedismo/codegraph-rust
+AGT-0995|YELLOW|sunbigfly/ppt-agent-skills|A code-driven presentation generation framework. 像构建软件工程一样生成演示文稿。|sunbigfly/ppt-agent-skills
+AGT-0996|RED|chipfighter/context-attachment-manager|Multimodal context management for long AI agent tasks. Codex and Claude Code can|chipfighter/context-attachment-manager
+AGT-0997|RED|Dicklesworthstone/claude_code_agent_farm|Orchestration framework for running 20+ Claude Code agents in parallel: automate|Dicklesworthstone/claude_code_agent_farm
+AGT-0998|YELLOW|Zfinix/another|Mirror and control Android phones from your Mac, with an MCP server for AI agent|Zfinix/another
+AGT-0999|RED|alirezarezvani/claude-code-skill-factory|Claude Code Skill Factory — A powerful open-source toolkit for building and depl|alirezarezvani/claude-code-skill-factory
+AGT-1000|RED|LvcidPsyche/auto-browser|Give your AI agent a real browser — with a human in the loop. Open-source MCP-na|LvcidPsyche/auto-browser
+AGT-1015|YELLOW|MigoXLab/dingo|Dingo: A Comprehensive AI Data, Model and Application Quality Evaluation Tool|MigoXLab/dingo
+AGT-1009|YELLOW|dannote/figma-use|Control Figma from the command line. Full read/write access for AI agents — crea|dannote/figma-use
+AGT-1013|RED|capsulerun/runtime|Secure runtime to sandbox AI agent tasks. Run untrusted code in isolated WebAsse|capsulerun/runtime
+AGT-1016|RED|Atomic-Mail/atomic-mail-agentic|Let your agents read, send, and react to email autonomously, without human invol|Atomic-Mail/atomic-mail-agentic
+AGT-1004|RED|api7/aisix|Open-source AI gateway for LLMs & AI agents, built in Rust. One OpenAI-compatibl|api7/aisix

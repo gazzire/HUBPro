@@ -5,11 +5,27 @@ Use the links below to answer what the person asks. Answer in their language.
 
 ## Catalog of skills, MCP servers, agents and plugins (Alexandria)
 List of files: https://gazzire.github.io/HUBPro/catalog/index.txt
-Skills: https://gazzire.github.io/HUBPro/catalog/skills-1.txt and https://gazzire.github.io/HUBPro/catalog/skills-2.txt
-MCP servers: https://gazzire.github.io/HUBPro/catalog/mcp-1.txt and https://gazzire.github.io/HUBPro/catalog/mcp-2.txt
-Agents: https://gazzire.github.io/HUBPro/catalog/agents-1.txt and https://gazzire.github.io/HUBPro/catalog/agents-2.txt
-Plugins: https://gazzire.github.io/HUBPro/catalog/plugins-1.txt
-Reverse engineering: https://gazzire.github.io/HUBPro/catalog/reverse-engineering-1.txt and https://gazzire.github.io/HUBPro/catalog/reverse-engineering-2.txt
+### Skills (4 files, read all of them before saying something is not there)
+https://gazzire.github.io/HUBPro/catalog/skills-1.txt
+https://gazzire.github.io/HUBPro/catalog/skills-2.txt
+https://gazzire.github.io/HUBPro/catalog/skills-3.txt
+https://gazzire.github.io/HUBPro/catalog/skills-4.txt
+### MCP servers (4 files, read all of them before saying something is not there)
+https://gazzire.github.io/HUBPro/catalog/mcp-1.txt
+https://gazzire.github.io/HUBPro/catalog/mcp-2.txt
+https://gazzire.github.io/HUBPro/catalog/mcp-3.txt
+https://gazzire.github.io/HUBPro/catalog/mcp-4.txt
+### Agents (3 files, read all of them before saying something is not there)
+https://gazzire.github.io/HUBPro/catalog/agents-1.txt
+https://gazzire.github.io/HUBPro/catalog/agents-2.txt
+https://gazzire.github.io/HUBPro/catalog/agents-3.txt
+### Plugins (1 files, read all of them before saying something is not there)
+https://gazzire.github.io/HUBPro/catalog/plugins-1.txt
+### Reverse engineering (3 files, read all of them before saying something is not there)
+https://gazzire.github.io/HUBPro/catalog/reverse-engineering-1.txt
+https://gazzire.github.io/HUBPro/catalog/reverse-engineering-2.txt
+https://gazzire.github.io/HUBPro/catalog/reverse-engineering-3.txt
+
 Risk findings of one item: https://gazzire.github.io/Alexandria-Biblioteca/detalhes/CODE.json (replace CODE, for example SKL-0003)
 
 ## GitHub (replace OWNER, REPO, WORDS)

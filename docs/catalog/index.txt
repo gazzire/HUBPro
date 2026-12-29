@@ -1,10 +1,16 @@
 # HUBPro catalog files, copied on 2026-12-29. Official and most popular items come first.
 - https://gazzire.github.io/HUBPro/catalog/skills-1.txt
 - https://gazzire.github.io/HUBPro/catalog/skills-2.txt
+- https://gazzire.github.io/HUBPro/catalog/skills-3.txt
+- https://gazzire.github.io/HUBPro/catalog/skills-4.txt
 - https://gazzire.github.io/HUBPro/catalog/mcp-1.txt
 - https://gazzire.github.io/HUBPro/catalog/mcp-2.txt
+- https://gazzire.github.io/HUBPro/catalog/mcp-3.txt
+- https://gazzire.github.io/HUBPro/catalog/mcp-4.txt
 - https://gazzire.github.io/HUBPro/catalog/agents-1.txt
 - https://gazzire.github.io/HUBPro/catalog/agents-2.txt
+- https://gazzire.github.io/HUBPro/catalog/agents-3.txt
 - https://gazzire.github.io/HUBPro/catalog/plugins-1.txt
 - https://gazzire.github.io/HUBPro/catalog/reverse-engineering-1.txt
 - https://gazzire.github.io/HUBPro/catalog/reverse-engineering-2.txt
+- https://gazzire.github.io/HUBPro/catalog/reverse-engineering-3.txt

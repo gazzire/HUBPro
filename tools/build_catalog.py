@@ -10,7 +10,7 @@ from hubpro import library
 
 OUT = ROOT / "docs" / "catalog"
 SITE = "https://gazzire.github.io/HUBPro/catalog/"
-LIMIT = 80000  # characters per file, so a link reader gets the whole file
+LIMIT = 38000  # characters per file, so a link reader gets the whole file
 TYPES = {"Skill": "skills", "MCP": "mcp", "Agente": "agents",
          "Plugin": "plugins", "Engenharia Reversa": "reverse-engineering"}
 RISK = {"VERDE": "GREEN", "AMARELO": "YELLOW", "VERMELHO": "RED"}
