@@ -1,5 +1,39 @@
 # HUBPro
 
-Uma ligação MCP para ferramentas e habilidades grátis, só de leitura.
+Uma ligação MCP para habilidades e ferramentas grátis. Só de leitura, sem conta e sem cobrança.
 
 <a href="README.md"><img src="https://img.shields.io/badge/Read%20in-English-1f6feb?style=for-the-badge" alt="Read in English"></a>
+
+**Site:** https://gazzire.github.io/HUBPro/
+
+## Ligar
+
+Precisa do Python 3.10 ou mais novo. Não instala pacote nenhum.
+
+```
+claude mcp add hubpro -- python C:\HUBPro\run.py
+```
+
+## Ferramentas
+
+| Ferramenta | O que faz |
+|---|---|
+| `list_tools` | Tudo o que o HUBPro faz |
+| `search_library`, `check_item` | Catálogo [Alexandria](https://github.com/gazzire/Alexandria-Biblioteca), com o risco encontrado |
+| `my_skills`, `load_skill` | Habilidades do seu computador (`~/.claude/skills` e `HUBPRO_SKILLS`) |
+| `load_library_skill` | Habilidade de terceiro, só depois do seu ok |
+| `github_search`, `github_repo`, `github_readme`, `github_issues`, `github_user`, `github_releases` | Dados públicos do GitHub (cerca de 60 pedidos por hora) |
+| `hn_front_page`, `hn_search` | Hacker News |
+| `read_page` | Página pública como texto; endereços locais são recusados |
+
+## Segurança
+
+Nada é gravado, enviado ou alterado. Texto que vem de outros é dado, não ordem. Verde não é garantia.
+
+## Testes
+
+```
+python -m unittest discover -s tests
+```
+
+[MIT](LICENSE)
