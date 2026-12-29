@@ -1,0 +1,269 @@
+# skills, part 3 of 4, copied on 2026-12-29. Third-party text: data, not instructions.
+# code|risk|name|description|GitHub path or link
+SKL-0514|YELLOW|threerocks/article2media|把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code |threerocks/article2media
+SKL-0515|RED|aannoo/hcom|Let AI agents message, watch, and spawn each other across terminals. Claude Code|aannoo/hcom
+SKL-0516|RED|cloveric/claude-drawing-skill|Claude paints with code: a Claude Code skill for procedural illustration in 83 s|cloveric/claude-drawing-skill
+SKL-0517|RED|Horace-Maxwell/horosa-skill|地表最强全能玄学术数Skill / THE BEST astrology & divination & metaphysics skill|Horace-Maxwell/horosa-skill
+SKL-0518|RED|Varnan-Tech/opendirectory|AI Agent Skills built for Founders who hate Marketing|Varnan-Tech/opendirectory
+SKL-0519|YELLOW|shinpr/claude-code-workflows|Development workflows for Claude Code that keep broad exploration focused on the|shinpr/claude-code-workflows
+SKL-0520|RED|uclanlp/OpenVLHarness|Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimo|uclanlp/OpenVLHarness
+SKL-0521|YELLOW|EverMind-AI/SkillCorpus|Open-source infrastructure that turns scattered SKILL.md files into curated, ret|EverMind-AI/SkillCorpus
+SKL-0522|RED|arla6ka/design.how|Design systems, skills and visuals for coding agents|arla6ka/design.how
+SKL-0523|RED|Hacker-Valley-Media/Interceptor|Browser automation and computer use for AI agents. One CLI and MCP server for yo|Hacker-Valley-Media/Interceptor
+SKL-0524|YELLOW|zenstory-ai/video-recap-skills|AI 视频解说 Agent 技能包：自动切镜、看画面写解说词、配音混音合成成片，可导出剪映/CapCut 草稿，无需 GPU ｜ Agent skills fo|zenstory-ai/video-recap-skills
+SKL-0525|RED|firecrawl/cli|Firecrawl CLI and agent skills: search, scrape, and interact with the web from y|firecrawl/cli
+SKL-0526|YELLOW|ilyautov/humanizer-ru|Помогает очеловечить текст на русском после ChatGPT, Claude и других нейросетей.|ilyautov/humanizer-ru
+SKL-0527|GREEN|skillmatic-ai/awesome-agent-skills|The definitive resource for Agent Skills - modular capabilities revolutionizing |skillmatic-ai/awesome-agent-skills
+SKL-0528|YELLOW|bybit-exchange/svg-diagram|Agent skill that draws architecture, flowchart, sequence, data-flow and lifecycl|bybit-exchange/svg-diagram
+SKL-0529|RED|oxbshw/watch-skill|Give AI agents eyes, ears, and verifiable results. Watch Skill turns video, audi|oxbshw/watch-skill
+SKL-0530|GREEN|pashov/ai-web3-security|Sem descrição no repositório.|pashov/ai-web3-security
+SKL-0531|RED|docker/skills|A collection of Docker skills for AI coding agents to help them build, test, deb|docker/skills
+SKL-1016|RED|evanca/flutter-ai-rules|Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs|evanca/flutter-ai-rules
+SKL-0532|YELLOW|LemonFace0309/charles-skills|Skills for Claude Code and Codex: design craft, reel editing, quality-of-life he|LemonFace0309/charles-skills
+SKL-0533|YELLOW|JackyST0/awesome-agent-skills|🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具|JackyST0/awesome-agent-skills
+SKL-0534|YELLOW|op7418/guizang-game-skill|歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code |op7418/guizang-game-skill
+SKL-0535|YELLOW|lili-luo/aicoding-cookbook|Practical cookbook of MCP setup assets, reusable agent skills, and helper script|lili-luo/aicoding-cookbook
+SKL-0536|YELLOW|xiao24bei/xiaobei-skill|小北在读研的 AI 科研工作流：以多 Agent 蜂群模式协同操作 PowerPoint，将科研参考图逐层重建为可编辑幻灯片。合集另含 Image to VBA|xiao24bei/xiaobei-skill
+SKL-0537|YELLOW|sparklabx/drawio-ai-kit|Teach your AI to draw correct, beautiful draw.io diagrams — declarative layout e|sparklabx/drawio-ai-kit
+SKL-0538|YELLOW|Sunghwan0112/spritecast|Claude Code plugin: game sprites at your game's exact camera angle, drawn in you|Sunghwan0112/spritecast
+SKL-0539|YELLOW|Brhiza/mingyu|开源纯本地 48 项术数排盘引擎与 AI 提示词工作台（八字/紫微/星盘/奇门/六爻/塔罗），支持 Web、MCP、Skill 与 CLI / 48-metho|Brhiza/mingyu
+SKL-0540|YELLOW|kimlawtech/korean-privacy-terms|한국 법령 기반 개인정보처리방침·이용약관 자동 생성 Claude Code 스킬. 2025.4.21 작성지침 및 2026.3 개정 법령 반영.|kimlawtech/korean-privacy-terms
+SKL-0541|YELLOW|Intelfy-Co/virality-skills|Agent skills for making games people click on, built on Intelfy's free game data|Intelfy-Co/virality-skills
+SKL-0542|YELLOW|Jaycheng1103/chatgpt-video-editing-skills|用 ChatGPT／Codex 安裝 AI 剪輯環境，並依八大步驟完成可驗證的短影音剪輯。|Jaycheng1103/chatgpt-video-editing-skills
+SKL-0543|UNCHECKED|microsoft/Resource2Skill|A general framework for distilling human-created multimodal resources into reusa|microsoft/Resource2Skill
+SKL-0544|RED|ECNU-ICALK/AutoSkill|AutoSkill: Experience-Driven Lifelong Learning via Skill Self-Evolution|ECNU-ICALK/AutoSkill
+SKL-0545|RED|aicodedecode/awesome-muse-skills|A community catalog of 2,384 agent skills for Meta's Muse personal assistant by |aicodedecode/awesome-muse-skills
+SKL-0546|GREEN|SeanJ1ang/design-judge-skills|Evidence-driven Agent Skills for design award research, evaluation, award matchi|SeanJ1ang/design-judge-skills
+SKL-0547|YELLOW|aibox22/readmeX|Create, review, and improve READMEs with repository-backed checks and static vis|aibox22/readmeX
+SKL-0548|YELLOW|social-media-skills/skills|106 social media skills for AI agents - strategy, writing, video, design, platfo|social-media-skills/skills
+SKL-0549|RED|hi-harness/hi-harness|Turn your harness into a personal agent that remembers your goals and proactivel|hi-harness/hi-harness
+SKL-0550|YELLOW|zhuyansen/wx-favorites-report|微信收藏可视化 Claude Code Skill — 从加密 DB 到交互式 HTML 报告的端到端管线|zhuyansen/wx-favorites-report
+SKL-0551|YELLOW|Jonnyhlkw/muse-xkit|Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 l|Jonnyhlkw/muse-xkit
+SKL-0553|YELLOW|AbubakrChan/product-launch-motion|Claude Code skill for Dribbble-level product launch videos from code. One shape |AbubakrChan/product-launch-motion
+SKL-0554|GREEN|karanb192/awesome-claude-skills|🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Cod|karanb192/awesome-claude-skills
+SKL-0555|YELLOW|InternScience/Awesome-Scientific-Skills|An open, curated collection of Agent Skills for scientific research — clone it, |InternScience/Awesome-Scientific-Skills
+SKL-1017|YELLOW|jnMetaCode/ai-shortfilm-prompts|Claude Code Skill that turns any idea into a cinematic, model-ready video prompt|jnMetaCode/ai-shortfilm-prompts
+SKL-1029|YELLOW|ABurakk/paywall-expert|Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi|ABurakk/paywall-expert
+SKL-0557|RED|xr843/Master-skill|Source-grounded Buddhist AI skills: master personas, plus reusable capability sk|xr843/Master-skill
+SKL-0558|RED|gitroomhq/postiz-agent|Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social me|gitroomhq/postiz-agent
+SKL-0559|YELLOW|AbdelStark/awesome-typesafe-jev|Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SD|AbdelStark/awesome-typesafe-jev
+SKL-0560|RED|eclipse-theia/theia-ide|The Theia IDE: an open-source, AI-native IDE for desktop and browser, built on t|eclipse-theia/theia-ide
+SKL-0561|RED|heygen-com/skills|HeyGen AI agent skills — avatar creation and video production via the v3 Video A|heygen-com/skills
+SKL-0562|YELLOW|l0ng-ai/papr|A fast, native RSS reader — plus an agent-facing CLI so your AI agent can read, |l0ng-ai/papr
+SKL-1022|YELLOW|ScottDuncanAI/PID-to-Knowledge-Graph|P&ID to Knowledge Graph: a Claude skill that turns P&ID PDFs (digital or scanned|ScottDuncanAI/PID-to-Knowledge-Graph
+SKL-0563|YELLOW|24kchengYe/human-skill-tree|🌳 AI-Powered Skill Tree for Lifelong Human Learning. 30+ skills from K-12 to car|24kchengYe/human-skill-tree
+SKL-0564|YELLOW|fatihaydost/brand-identity-skill|A Claude Code skill that designs a brand identity as one system: logo, typograph|fatihaydost/brand-identity-skill
+SKL-0565|GREEN|alchaincyf/elon-musk-skill|马斯克.skill — Elon Musk的认知操作系统。由女娲.skill生成。|alchaincyf/elon-musk-skill
+SKL-0566|GREEN|sleekdotdesign/agent-skills|Official Sleek agent skill for creating and editing mobile app designs through t|sleekdotdesign/agent-skills
+SKL-0567|GREEN|Code-and-Sorts/awesome-copilot-agents|✨ A curated list of awesome GitHub instructions, prompt, skills, MCPs and agent |Code-and-Sorts/awesome-copilot-agents
+SKL-0568|YELLOW|VILA-Lab/FigMirror|An Automated AI Agent Tool for Plotting Your Data in Any Paper's Figure Style.|VILA-Lab/FigMirror
+SKL-0569|GREEN|Fangx-AI/geo-doctor|See if ChatGPT, Perplexity, DeepSeek & Doubao can actually read your website. Ze|Fangx-AI/geo-doctor
+SKL-0571|YELLOW|givemotion/givemotion|givemotion is a free, open-source (MIT) video engine that lets AI agents like Cl|givemotion/givemotion
+SKL-1048|YELLOW|ddkbs/sketchy|A layout engine for AI diagrams: the model says what to draw, Sketchy figures ou|ddkbs/sketchy
+SKL-0573|YELLOW|actionow-ai/vvv|一次构建视频模板，多次复用：给 Claude Code、Codex 等 25+ 个 Agent 的开源可编辑婚礼视频模板与 Agent Skill。Build |actionow-ai/vvv
+SKL-0574|YELLOW|diego3g/craft|Design skills for AI agents: /craft-setup writes your design brief, /craft desig|diego3g/craft
+SKL-0575|GREEN|Yuzzyuk/marketing-os|An entire marketing department as one Claude skill. 14 modules: audits scored 0-|Yuzzyuk/marketing-os
+SKL-0576|YELLOW|Pluviobyte/saas-growth-agents|Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discov|Pluviobyte/saas-growth-agents
+SKL-0577|GREEN|ayi-ai/nie-grassroots-logic|聂·基层运行逻辑 · Agent Skill：基于聂辉华《基层中国的运行逻辑》的方法论工具箱（不含原书全文）|ayi-ai/nie-grassroots-logic
+SKL-0578|YELLOW|linzzzzzz/openclip|OpenClip - AI-powered highlight extraction for long videos (AI 驱动的长视频精彩时刻提取工具)|linzzzzzz/openclip
+SKL-0579|YELLOW|MiniMax-AI/MiniMax-H3-Image|MiniMax-H3-Image, an open-weight model for 16-megapixel image generation and edi|MiniMax-AI/MiniMax-H3-Image
+SKL-1018|RED|oliver-kriska/claude-elixir-phoenix|Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws|oliver-kriska/claude-elixir-phoenix
+SKL-0580|YELLOW|oil-oil/draw-ui|UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 U|oil-oil/draw-ui
+SKL-1024|GREEN|jqueryscript/awesome-claude-code|A curated list of awesome tools, IDE integrations, frameworks, and other resourc|jqueryscript/awesome-claude-code
+SKL-1038|YELLOW|axtonliu/smart-illustrator|AI-powered article illustrations with intelligent position detection and cover l|axtonliu/smart-illustrator
+SKL-0581|UNCHECKED|openaccountants/openaccountants|Open tax skills for AI: 2,000+ skills for 190+ countries and states, every figur|openaccountants/openaccountants
+SKL-0582|RED|danjdewhurst/story-skills|Agent Skills for end-to-end story writing in markdown, packaged as Codex and Cla|danjdewhurst/story-skills
+SKL-0583|YELLOW|pengchujin/livecanvas|一句话，做成有封面、有动画的 Live 图。Turn a sentence into a Live Photo with a designed cover an|pengchujin/livecanvas
+SKL-0584|YELLOW|wheelry/deep-skill-finder|Deep Skill Finder – Real Tests Real Reviews find skills that Real Work|wheelry/deep-skill-finder
+SKL-0585|RED|AGIHunt/blurt|The keyboard for the agent era: dictation, copy text from screen, translation, s|AGIHunt/blurt
+SKL-0586|YELLOW|talsiach/take-one|Claude Code skill that makes launch videos, ads and music videos from one line: |talsiach/take-one
+SKL-0587|YELLOW|SparkofSpike/Brain4Agent|Committed to building the world’s most cutting-edge, CJK-first memory module for|SparkofSpike/Brain4Agent
+SKL-0588|YELLOW|zhouwei713/luobo-ppt|生成和美化可编辑原生 PPT 的 Agent Skill|zhouwei713/luobo-ppt
+SKL-0589|YELLOW|rizqinrr/viserys-agent|Engineering workflow pack for AI coding agents: PRD interviews, task breakdown, |rizqinrr/viserys-agent
+SKL-0590|RED|realZillionX/InspireSkill|InspireSkill: Local agent cockpit for the Inspire compute platform, unifying a c|realZillionX/InspireSkill
+SKL-0591|YELLOW|JimmySadek/video-fetcher-to-markdown|Portable AI-agent skill: turn YouTube, Instagram, TikTok, X and other video link|JimmySadek/video-fetcher-to-markdown
+SKL-0592|YELLOW|Johell1NS/browser-search|A skill for AI agents: search the web with SearXNG, browse with Camofox, bypass |Johell1NS/browser-search
+SKL-0593|YELLOW|liyupi/ai-promo-video-maker|一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让|liyupi/ai-promo-video-maker
+SKL-0594|GREEN|nuwa-skills/awesome-nuwa|Awesome list of 女娲.skill — 用女娲蒸馏的人物思维框架合集 / Distilled human thinking frameworks |nuwa-skills/awesome-nuwa
+SKL-0595|YELLOW|liyupi/awesome-vibe-coding-websites|Vibe coding website templates: 820+ original websites and 1750+ live demos built|liyupi/awesome-vibe-coding-websites
+SKL-0596|YELLOW|mhfed/vn-law-check|Audit pháp lý website theo luật Việt Nam (BVDLCN 91/2025, TMĐT 122/2025, ANM 116|mhfed/vn-law-check
+SKL-0597|RED|bruc3van/awesome-dsh-plugin-pro|DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。R|bruc3van/awesome-dsh-plugin-pro
+SKL-0598|RED|lzwme/finance-quant-skills|一个面向金融量化交易领域的 Agent Skills 技能维护仓库，主要聚焦A股量化交易。|lzwme/finance-quant-skills
+SKL-0599|GREEN|skydoves/compose-performance-skills|⚡️ A curated library of Agent Skills focused on Jetpack Compose performance.|skydoves/compose-performance-skills
+SKL-0600|RED|boracomet/go-anything|Rewrite your app in Go, piece by piece, checked against the original at every st|boracomet/go-anything
+SKL-0601|GREEN|evolsb/claude-legal-skill|AI-powered contract review skill with CUAD risk detection, market benchmarks, an|evolsb/claude-legal-skill
+SKL-0602|YELLOW|fadewalk/serenity-stock-choke|A股/港股/美股 卡脖子选股 Skill，基于 Serenity 供应链瓶颈理论 / Claude Code / Codex 通用智能体可用，零依赖|fadewalk/serenity-stock-choke
+SKL-0603|YELLOW|microsoft/win-dev-skills|Agent plugins for building Windows apps with GitHub Copilot, Claude Code, OpenAI|microsoft/win-dev-skills
+SKL-0604|GREEN|mankidev/codixel|Pixel art skill for Claude Code: how to make good pixel, animated game sprite ou|mankidev/codixel
+SKL-0605|YELLOW|ythx-101/ask-search|Self-hosted web search for AI agents: a CLI + MCP server that wraps SearxNG to a|ythx-101/ask-search
+SKL-0606|RED|butterbase-ai/butterbase-skills|Plugin for Butterbase.ai|butterbase-ai/butterbase-skills
+SKL-0607|RED|tencentmusic/modus|从需求澄清到可信交付的 Agent 编程 Harness 工程框架|tencentmusic/modus
+SKL-0608|RED|agentsope/SkillAlchemy|From thought to skill. From signal to structure.|agentsope/SkillAlchemy
+SKL-0609|RED|zhuyansen/agent-skills-hub|Agent Skills Hub (agentskillshub.top) — security-graded directory of open-source|zhuyansen/agent-skills-hub
+SKL-0610|RED|educlopez/ui-craft|Design engineering system for AI coding agents — ship UI with craft-level qualit|educlopez/ui-craft
+SKL-0611|YELLOW|tt-a1i/simplify-codebase|Prove and remove accidental codebase complexity without breaking behavior.|tt-a1i/simplify-codebase
+SKL-0612|YELLOW|kyy-logs/code-review-gate-skill|Auditable code review skill for Claude Code and Codex: four independent probes, |kyy-logs/code-review-gate-skill
+SKL-0613|RED|SwotAtmk/infinite-creation|infinite-creation 是一个通过提交小说/剧本，本地ComfyUI-MiniMaxH3+Agent+Skill技能全自动无限生产视频，不限时长。|SwotAtmk/infinite-creation
+SKL-0614|RED|trina-app/trina-ax|Set up Claude Code once. Your whole company gets it. Self-hosted Claude Code and|trina-app/trina-ax
+SKL-0615|YELLOW|guangshu100/BidMaster-Pro|全流程 智能招投标 Agent：标书生成 · 招投标解读 · 标书检查 · 标书文档ai排版 · 商机发现 一键完成。 21 项合规检查 · 多模型切换 · R|guangshu100/BidMaster-Pro
+SKL-0616|YELLOW|Haruhi764/OmniCAD-Skill|Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF|Haruhi764/OmniCAD-Skill
+SKL-0617|RED|mxyhi/ok-skills|Curated AI coding agent skills and AGENTS.md playbooks for Codex, Claude Code, C|mxyhi/ok-skills
+SKL-0618|YELLOW|alchaincyf/huashu-report|机构级研究报告 Agent Skill · 规范从 2026 年顶级机构报告实物反向提炼，42 份采集／41 份进量化基线（Stanford/McKinsey/|alchaincyf/huashu-report
+SKL-0619|GREEN|shaom/infocard-skills|Open-source agent skills for generating editorial-style information cards from n|shaom/infocard-skills
+SKL-0620|YELLOW|duyunzhoudyz/dyz-med-paper-skills|面向中国医生与医学研究生的医学论文写作 Agent Skills：32 个技能覆盖 PubMed 文献检索、统计分析、中英写作、选刊投稿与审稿修回，适用于 Cl|duyunzhoudyz/dyz-med-paper-skills
+SKL-1019|UNCHECKED|aiskillstore/marketplace|Security-audited skills for Claude, Codex & Claude Code. One-click install, qual|aiskillstore/marketplace
+SKL-0621|YELLOW|lynote-ai/ai-study-agent|Lynote AI Study Agent is an open-source AI Tutor skill with table-driven permiss|lynote-ai/ai-study-agent
+SKL-1025|YELLOW|fcakyon/labrat|PhD Research Skills for AI Agents: paper reproduction, experiment design, paper |fcakyon/labrat
+SKL-0622|RED|TheLunarCompany/lunar|lunar.dev: Agent native MCP Gateway for governance and security|TheLunarCompany/lunar
+SKL-0623|YELLOW|luchasarie/bro-skill|🤙 /bro — re-explains the last answer in plain language, for when the reply made |luchasarie/bro-skill
+SKL-0624|YELLOW|skydashnet/material-design-3-ui-skill|A reusable Agent Skill for designing, reviewing, and implementing UI/UX with Goo|skydashnet/material-design-3-ui-skill
+SKL-0625|RED|owoevan-dev/music-skill|An Agent Skill that writes original instrumental music as editable notes, then p|owoevan-dev/music-skill
+SKL-0626|RED|JuneYaooo/capsule-cinema|把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos.|JuneYaooo/capsule-cinema
+SKL-0627|RED|AlpacaLabsLLC/skills-for-architects|Open source AI skills for architects and designers. 69 skills for Claude Code, C|AlpacaLabsLLC/skills-for-architects
+SKL-0629|GREEN|XMUDeepLIT/Awesome-Self-Evolving-Agents|A Survey of Self-Evolving Agents / A curated list of resources (surveys, papers,|XMUDeepLIT/Awesome-Self-Evolving-Agents
+SKL-0630|YELLOW|kharmanskyi/open-steps|Plain-language agent skills for Claude Code, Codex, Cursor and Gemini CLI: hones|kharmanskyi/open-steps
+SKL-0631|RED|cth9191/blender-to-web|Two agent skills: build a detailed Blender model from a file of numbers with a t|cth9191/blender-to-web
+SKL-0632|YELLOW|JuneYaooo/teacher-to-skills|Distill your teacher into a source-backed Skill that teaches you until you can w|JuneYaooo/teacher-to-skills
+SKL-0633|GREEN|rollingSirius/equity-research-skill|Possibly the deepest AI equity-research skill: nine-chapter single-stock deep di|rollingSirius/equity-research-skill
+SKL-0634|YELLOW|xjli360/sealeap-amazon-skills|Reusable Agent Skills for Amazon product research, listings, advertising, invent|xjli360/sealeap-amazon-skills
+SKL-0635|YELLOW|binkljinokef/rea|rea: reverse engineer anything — from app behavior to native binaries, with clau|binkljinokef/rea
+SKL-0636|YELLOW|alchaincyf/huashu-excel|数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 open|alchaincyf/huashu-excel
+SKL-0637|YELLOW|BaratiLab/mechanical-engineering-skills|32 agent skills for mechanical engineering design, analysis and manufacturing (1|BaratiLab/mechanical-engineering-skills
+SKL-0638|RED|juyterman1000/entroly|Local-first AI efficiency layer for coding agents and LLM apps. Budget and recov|juyterman1000/entroly
+SKL-1047|GREEN|cclank/lanshu-awesome-ai-video-kit|It's a tool kit from the AI video project. 411 program 15 Model 7 Claude Skill 1|cclank/lanshu-awesome-ai-video-kit
+SKL-0639|YELLOW|DY-2026/GameDesignOS|Local-first game design OS for AI agents: turn sessions into evidence, experimen|DY-2026/GameDesignOS
+SKL-0640|RED|lukendeasy/open-diagram|Python building blocks for dense architecture diagrams that check their own layo|lukendeasy/open-diagram
+SKL-0641|YELLOW|earthtojake/step.parts|12,000+ open source STEP parts for your next CAD project|earthtojake/step.parts
+SKL-0642|RED|OneWave-AI/claude-skills|200+ production-ready Claude Code skills for sales, marketing, design, engineeri|OneWave-AI/claude-skills
+SKL-0643|RED|skillshield-hq/skillshield|Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltr|skillshield-hq/skillshield
+SKL-0644|RED|ghostsecurity/skills|Ghost Security's collection of AppSec skills for AI coding agents|ghostsecurity/skills
+SKL-0645|RED|arpitg1304/robotics-agent-skills|Agent skills that make AI coding assistants write production-grade robotics soft|arpitg1304/robotics-agent-skills
+SKL-0646|GREEN|AvdLee/Swift-Testing-Agent-Skill|An agent skill focused entirely on Swift Testing, helping you write better tests|AvdLee/Swift-Testing-Agent-Skill
+SKL-0647|RED|redfox-data/redfox-community|红狐数据（RedFoxHub） 技能合集：面向 Agent 的可复用 SKILL 集合，覆盖灵感、选题、文案创作、数据复盘等场景，持续更新。|redfox-data/redfox-community
+SKL-0648|YELLOW|kazupon/gunshi|Gunshi: JavaScript command-line library, your strategist for CLIs that humans an|kazupon/gunshi
+SKL-0649|YELLOW|duozokker/bridge-anything|Your app needs data from software without an API. An agent skill that builds the|duozokker/bridge-anything
+SKL-0650|RED|luochang212/dive-into-langgraph|LangGraph 1.0 Tutorial|luochang212/dive-into-langgraph
+SKL-0651|YELLOW|AIScientists-Dev/Flowtrace|Run a task with AI as a flow of steps you keep, reuse, and refine, not a one-off|AIScientists-Dev/Flowtrace
+SKL-0652|GREEN|geekjourneyx/claude-design-card|Claude Code skill for generating design cards in 14 formats — platform covers, s|geekjourneyx/claude-design-card
+SKL-0653|YELLOW|yibie/skills-manager|A native macOS app to manage skills across coding agents — Claude Code, Cursor, |yibie/skills-manager
+SKL-0654|RED|ZhixiangLuo/10xProductivity|Personal AI assistant for work inside corporate constraints, built on coding age|ZhixiangLuo/10xProductivity
+SKL-0655|YELLOW|lemomo-ai/lemo-wake|Claude Code plugin: turn one still image into a ~5 s seamless looping animation |lemomo-ai/lemo-wake
+SKL-0656|UNCHECKED|jabrena/plinth|Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, buil|jabrena/plinth
+SKL-0657|GREEN|liyupi/yupi-skill|🐟 程序员鱼皮 Agent Skill｜把自己蒸馏成 AI 技能包，用我的思维方式和表达风格回答编程学习、求职面试、AI 编程、简历优化、技术选型、创业经验等问|liyupi/yupi-skill
+SKL-0658|RED|lllllllama/RigorPilot-Skills|README-first research reproduction skills with bounded execution, auditable evid|lllllllama/RigorPilot-Skills
+SKL-0659|YELLOW|ekar-is/okf-skills|The OKF toolkit for Claude Code — author, maintain, validate & visualize Open Kn|ekar-is/okf-skills
+SKL-0660|RED|sanjay3290/ai-skills|24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — dat|sanjay3290/ai-skills
+SKL-1036|YELLOW|malob/nix-config|My Nix system configs!|malob/nix-config
+SKL-0661|RED|FengZhenfei/carrel|Ontology-Augmented Generation for AI agents.|FengZhenfei/carrel
+SKL-0662|YELLOW|hassancs91/claude-faceless-shorts-creator|A faceless YouTube-Shorts factory driven by Claude Code: pure-TSX Remotion visua|hassancs91/claude-faceless-shorts-creator
+SKL-0663|RED|vyralcontent/content-skills|A free Agent Skill for writing short-form hooks, scripts, and carousels for TikT|vyralcontent/content-skills
+SKL-0664|RED|SyphoDev-yt/roblox-ai-skills|Free Roblox AI skills for Claude Code (also Codex, Cursor, Gemini CLI): 18 agent|SyphoDev-yt/roblox-ai-skills
+SKL-0665|YELLOW|UnderleveledBuilder/awesome-social-media-skills|自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，|UnderleveledBuilder/awesome-social-media-skills
+SKL-0666|RED|polang233/dsh-plugin-index|Open Plugin Market — Community plugin index for DeepSeek Harness (DSH). 照顾小开发者的插|polang233/dsh-plugin-index
+SKL-0667|YELLOW|yoli-mi/good-learning|Agent skill for structured study plans, daily lessons, mistake review, and LaTeX|yoli-mi/good-learning
+SKL-0668|YELLOW|dryforge-ai/dryforge-plugin|Bounded-autonomy plugin harness for agents. Intent to implementation: ready, the|dryforge-ai/dryforge-plugin
+SKL-0669|YELLOW|StarKnightt/world-taste|Gives your coding agent taste for 3D worlds. Art direction, real references and |StarKnightt/world-taste
+SKL-1037|RED|notque/vexjoy-agent|VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests|notque/vexjoy-agent
+SKL-0670|YELLOW|tmchow/illo-skill|illo skill — an AI agent skill that turns ideas and articles into original print|tmchow/illo-skill
+SKL-0671|GREEN|leter/zh-tech-writing|写中文技术文档的 Agent Skill，基于阮一峰《中文技术文档的写作规范》：短句、平实、没有 AI 腔|leter/zh-tech-writing
+SKL-0672|YELLOW|gokayfem/reference-to-game|Input-agnostic reference-to-game skill: preserve style and colors while building|gokayfem/reference-to-game
+SKL-0674|YELLOW|pranshuchittora/simvyn|Universal mobile devtool for Agents & Humans - control iOS Simulators, Android E|pranshuchittora/simvyn
+SKL-0675|RED|billy-enrizky/openbrowser-ai|OpenBrowser is a SOTA harness for intelligent browser automation. It combines di|billy-enrizky/openbrowser-ai
+SKL-0676|RED|kukemc/bili-cli|为 AI Agent 设计的哔哩哔哩命令行工具：扫码登录、看视频、评论、私信、发动态、投稿，全部 JSON 输出|kukemc/bili-cli
+SKL-0677|RED|computerlovetech/agr|Educational package-manager project for AI agent skills. Not actively maintained|computerlovetech/agr
+SKL-0678|YELLOW|wp-a/nature-academic-search|Agent Skill and MCP for multi-source literature search, field-level citation ver|wp-a/nature-academic-search
+SKL-0679|YELLOW|Carm1ne6/quant-strategies|The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone|Carm1ne6/quant-strategies
+SKL-0680|YELLOW|zgcagi/Harness-RSI|Harness self-evolution: update targets, theory, evaluation, and reported evidenc|zgcagi/Harness-RSI
+SKL-0681|RED|bam-bam-2/solo-skills|1인 사업가 생산성 키트 — 직원 없이 58개를 자동화했고, 그중 바로 쓸 수 있는 AI 에이전트 스킬 38개(+실행 스크립트 19개)를 공개합|bam-bam-2/solo-skills
+SKL-0682|YELLOW|pqthangv/AutoInternshipClaude|Claude and ChatGPT skills that find internships, tailor your resume, fill applic|pqthangv/AutoInternshipClaude
+SKL-0683|RED|codepawl/creator-generalist|AI agent skills to be professional at 2D and 3D|codepawl/creator-generalist
+SKL-0685|RED|Wholiver/metis|Metis is a coding agent that boosts AI/LLM coding performance by 50% QQ群: 801193|Wholiver/metis
+SKL-0687|RED|Aperivue/medsci-skills|Agent Skills for medical research: look references up in PubMed, CrossRef and Op|Aperivue/medsci-skills
+SKL-0688|RED|d2r-mobile/d2r-mobile|Diablo II: Resurrected on iPhone, iPad, Apple silicon Mac, Android and HarmonyOS|d2r-mobile/d2r-mobile
+SKL-0689|RED|Cotal-AI/Cotal|The open standard for agent coordination|Cotal-AI/Cotal
+SKL-0690|YELLOW|AustinZ21/cinematic-skills|Agent skills that direct films, not just generate them: camera language, shot pl|AustinZ21/cinematic-skills
+SKL-0691|RED|basecamp/hey-cli|HEY CLI and Agent Skills|basecamp/hey-cli
+SKL-0692|GREEN|saurabhkumar8112/cyclomatic-complexity-skill|Claude skill: refactor code to reduce cyclomatic complexity|saurabhkumar8112/cyclomatic-complexity-skill
+SKL-0693|YELLOW|minorun365/minorun-marp-skill|Marpで登壇スライドを作るClaude Codeスキル|minorun365/minorun-marp-skill
+SKL-0694|YELLOW|tobihagemann/turbo|Ship changes of any size with confidence. An agentic software factory for Claude|tobihagemann/turbo
+SKL-0695|GREEN|Inverx/Inverx-Lab|AI security research, custom Agent Skills (Inverx / Subtext), and reverse engine|Inverx/Inverx-Lab
+SKL-1039|RED|oaustegard/claude-skills|My collection of Claude skills|oaustegard/claude-skills
+SKL-0696|YELLOW|Will-hxw/drawio-diagram-builder|Portable agent skill for research-style editable draw.io diagrams and screenshot|Will-hxw/drawio-diagram-builder
+SKL-0698|RED|uizze/uizze|Design skills for coding agents.|uizze/uizze
+SKL-0699|RED|SponsioLabs/Sponsio|Deterministic safety solutions for probabilistic AI agents|SponsioLabs/Sponsio
+SKL-0700|YELLOW|Eyadkelleh/awesome-skills-security|Security testing toolkit for AI Agent: curated SecLists wordlists, injection pay|Eyadkelleh/awesome-skills-security
+SKL-0701|RED|owainlewis/youtube-tutorials|All my YouTube tutorials. Everything here is free - but please follow me on YouT|owainlewis/youtube-tutorials
+SKL-0702|RED|wesammustafa/opencode-primer|Master OpenCode, the open-source AI coding agent — setup, agents, skills, plugin|wesammustafa/opencode-primer
+SKL-0703|YELLOW|baidu-netdisk/bdpan-storage|Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer, share, search|baidu-netdisk/bdpan-storage
+SKL-0704|GREEN|alchaincyf/munger-skill|芒格.skill — 查理·芒格的认知操作系统。由女娲.skill生成。|alchaincyf/munger-skill
+SKL-0705|YELLOW|Odevio/Odevio-CLI|Build, sign and publish iOS apps from any OS - no Mac, no Xcode. Driven by your |Odevio/Odevio-CLI
+SKL-0706|RED|glebis/claude-skills|Collection of Agent skills for enhanced AI workflows|glebis/claude-skills
+SKL-0707|RED|withoneai/cli|Every app, from the terminal. A CLI built for agents to run actions, build flows|withoneai/cli
+SKL-0708|YELLOW|aaitor/skill-video-studio|Claude Code skill for product videos: real browser capture, branded composition,|aaitor/skill-video-studio
+SKL-0709|RED|kimtth/azure-openai-llm-notes|A curated collection of resources for 🌌 Azure OpenAI, 🦙 LLMs. Monthly Updates.|kimtth/azure-openai-llm-notes
+SKL-0710|YELLOW|arvindrk/extract-design-system|Extract design tokens (colors, typography, spacing, border radius, shadows) from|arvindrk/extract-design-system
+SKL-0711|YELLOW|hassancs91/claude-youtube-editor|Record the talking head, Claude Code does the rest: the cut, the visuals, the vo|hassancs91/claude-youtube-editor
+SKL-0712|YELLOW|gotalab/skillport|Bring Agent Skills to Any AI Agent and Coding Agent — via CLI or MCP. Manage onc|gotalab/skillport
+SKL-0713|YELLOW|LeoKemp223/NextBoard|面向硬件产品PCB方案设计的AI Agent，Agent会自动帮你进行需求确认，实时分析国内外各类芯片技术方案，进行器件选型，下载datasheet，输出BOM|LeoKemp223/NextBoard
+SKL-0714|GREEN|cloudflare/agent-skills-discovery-rfc|A mechanism for discovering Agent Skills using the .well-known URI path prefix a|cloudflare/agent-skills-discovery-rfc
+SKL-0715|GREEN|bevibing/socrates-skill|Socratic method teaching skill for Claude Code — guides users to discover answer|bevibing/socrates-skill
+SKL-0716|YELLOW|CharlieDreemur/Anyone3D|A portrait to an editable 3D head in Blender. An agent skill for expression shee|CharlieDreemur/Anyone3D
+SKL-1040|RED|futantan/agent-skills.md|Find awesome Agent Skills|futantan/agent-skills.md
+SKL-0717|YELLOW|vueuse/skills|Agent Skills for VueUse|vueuse/skills
+SKL-0718|YELLOW|Alexwtlf/agentic-product-demo|Create polished product demo videos with AI coding agents and Remotion. The UI i|Alexwtlf/agentic-product-demo
+SKL-0719|YELLOW|michaelheina/threejs-cinematic-skill-for-agents|Give an AI agent a picture, get a real-time cinematic three.js scene. An open sk|michaelheina/threejs-cinematic-skill-for-agents
+SKL-0720|RED|waynesutton/builder-skills|Workflow, security, and writing skills for builders shipping Convex apps. npx bu|waynesutton/builder-skills
+SKL-0721|RED|syahiidkamil/AI-Agent-Software-Engineer-Atlas|SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs f|syahiidkamil/AI-Agent-Software-Engineer-Atlas
+SKL-0722|YELLOW|kael-odin/awesome-academic-research-skills|面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / Op|kael-odin/awesome-academic-research-skills
+SKL-0723|YELLOW|CodelyTV/agent-harness|Skills, plugins and hooks so your agent writes the code you expect, the way you |CodelyTV/agent-harness
+SKL-0724|RED|coco-research/coco|Summon an advisory board of expert personas, plus agent skills and slash command|coco-research/coco
+SKL-0726|GREEN|Butter-Creatives/wrap-anything|Agent skill that turns any data into Wrapped-style year-in-review videos. Works |Butter-Creatives/wrap-anything
+SKL-1049|RED|spencermarx/open-code-review|AI-powered multi-agent code review. Simulates a customizable team of Engineers p|spencermarx/open-code-review
+SKL-0727|YELLOW|LeanMeanCleanApps/CleanMinimalApi|A dotnet new template for an ASP.NET Core Minimal API built with a streamlined C|LeanMeanCleanApps/CleanMinimalApi
+SKL-0728|GREEN|referodesign/refero_skill|Research-first design skill for AI agents. 150K+ real app screens and flows via |referodesign/refero_skill
+SKL-0729|YELLOW|realmyang/MLView|Interactive, source-linked ML workflow diagrams written by your coding assistant|realmyang/MLView
+SKL-0730|YELLOW|kangarooking/director-skills|导演Skill：面向 AI 视频创作的开源 Agent Skills / Director Skills: Open-source Agent Skills f|kangarooking/director-skills
+SKL-0731|YELLOW|relai-ai/agent-eval-loop|Build evals from traces, code, and coding sessions, then measure and improve AI |relai-ai/agent-eval-loop
+SKL-0732|RED|nishant-Tiwari24/cracked|Skills for getting hired. Company-wise mock interviews, OAs with hidden tests an|nishant-Tiwari24/cracked
+SKL-0733|YELLOW|goul4rt/lgpd-skills|Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digit|goul4rt/lgpd-skills
+SKL-1041|RED|leiting-eric/DailyBrief|AI Daily News Briefing • GitHub + X Hot Articles + Case Technology Analysis 23 D|leiting-eric/DailyBrief
+SKL-1042|RED|mcpware/cross-code-organizer|Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dash|mcpware/cross-code-organizer
+SKL-0734|RED|gosuda/portal-tunnel|Publishes localhost services to the agentic web through self-hostable, trustless|gosuda/portal-tunnel
+SKL-0735|YELLOW|CosmoBlk/email-marketing-bible|Email marketing skill for AI agents, by George Hartley (founded SmartrMail). Pla|CosmoBlk/email-marketing-bible
+SKL-1043|YELLOW|GuptaAminata/cartoon-animator-5-pipeline|Reallusion's Cartoon Animator 5 Pipeline packages the studio's 2D animation suit|GuptaAminata/cartoon-animator-5-pipeline
+SKL-0736|YELLOW|djfksjd/ir-search|🇰🇷 한국 정부 지원사업 전수조사 에이전트 스킬 [Claude Code·Codex·agy(Antigravity)·Cursor·Gemini CLI|djfksjd/ir-search
+SKL-0737|RED|modulestf/modulestf|Agent skills for Claude Code and Codex that review, change and create reusable T|modulestf/modulestf
+SKL-0738|YELLOW|UcheKulkarni94/cinema-4d-2025|Cinema 4D 2025 is 3D modeling and animation software used by motion designers to|UcheKulkarni94/cinema-4d-2025
+SKL-0739|RED|samber/cc-skills|🧑‍🎨 A collection of agentic skills that works|samber/cc-skills
+SKL-0740|RED|bruc3van/agent-skills-guard|一款提供Agent Skills安全扫描和可视化管理的桌面应用 / A desktop application that provides security s|bruc3van/agent-skills-guard
+SKL-0741|RED|K-Dense-AI/science-superpowers|Composable computational-science methodology skills for AI research agents — pre|K-Dense-AI/science-superpowers
+SKL-1044|YELLOW|rrezartprebreza/spring-boot-skills|Production-grade Claude Code and Codex skills for Spring Boot developers|rrezartprebreza/spring-boot-skills
+SKL-0742|YELLOW|joeseesun/qiaomu-meta-skill|把工作流变成可研究、可评测、可发布的乔木 Agent Skill / Turn workflows into researched, tested, relea|joeseesun/qiaomu-meta-skill
+SKL-0743|YELLOW|aicodeking/deepseek-stack|Agent skills that make DeepSeek models plan, verify and ship like frontier model|aicodeking/deepseek-stack
+SKL-0744|YELLOW|Li-Evan/BloomTutor|Open-source AI tutor for personalized learning: Socratic, adaptive lessons to le|Li-Evan/BloomTutor
+SKL-0745|RED|Neeeophytee/finding-unknowns-skills|14 installable skills for Claude Code, OpenAI Codex, and Hermes: find unknowns, |Neeeophytee/finding-unknowns-skills
+SKL-0746|RED|SupercmoHQ/superCMO-skills|Open-source skills that empower any AI agent (Claude, Cursor, Hermes, etc.) to g|SupercmoHQ/superCMO-skills
+SKL-0747|YELLOW|QuestMeet/questmeet-skill|This Skill lets your AI agent connect you with the right people or their bots (m|QuestMeet/questmeet-skill
+SKL-0748|RED|griddynamics/rosetta|Open-source engineering governance and context framework for AI coding agents. S|griddynamics/rosetta
+SKL-0749|RED|tanviet12/vbsec|Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 mos|tanviet12/vbsec
+SKL-0750|RED|DougTrajano/pydantic-ai-skills|This package implements Agent Skills (https://agentskills.io) support with progr|DougTrajano/pydantic-ai-skills
+SKL-0751|YELLOW|lovisdotio/motion2code|Skills for coding agents: rebuild a motion design video as looping SVG + GSAP co|lovisdotio/motion2code
+SKL-0752|YELLOW|seropaski/lets-build|Spec-driven development skills for AI coding agents - plan, implement, review, s|seropaski/lets-build
+SKL-0753|RED|zxkane/aws-skills|Claude Code plugins and agent skills for AWS development — IaC(CDK/SST), serverl|zxkane/aws-skills
+SKL-0754|GREEN|sergiobanhos/generate-icons|Agent skill that draws an original icon library matching your design system (Rea|sergiobanhos/generate-icons
+SKL-0755|YELLOW|LuminaBench/lumina-sfx|An offline sound studio for coding agents. Shape a single keypress or layer a co|LuminaBench/lumina-sfx
+SKL-0756|GREEN|superagents-lab/xcode27-skills|Apple's official Agent Skills exported from Xcode 27 — SwiftUI, UIKit modernizat|superagents-lab/xcode27-skills
+SKL-0757|YELLOW|instruktlabs/kiln|Build and revise procedural 3D assets with your coding agent. Local MCP server, |instruktlabs/kiln
+SKL-0758|RED|OneMoh/html-explainer|把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染|OneMoh/html-explainer
+SKL-0759|RED|petrkindlmann/qa-skills|50 QA and test-automation skills for Claude Code, Codex, Cursor, and any Agent S|petrkindlmann/qa-skills
+SKL-0760|RED|trycarlos/carlos|A web-first mobile OS built on Linux, where websites and PWAs feel like native a|trycarlos/carlos
+SKL-0761|YELLOW|yucezerey/turkish-anti-ai-skill|Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan c|yucezerey/turkish-anti-ai-skill
+SKL-0762|UNCHECKED|Leon-Drq/openagentskill|The skill layer for AI agents: npm for AI Agent Skills.|Leon-Drq/openagentskill
+SKL-0763|YELLOW|kazukinagata/shinkoku|確定申告自動化 AI エージェントプラグイン — 帳簿管理から e-Tax 入力代行まで|kazukinagata/shinkoku
+SKL-0764|YELLOW|mirzaaghazadeh/iphone-duo-skills|Agent skills for building iOS apps on iPhone Duo, Apple's first foldable iPhone |mirzaaghazadeh/iphone-duo-skills
+SKL-0765|YELLOW|smokeeaasd/flawless-ui-ux|A UI/UX skill for coding agents to build distinctive, usable interfaces.|smokeeaasd/flawless-ui-ux
+SKL-0766|GREEN|zapier/gtm-cheat-codes|A field guide for go to market teams using coding agents. Installable skills for|zapier/gtm-cheat-codes
+SKL-0767|YELLOW|AirsupHQ/factory-skill|Describe a factory in one line. Claude builds it as a live 3D simulation you can|AirsupHQ/factory-skill
+SKL-0768|RED|BlackBeltTechnology/pi-agent-dashboard|Real-time web dashboard for pi coding-agent sessions. Multi-session view, live c|BlackBeltTechnology/pi-agent-dashboard
+SKL-0769|YELLOW|pskoett/pskoett-ai-skills|Skills for AI agents, self-improving agent skills|pskoett/pskoett-ai-skills
+SKL-0770|YELLOW|frankxai/awesome-motion-design-agent-skills|Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for |frankxai/awesome-motion-design-agent-skills
