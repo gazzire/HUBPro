@@ -57,8 +57,10 @@ def user(args):
     about = [("Type", "type"), ("Name", "name"), ("Company", "company"),
              ("Location", "location"), ("Website", "blog")]
     facts = "".join("%s: %s\n" % (label, u[key]) for label, key in about if u.get(key))
-    return "%s: %s\n%sPublic repositories: %d | Followers: %d\n%s" % (
-        u["login"], u["bio"] or "", facts, u["public_repos"], u["followers"], "\n".join(map(line, top)))
+    best = api_json("search/repositories?q=user:%s&sort=stars&per_page=5" % name)["items"]
+    return "%s: %s\n%sPublic repositories: %d | Followers: %d\nMost starred:\n%s\nRecently updated:\n%s" % (
+        u["login"], u["bio"] or "", facts, u["public_repos"], u["followers"],
+        "\n".join(map(line, best)) or "None.", "\n".join(map(line, top)) or "None.")
 
 
 def releases(args):
@@ -74,6 +76,6 @@ TOOLS = [
     tool("github_readme", "Read a repository README (third-party text).", readme, REPO, ["repo"]),
     tool("github_issues", "List issues and pull requests.", issues,
          {**REPO, "state": ("string", "open, closed or all")}, ["repo"]),
-    tool("github_user", "A user profile and recent repositories.", user, {"user": ("string", "Login")}, ["user"]),
+    tool("github_user", "A user or organization profile, most starred and recent repositories.", user, {"user": ("string", "Login")}, ["user"]),
     tool("github_releases", "Latest releases of a repository.", releases, REPO, ["repo"]),
 ]
