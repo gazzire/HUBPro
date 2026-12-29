@@ -2,9 +2,9 @@
 import json
 import sys
 
-from hubpro import catalog, library, skills
+from hubpro import catalog, library, skills, github
 
-MODULES = [catalog, library, skills]
+MODULES = [catalog, library, skills, github]
 
 
 def tools():
