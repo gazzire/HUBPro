@@ -22,11 +22,22 @@ class GithubTest(unittest.TestCase):
     def test_user_shows_profile_fields(self):
         user = {"login": "acme", "bio": None, "public_repos": 1, "followers": 2, "type": "Organization",
                 "name": "Acme Inc", "company": None, "location": "Brazil", "blog": "https://acme.example"}
-        with mock.patch("hubpro.web.get_json", side_effect=lambda url, *a: [REPO] if "/repos" in url else user):
+        with mock.patch("hubpro.web.get_json", side_effect=lambda url, *a: {"items": []} if "/search/" in url else [REPO] if "/repos" in url else user):
             text = server.call("github_user", {"user": "acme"})["content"][0]["text"]
         for part in ("Type: Organization", "Name: Acme Inc", "Location: Brazil", "Website: https://acme.example"):
             self.assertIn(part, text)
         self.assertNotIn("Company", text)
+
+    def test_user_lists_most_starred(self):
+        user = {"login": "acme", "bio": "", "public_repos": 1, "followers": 0}
+        def fake(url, *a):
+            if "/search/" in url:
+                self.assertIn("q=user:acme&sort=stars", url)
+                return {"items": [REPO]}
+            return [] if "/repos" in url else user
+        with mock.patch("hubpro.web.get_json", side_effect=fake):
+            text = server.call("github_user", {"user": "acme"})["content"][0]["text"]
+        self.assertIn("Most starred:\nacme/tool (7 stars)", text)
 
     def test_rejects_bad_names(self):
         with mock.patch("hubpro.web.get_json") as get:
