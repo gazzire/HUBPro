@@ -18,6 +18,13 @@ class SiteTest(unittest.TestCase):
         for risky in ("innerHTML", "outerHTML", "insertAdjacentHTML", "document.write", "eval("):
             self.assertNotIn(risky, script)
 
+    def test_tagline_is_the_same_everywhere(self):
+        html = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")
+        for readme, text in (("README.md", "HUBPro: a tool that gives Claude new powers."),
+                             ("README.pt-BR.md", "HUBPro: uma ferramenta que dá poderes ao Claude.")):
+            self.assertIn(text, (ROOT / readme).read_text(encoding="utf-8"))
+            self.assertIn(text, html)
+
     def test_readmes_list_every_tool(self):
         for readme in ("README.md", "README.pt-BR.md"):
             text = (ROOT / readme).read_text(encoding="utf-8")
