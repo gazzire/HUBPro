@@ -1,5 +1,7 @@
 # HUBPro
 
+**HUBPro: a tool that gives Claude new powers.**
+
 One MCP connection to free skills and tools. Read only, no account, no charge.
 
 <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-2ea44f?style=for-the-badge" alt="Ler em Português"></a>
