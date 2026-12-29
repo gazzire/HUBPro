@@ -8,6 +8,12 @@ One MCP connection to free skills and tools. Read only, no account, no charge.
 
 **Site:** https://gazzire.github.io/HUBPro/
 
+## No install
+
+Paste this in Claude (it must be able to open links):
+
+> Read https://gazzire.github.io/HUBPro/claude.txt and follow it.
+
 ## Connect
 
 You need Python 3.10 or newer. No packages to install.

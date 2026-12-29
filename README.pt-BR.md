@@ -8,6 +8,12 @@ Uma ligação MCP para habilidades e ferramentas grátis. Só de leitura, sem co
 
 **Site:** https://gazzire.github.io/HUBPro/
 
+## Sem instalar
+
+Cole isto no Claude (ele precisa conseguir abrir links):
+
+> Leia https://gazzire.github.io/HUBPro/claude.txt e siga.
+
 ## Ligar
 
 Precisa do Python 3.10 ou mais novo. Não instala pacote nenhum.
