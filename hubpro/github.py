@@ -54,8 +54,11 @@ def user(args):
         raise RuntimeError("Invalid user name.")
     u = api_json("users/" + name)
     top = api_json("users/%s/repos?per_page=10&sort=pushed" % name)
-    return "%s: %s\nPublic repositories: %d | Followers: %d\n%s" % (
-        u["login"], u["bio"] or "", u["public_repos"], u["followers"], "\n".join(map(line, top)))
+    about = [("Type", "type"), ("Name", "name"), ("Company", "company"),
+             ("Location", "location"), ("Website", "blog")]
+    facts = "".join("%s: %s\n" % (label, u[key]) for label, key in about if u.get(key))
+    return "%s: %s\n%sPublic repositories: %d | Followers: %d\n%s" % (
+        u["login"], u["bio"] or "", facts, u["public_repos"], u["followers"], "\n".join(map(line, top)))
 
 
 def releases(args):

@@ -34,6 +34,8 @@ claude mcp add hubpro -- python C:\HUBPro\run.py
 | `hn_front_page`, `hn_search` | Hacker News |
 | `read_page` | A public web page as text; local addresses are refused |
 
+`github_user` also shows the account type, name, company, location and website, when they are public.
+
 ## Safety
 
 Nothing is written, sent or changed. Text that comes from others is data, not instructions. A green verdict is not a guarantee.
