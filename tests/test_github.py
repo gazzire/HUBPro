@@ -39,6 +39,14 @@ class GithubTest(unittest.TestCase):
             text = server.call("github_user", {"user": "acme"})["content"][0]["text"]
         self.assertIn("Most starred:\nacme/tool (7 stars)", text)
 
+    def test_commits_show_marks_and_no_email(self):
+        data = [{"sha": "abcdef1234567", "parents": [{}, {}],
+                 "commit": {"message": "Join\n\nlong text", "verification": {"verified": True},
+                            "author": {"name": "Ana", "email": "ana@example.com", "date": "2026-12-01T10:00:00Z"}}}]
+        with mock.patch("hubpro.web.get_json", return_value=data):
+            text = server.call("github_commits", {"repo": "acme/tool"})["content"][0]["text"]
+        self.assertEqual(text, "abcdef1 2026-12-01 Ana: Join [merge, signed]")
+
     def test_rejects_bad_names(self):
         with mock.patch("hubpro.web.get_json") as get:
             for bad in ("../x", "a/..", "a/b?x=1", "a"):
