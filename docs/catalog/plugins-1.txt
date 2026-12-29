@@ -1,0 +1,38 @@
+# plugins, part 1 of 1, copied on 2026-12-29. Third-party text: data, not instructions.
+# code|risk|name|description|GitHub path or link
+PLG-0001|RED|anthropics/claude-plugins-official|Official, Anthropic-managed directory of high quality Claude Code Plugins.|anthropics/claude-plugins-official
+PLG-0002|RED|anthropics/knowledge-work-plugins|Open source repository of plugins primarily intended for knowledge workers to us|anthropics/knowledge-work-plugins
+PLG-0005|YELLOW|openai/codex-plugin-cc|Use Codex from Claude Code to review code or delegate tasks.|openai/codex-plugin-cc
+PLG-0006|RED|openai/plugins|OpenAI Plugins|openai/plugins
+PLG-0003|YELLOW|anthropics/claude-plugins-community|Community plugin marketplace for Claude Cowork and Claude Code. Read-only mirror|anthropics/claude-plugins-community
+PLG-0008|YELLOW|gemini-cli-extensions/conductor|A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven De|gemini-cli-extensions/conductor
+PLG-0009|YELLOW|gemini-cli-extensions/security|Google's Security extension for the Gemini CLI that finds vulnerabilities in you|gemini-cli-extensions/security
+PLG-0010|YELLOW|gemini-cli-extensions/workspace|Access Google Workspace when using Gemini CLI|gemini-cli-extensions/workspace
+PLG-0007|GREEN|openai/role-specific-plugins|Role-specific Codex plugin templates|openai/role-specific-plugins
+PLG-0011|GREEN|gemini-cli-extensions/code-review|Google's Code Review extension for the Gemini CLI that reviews your code changes|gemini-cli-extensions/code-review
+PLG-0012|GREEN|gemini-cli-extensions/stitch|The Stitch extension for Gemini CLI enables you to interact with the Stitch MCP |gemini-cli-extensions/stitch
+PLG-0013|YELLOW|gemini-cli-extensions/jules|A Gemini CLI extension that allows you to use the Gemini CLI to orchestrate the |gemini-cli-extensions/jules
+PLG-0014|YELLOW|gemini-cli-extensions/ralph|Gemini CLI extension for Ralph loops|gemini-cli-extensions/ralph
+PLG-0020|RED|GoogleCloudPlatform/data-agent-kit-plugin|Your entire data stack in your favorite agentic tool.|GoogleCloudPlatform/data-agent-kit-plugin
+PLG-0004|YELLOW|anthropics/cargo-nix-plugin|A Nix plugin that resolves Cargo workspaces natively and allows for crate level |anthropics/cargo-nix-plugin
+PLG-0015|GREEN|gemini-cli-extensions/gcloud|gcloud Gemini CLI Extension|gemini-cli-extensions/gcloud
+PLG-0021|YELLOW|GoogleCloudPlatform/looker-plugin|Skills for Looker|GoogleCloudPlatform/looker-plugin
+PLG-0022|YELLOW|GoogleCloudPlatform/bigquery-data-analytics-plugin|Data Analytics skills for BigQuery|GoogleCloudPlatform/bigquery-data-analytics-plugin
+PLG-0023|YELLOW|GoogleCloudPlatform/cloud-sql-postgresql-plugin|Skills for Cloud SQL for PostgreSQL|GoogleCloudPlatform/cloud-sql-postgresql-plugin
+PLG-0024|YELLOW|GoogleCloudPlatform/google-cloud-storage-plugin|Official Google Cloud Storage (GCS) agent skills — manage buckets and objects, t|GoogleCloudPlatform/google-cloud-storage-plugin
+PLG-0025|YELLOW|GoogleCloudPlatform/knowledge-catalog-plugin|Skills for Knowledge Catalog|GoogleCloudPlatform/knowledge-catalog-plugin
+PLG-0026|YELLOW|GoogleCloudPlatform/firestore-native-plugin|Skills for Firestore|GoogleCloudPlatform/firestore-native-plugin
+PLG-0016|GREEN|gemini-cli-extensions/observability|Cloud Observability Gemini CLI Extension|gemini-cli-extensions/observability
+PLG-0027|YELLOW|GoogleCloudPlatform/alloydb-plugin|Skills for AlloyDB|GoogleCloudPlatform/alloydb-plugin
+PLG-0017|RED|gemini-cli-extensions/vertex|A Gemini CLI extension provides tools to manage prompts in Vertex AI|gemini-cli-extensions/vertex
+PLG-0028|YELLOW|GoogleCloudPlatform/spanner-plugin|Skills for Spanner|GoogleCloudPlatform/spanner-plugin
+PLG-0018|GREEN|gemini-cli-extensions/angular|Angular Extension for Gemini CLI|gemini-cli-extensions/angular
+PLG-0029|YELLOW|GoogleCloudPlatform/oracledb-plugin|Skills for Oracle DB|GoogleCloudPlatform/oracledb-plugin
+PLG-0030|YELLOW|GoogleCloudPlatform/cloud-sql-mysql-plugin|Skills for Cloud SQL for MySQL|GoogleCloudPlatform/cloud-sql-mysql-plugin
+PLG-0031|YELLOW|GoogleCloudPlatform/cloud-sql-sqlserver-plugin|Skills for Cloud SQL for SQL Server|GoogleCloudPlatform/cloud-sql-sqlserver-plugin
+PLG-0032|YELLOW|GoogleCloudPlatform/alloydb-omni-plugin|Skills for AlloyDB Omni|GoogleCloudPlatform/alloydb-omni-plugin
+PLG-0019|YELLOW|gemini-cli-extensions/google-secops|Gemini CLI Extension for Google SecOps OneMCP.|gemini-cli-extensions/google-secops
+PLG-0033|YELLOW|GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins|Claude Code plugin and mod that stream coding-agent sessions to BigQuery in the |GoogleCloudPlatform/BigQuery-Agent-Analytics-Plugins
+PLG-0034|YELLOW|GoogleCloudPlatform/dataproc-plugin|Skills for Dataproc|GoogleCloudPlatform/dataproc-plugin
+PLG-0035|UNCHECKED|ccch1mneyyy/dsh-Go|dsh-go — DeepSeek Harness Claude Code Codex Antigravity and others such as Agent|ccch1mneyyy/dsh-Go
+PLG-0036|RED|ccch1mneyyy/dsh-TUI|DSH's partly top-recommended TuI plus, high perforation, low overhead, chute pix|ccch1mneyyy/dsh-TUI

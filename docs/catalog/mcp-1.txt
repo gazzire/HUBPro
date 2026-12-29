@@ -1,0 +1,613 @@
+# mcp, part 1 of 2, copied on 2026-12-29. Third-party text: data, not instructions.
+# code|risk|name|description|GitHub path or link
+MCP-0011|RED|googleapis/mcp-toolbox|MCP Toolbox for Databases is an open source MCP server for databases.|googleapis/mcp-toolbox
+MCP-0055|YELLOW|google/mcp|Google 💚 MCP|google/mcp
+MCP-0065|YELLOW|openai/mcpfs|MCP Filesystem Tools|openai/mcpfs
+MCP-0200|YELLOW|openai/mcp-extensions|Build plugins that feel like native, first-class features of ChatGPT.|openai/mcp-extensions
+MCP-0258|YELLOW|googleapis/gcloud-mcp|gcloud MCP server|googleapis/gcloud-mcp
+MCP-0366|GREEN|anthropics/claude-ai-mcp|Report issues related to MCP integration with Claude here.|anthropics/claude-ai-mcp
+MCP-0370|YELLOW|GoogleCloudPlatform/cloud-run-mcp|MCP server to deploy apps to Cloud Run|GoogleCloudPlatform/cloud-run-mcp
+MCP-0428|YELLOW|google/mcp-security|Sem descrição no repositório.|google/mcp-security
+MCP-1067|YELLOW|googleapis/mcp-toolbox-sdk-python|Python SDK for interacting with the MCP Toolbox for Databases.|googleapis/mcp-toolbox-sdk-python
+MCP-1068|YELLOW|googleapis/mcp-toolbox-sdk-js|Javascript SDK for interacting with the MCP Toolbox for Databases.|googleapis/mcp-toolbox-sdk-js
+MCP-1065|YELLOW|GoogleCloudPlatform/gemini-cloud-assist-mcp|An MCP Server for Gemini Cloud Assist; provides tools to assist with your tasks |GoogleCloudPlatform/gemini-cloud-assist-mcp
+MCP-1021|GREEN|openai/sample-deep-research-mcp|Example MCP server compatible with Deep Research|openai/sample-deep-research-mcp
+MCP-1069|YELLOW|googleapis/mcp-toolbox-sdk-go|Go SDK for interacting with the MCP Toolbox for Databases.|googleapis/mcp-toolbox-sdk-go
+MCP-1070|YELLOW|googleapis/mcp-toolbox-sdk-java|Java SDK for interacting with the MCP Toolbox for Databases.|googleapis/mcp-toolbox-sdk-java
+MCP-1066|YELLOW|GoogleCloudPlatform/mcp-grpc-transport-proto|Proto for gRPC transport for MCP|GoogleCloudPlatform/mcp-grpc-transport-proto
+MCP-1064|YELLOW|google/chrome-enterprise-premium-mcp|Reference implementation for a Chrome Enterprise Premium MCP server|google/chrome-enterprise-premium-mcp
+MCP-1001|RED|n8n-io/n8n|Fair-code workflow automation platform with native AI capabilities. Combine visu|n8n-io/n8n
+MCP-1130|YELLOW|microsoft/markitdown|Python tool for converting files and office documents to Markdown.|microsoft/markitdown
+MCP-1002|RED|D4Vinci/Scrapling|🕷️ The BEST Web Scraping framework that handles everything from a single request|D4Vinci/Scrapling
+MCP-0001|YELLOW|punkpeye/awesome-mcp-servers|A collection of MCP servers.|punkpeye/awesome-mcp-servers
+MCP-1003|RED|koala73/worldmonitor|Open-source real-time global intelligence dashboard, REST API, and MCP server — |koala73/worldmonitor
+MCP-1131|YELLOW|modelcontextprotocol/servers|Model Context Protocol Reference Servers|modelcontextprotocol/servers
+MCP-1119|RED|storybookjs/storybook|Storybook is the industry standard workshop for building, documenting, and testi|storybookjs/storybook
+MCP-1004|YELLOW|upstash/context7|Context7 Platform -- Up-to-date docs for AI agents|upstash/context7
+MCP-1042|UNCHECKED|BerriAI/litellm|The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in|BerriAI/litellm
+MCP-1128|RED|sansan0/TrendRadar|AI-driving public access & donor with multi-platform aggregation, RSS, web searc|sansan0/TrendRadar
+MCP-0002|RED|ChromeDevTools/chrome-devtools-mcp|Chrome DevTools for coding agents|ChromeDevTools/chrome-devtools-mcp
+MCP-0003|YELLOW|DeusData/codebase-memory-mcp|Local code intelligence for developers and AI agents. Connect code, docs and inf|DeusData/codebase-memory-mcp
+MCP-1005|RED|mksglu/context-mode|Free, local plugin that keeps tool output out of your coding agent's context win|mksglu/context-mode
+MCP-1071|RED|lightpanda-io/browser|Lightpanda: the headless browser designed for AI and automation|lightpanda-io/browser
+MCP-1120|RED|PostHog/posthog|:hedgehog: PostHog is the leading platform for building self-driving products. O|PostHog/posthog
+MCP-0004|YELLOW|microsoft/playwright-mcp|Playwright MCP server|microsoft/playwright-mcp
+MCP-0005|RED|ahujasid/mcp-for-blender|Community plugin to control Blender 3D with any LLM of your choice. Not affiliat|ahujasid/mcp-for-blender
+MCP-1006|YELLOW|DayuanJiang/next-ai-draw-io|Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and|DayuanJiang/next-ai-draw-io
+MCP-0006|YELLOW|github/github-mcp-server|GitHub's official MCP Server|github/github-mcp-server
+MCP-1007|YELLOW|oraios/serena|A powerful MCP toolkit for coding, providing semantic retrieval and editing capa|oraios/serena
+MCP-1129|YELLOW|assafelovic/gpt-researcher|An autonomous agent that conducts deep research on any data using any LLM provid|assafelovic/gpt-researcher
+MCP-1103|RED|eyaltoledano/claude-task-master|An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf|eyaltoledano/claude-task-master
+MCP-1008|YELLOW|modelcontextprotocol/python-sdk|The official Python SDK for Model Context Protocol servers and clients|modelcontextprotocol/python-sdk
+MCP-1009|YELLOW|zhouxiaoka/autoclip|AutoClip The Open-source OpusClip alternative — local-first Acliping & MCP serve|zhouxiaoka/autoclip
+MCP-1091|RED|1jehuang/jcode|High performance coding agent harness written in Rust, built for heavy multi-age|1jehuang/jcode
+MCP-1010|RED|1Panel-dev/MaxKB|MaxKB is an open-source program for building intelpris-grades. A powerful and ea|1Panel-dev/MaxKB
+MCP-0007|RED|czlonkowski/n8n-mcp|MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n|czlonkowski/n8n-mcp
+MCP-1101|YELLOW|Evil0ctal/Douyin_TikTok_Download_API|API, which supports AI angent by calling and offline texting via MCP, Docker dep|Evil0ctal/Douyin_TikTok_Download_API
+MCP-0008|RED|apify/apify-mcp-server|The Apify MCP server enables your AI agents to extract data from social media, s|apify/apify-mcp-server
+MCP-1011|RED|modelscope/FunASR|Open-source speech recognition toolkit for training, inference, streaming ASR, V|modelscope/FunASR
+MCP-1012|RED|wanshuiyin/Auto-claude-code-research-in-sleep|ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomo|wanshuiyin/Auto-claude-code-research-in-sleep
+MCP-1013|YELLOW|nukeop/nuclear|Streaming music player that finds free music for you|nukeop/nuclear
+MCP-0009|UNCHECKED|microsoft/mcp-for-beginners|This open-source curriculum introduces the fundamentals of Model Context Protoco|microsoft/mcp-for-beginners
+MCP-0010|YELLOW|xpzouying/xiaohongshu-mcp|MCP for xiaohongshu.com|xpzouying/xiaohongshu-mcp
+MCP-1014|RED|MODSetter/SurfSense|Air-gapped, private AI for confidential documents. Open-source NotebookLM altern|MODSetter/SurfSense
+MCP-0012|RED|CoplayDev/unity-mcp|Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give you|CoplayDev/unity-mcp
+MCP-1044|RED|Thysrael/Horizon|Your own AI-powered news radar. Generals completely brafings in English & Chines|Thysrael/Horizon
+MCP-1015|RED|liketrek/TREK|The most complete open-source travel planner: real-time collaboration, bookings,|liketrek/TREK
+MCP-0013|YELLOW|GLips/Figma-Context-MCP|MCP server to provide Figma layout information to AI coding agents like Cursor|GLips/Figma-Context-MCP
+MCP-1016|YELLOW|budtmo/docker-android|Android in docker solution with noVNC supported, video recording, mcp server and|budtmo/docker-android
+MCP-1017|UNCHECKED|open-metadata/OpenMetadata|The Open Context Layer for Data and AI , OpenMetadata is the open platform for b|open-metadata/OpenMetadata
+MCP-1043|UNCHECKED|fastrepl/anarlog|Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite|fastrepl/anarlog
+MCP-1018|RED|modelcontextprotocol/typescript-sdk|The official TypeScript SDK for Model Context Protocol servers and clients|modelcontextprotocol/typescript-sdk
+MCP-0014|RED|mrexodia/ida-pro-mcp|AI-powered reverse engineering assistant that bridges IDA Pro with language mode|mrexodia/ida-pro-mcp
+MCP-1019|YELLOW|JoeanAmier/XHS-Downloader|XiaoHongShu, RedNote link extraction/work acquisition tool|JoeanAmier/XHS-Downloader
+MCP-1020|RED|ccfos/nightingale|Open-source, self-hosted alerting for metrics, logs, and databases. Includes a b|ccfos/nightingale
+MCP-1081|RED|elie222/inbox-zero|The world's best AI personal assistant for email. Open source app to help you re|elie222/inbox-zero
+MCP-1072|RED|seleniumbase/SeleniumBase|APIs for browser automation, E2E testing, and evading bot-detection. Includes CD|seleniumbase/SeleniumBase
+MCP-0015|YELLOW|CursorTouch/Windows-MCP|MCP Server for Computer Use in Windows|CursorTouch/Windows-MCP
+MCP-0016|YELLOW|Ryze-AI-Adgent/open-seo-mcp-claude-skills|Claude skills for SEO audits, keyword research, rank tracking, and AI referral a|Ryze-AI-Adgent/open-seo-mcp-claude-skills
+MCP-1092|RED|convex/convex-backend|The open-source reactive database for app developers|convex/convex-backend
+MCP-0017|YELLOW|hangwin/mcp-chrome|Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) serve|hangwin/mcp-chrome
+MCP-0018|YELLOW|LaurieWired/GhidraMCP|MCP Server for Ghidra|LaurieWired/GhidraMCP
+MCP-0019|YELLOW|tadata-org/fastapi_mcp|Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!|tadata-org/fastapi_mcp
+MCP-1022|RED|0xJacky/nginx-ui|Yet another WebUI for Nginx|0xJacky/nginx-ui
+MCP-0020|YELLOW|BeehiveInnovations/pal-mcp-server|The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter |BeehiveInnovations/pal-mcp-server
+MCP-1023|RED|xinnan-tech/xiaozhi-esp32-server|This project provides a back-end service for xiaozhi-esp32 to help you quickly b|xinnan-tech/xiaozhi-esp32-server
+MCP-1024|YELLOW|gary23w/f-ck_data_brokers|f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and|gary23w/f-ck_data_brokers
+MCP-0021|YELLOW|mobile-next/mobile-mcp|Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simula|mobile-next/mobile-mcp
+MCP-1045|YELLOW|DeanChensj/jiangshan-map|• Interacting Historic Atlas of China Across 18 disasters, 200+ territory snapsh|DeanChensj/jiangshan-map
+MCP-0022|RED|mcp-use/mcp-use|The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Serve|mcp-use/mcp-use
+MCP-0023|RED|wonderwhy-er/DesktopCommanderMCP|This is MCP server for Claude that gives it terminal control, file system search|wonderwhy-er/DesktopCommanderMCP
+MCP-1025|YELLOW|Ryze-AI-Adgent/marketing-engineering-skills|Claude skills for marketing: 49 free marketing skills for Claude Code and claude|Ryze-AI-Adgent/marketing-engineering-skills
+MCP-0024|RED|awslabs/mcp|Open source MCP Servers for AWS|awslabs/mcp
+MCP-0025|GREEN|irinabuht12-oss/google-ads-meta-ads-mcp|Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (|irinabuht12-oss/google-ads-meta-ads-mcp
+MCP-1093|UNCHECKED|nhost/nhost|The Open Source Firebase Alternative with GraphQL.|nhost/nhost
+MCP-1026|RED|openstatusHQ/openstatus|Open-source status page, incident response and uptime monitoring|openstatusHQ/openstatus
+MCP-0026|RED|mark3labs/mcp-go|A Go implementation of the Model Context Protocol (MCP), enabling seamless integ|mark3labs/mcp-go
+MCP-1027|RED|qybaihe/bla|🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & C|qybaihe/bla
+MCP-1028|RED|repowise-dev/repowise|Open source index for coding agents. Up to 99% fewer files opened, plus the call|repowise-dev/repowise
+MCP-0027|RED|lastmile-ai/mcp-agent|Build effective agents using Model Context Protocol and simple workflow patterns|lastmile-ai/mcp-agent
+MCP-0028|YELLOW|idosal/git-mcp|Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP ser|idosal/git-mcp
+MCP-0029|RED|homeassistant-ai/ha-mcp|Configure and automate Home Assistant with Claude, ChatGPT, and other AI assista|homeassistant-ai/ha-mcp
+MCP-1029|RED|osaurus-ai/osaurus|Own your AI. The open-source agent harness for macOS. Run local or cloud models |osaurus-ai/osaurus
+MCP-1030|RED|devlikeapro/waha|WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple e|devlikeapro/waha
+MCP-0030|YELLOW|firecrawl/firecrawl-mcp-server|Official Firecrawl MCP server, the context API for AI agents: search, scrape, an|firecrawl/firecrawl-mcp-server
+MCP-0031|YELLOW|yzfly/Awesome-MCP-ZH|MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients|yzfly/Awesome-MCP-ZH
+MCP-0032|YELLOW|BrowserMCP/mcp|Browser MCP is a Model Context Provider (MCP) server that allows AI applications|BrowserMCP/mcp
+MCP-0033|YELLOW|AgentDeskAI/browser-tools-mcp|Monitor browser logs directly from Cursor and other MCP compatible IDEs.|AgentDeskAI/browser-tools-mcp
+MCP-0034|YELLOW|Coding-Solo/godot-mcp|MCP server for interfacing with Godot game engine. Provides tools for launching |Coding-Solo/godot-mcp
+MCP-0035|YELLOW|21st-dev/magic-mcp|The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its c|21st-dev/magic-mcp
+MCP-0036|YELLOW|grab/cursor-talk-to-figma-mcp|TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code, Codex) and F|grab/cursor-talk-to-figma-mcp
+MCP-1031|RED|massCodeIO/massCode|Local-first Markdown developer workspace: code snippets, linked notes, HTTP/Grap|massCodeIO/massCode
+MCP-0037|YELLOW|lharries/whatsapp-mcp|WhatsApp MCP server|lharries/whatsapp-mcp
+MCP-0038|RED|jacob-bd/gemini-notebook-mcp-cli|Programmatic access to Gemini Notebook - via command-line interface (CLI), Model|jacob-bd/gemini-notebook-mcp-cli
+MCP-1104|YELLOW|kucherenko/jscpd|Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/bad|kucherenko/jscpd
+MCP-0039|YELLOW|getsentry/MobileBuildMCP|A Model Context Protocol (MCP) server and CLI that provides tools for agent use |getsentry/MobileBuildMCP
+MCP-0040|YELLOW|punkpeye/awesome-mcp-clients|A collection of MCP clients.|punkpeye/awesome-mcp-clients
+MCP-0041|RED|bethington/ghidra-mcp|Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugi|bethington/ghidra-mcp
+MCP-0042|RED|54yyyu/zotero-mcp|Zotero MCP: Connects your Zotero research library with Claude and other AI assis|54yyyu/zotero-mcp
+MCP-1032|RED|lemonade-sdk/lemonade|Lemonade helps users discover and run local AI apps by serving optimized LLMs ri|lemonade-sdk/lemonade
+MCP-0043|YELLOW|punkpeye/awesome-remote-mcp-servers|A collection of remote MCP servers.|punkpeye/awesome-remote-mcp-servers
+MCP-1082|RED|Q00/ouroboros|Agent OS: the agent gets smarter on its own. We just hold the line: Interview-ga|Q00/ouroboros
+MCP-1033|YELLOW|onehumanbeing/esp32-iphone-agent|Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB |onehumanbeing/esp32-iphone-agent
+MCP-1034|YELLOW|INK-Q/agy-fast|Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cu|INK-Q/agy-fast
+MCP-0044|YELLOW|sooperset/mcp-atlassian|MCP server for Atlassian tools (Confluence, Jira)|sooperset/mcp-atlassian
+MCP-0045|RED|jgraph/drawio-mcp|Sem descrição no repositório.|jgraph/drawio-mcp
+MCP-0046|YELLOW|appcypher/awesome-mcp-servers|Awesome MCP Servers - A curated list of Model Context Protocol servers|appcypher/awesome-mcp-servers
+MCP-1035|RED|TabularisDB/tabularis|Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreS|TabularisDB/tabularis
+MCP-0047|YELLOW|excalidraw/excalidraw-mcp|Fast and streamable Excalidraw MCP App|excalidraw/excalidraw-mcp
+MCP-1036|YELLOW|KnockOutEZ/wigolo|The go-to web for your AI coding agent — local-first search, fetch, crawl & rese|KnockOutEZ/wigolo
+MCP-0048|YELLOW|executeautomation/mcp-playwright|Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in|executeautomation/mcp-playwright
+MCP-1037|YELLOW|JerBouma/FinanceToolkit|Transparent, open-source financial analysis in Python with 1,400+ metrics for ra|JerBouma/FinanceToolkit
+MCP-1038|RED|3441293738/creatorhub|Local priority 11 Platform Content Control Collection and Matrix Operating Desk:|3441293738/creatorhub
+MCP-1039|RED|vitali87/code-graph-rag|The ultimate RAG for your monorepo. Query, understand, and edit multi-language c|vitali87/code-graph-rag
+MCP-0049|YELLOW|exa-labs/exa-mcp-server|Exa MCP for web search and web crawling!|exa-labs/exa-mcp-server
+MCP-1040|RED|Minglink/dsh-infinite-gen-5|IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harne|Minglink/dsh-infinite-gen-5
+MCP-0050|YELLOW|MCP-UI-Org/mcp-ui|UI over MCP. Create next-gen UI experiences with the protocol and SDK!|MCP-UI-Org/mcp-ui
+MCP-1041|YELLOW|arxhr007/Aliens_eye|AI powered OSINT engine to discover and map 7,700+ social media identities acros|arxhr007/Aliens_eye
+MCP-0051|YELLOW|openclaw/mcporter|Call MCPs via TypeScript, masquerading as simple TypeScript API. Or package them|openclaw/mcporter
+MCP-1054|YELLOW|ArnasDon/wacrm|Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipeline|ArnasDon/wacrm
+MCP-1090|YELLOW|speedyapply/JobSpy|Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri|speedyapply/JobSpy
+MCP-1055|RED|clidey/whodb|Where data access meets operational intelligence|clidey/whodb
+MCP-0052|RED|IBM/mcp-context-forge|An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/g|IBM/mcp-context-forge
+MCP-0053|RED|samuelgursky/davinci-resolve-mcp|MCP server integration for DaVinci Resolve Studio|samuelgursky/davinci-resolve-mcp
+MCP-0054|UNCHECKED|IvanMurzak/Unity-MCP|AI Skills, MCP Tools, and CLI for Unity Engine. Full AI develop and test loop. U|IvanMurzak/Unity-MCP
+MCP-0056|YELLOW|makenotion/notion-mcp-server|Official Notion MCP Server|makenotion/notion-mcp-server
+MCP-1056|RED|modelcontextprotocol/csharp-sdk|The official C# SDK for Model Context Protocol servers and clients. Maintained i|modelcontextprotocol/csharp-sdk
+MCP-0057|YELLOW|stickerdaniel/linkedin-mcp-server|Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to |stickerdaniel/linkedin-mcp-server
+MCP-0058|YELLOW|MarkusPfundstein/mcp-obsidian|MCP server that interacts with Obsidian via the Obsidian rest API community plug|MarkusPfundstein/mcp-obsidian
+MCP-0059|YELLOW|cloudflare/mcp-server-cloudflare|Product specific Cloudflare MCP servers|cloudflare/mcp-server-cloudflare
+MCP-1057|YELLOW|XinaTian/MROffice|MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source e|XinaTian/MROffice
+MCP-1083|YELLOW|CodeGraphContext/CodeGraphContext|An MCP server plus a CLI tool that indexes local code into a graph database to p|CodeGraphContext/CodeGraphContext
+MCP-1058|RED|archestra-ai/archestra|Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator|archestra-ai/archestra
+MCP-0060|RED|open-webui/mcpo|A simple, secure MCP-to-OpenAPI proxy server|open-webui/mcpo
+MCP-0061|YELLOW|antvis/mcp-server-chart|🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using f|antvis/mcp-server-chart
+MCP-0062|GREEN|wong2/awesome-mcp-servers|A curated list of Model Context Protocol (MCP) servers|wong2/awesome-mcp-servers
+MCP-0063|YELLOW|haris-musa/excel-mcp-server|Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files wit|haris-musa/excel-mcp-server
+MCP-0064|YELLOW|Pimzino/spec-workflow-mcp|A Model Context Protocol (MCP) server that provides structured spec-driven devel|Pimzino/spec-workflow-mcp
+MCP-1059|YELLOW|modelcontextprotocol/rust-sdk|The official Rust SDK for the Model Context Protocol|modelcontextprotocol/rust-sdk
+MCP-1084|YELLOW|txn2/kubefwd|Bulk port forwarding Kubernetes services for local development.|txn2/kubefwd
+MCP-1060|YELLOW|bytebase/dbhub|Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar|bytebase/dbhub
+MCP-1061|RED|microfeed/microfeed|an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, d|microfeed/microfeed
+MCP-1062|RED|strelov1/freehire|Free, open-source search engine for tech jobs from company career boards. Crawle|strelov1/freehire
+MCP-0066|RED|helloHub1212/dsh-windows-mcp|Windows desktop automation for DeepSeek Harness: the in-box MCP client bridge mo|helloHub1212/dsh-windows-mcp
+MCP-0067|RED|mixelpixx/KiCAD-MCP-Server|KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large La|mixelpixx/KiCAD-MCP-Server
+MCP-0068|YELLOW|googleanalytics/google-analytics-mcp|MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query|googleanalytics/google-analytics-mcp
+MCP-0069|RED|microsoft/mcp|Catalog of official Microsoft MCP (Model Context Protocol) server implementation|microsoft/mcp
+MCP-1102|YELLOW|geekjourneyx/md2wechat-skill|Creates CLI: Markdown layout, AI graphics, previews and drafts for AI Agent; sup|geekjourneyx/md2wechat-skill
+MCP-0070|YELLOW|neka-nat/freecad-mcp|FreeCAD MCP(Model Context Protocol) server|neka-nat/freecad-mcp
+MCP-1132|UNCHECKED|mckinsey/vizro|Vizro is a low-code toolkit for building high-quality data visualization apps.|mckinsey/vizro
+MCP-0071|RED|grafana/mcp-grafana|MCP server for Grafana|grafana/mcp-grafana
+MCP-1063|YELLOW|modelcontextprotocol/java-sdk|The official Java SDK for Model Context Protocol servers and clients. Maintained|modelcontextprotocol/java-sdk
+MCP-0072|YELLOW|Minidoracat/mcp-feedback-enhanced|MCP server for interactive user feedback in AI-assisted development, featuring d|Minidoracat/mcp-feedback-enhanced
+MCP-0073|YELLOW|vybenetwork/solana-mcp-vybe|Public Solana MCP registry metadata for Vybe Solana API|vybenetwork/solana-mcp-vybe
+MCP-0074|RED|taylorwilsdon/google_workspace_mcp|Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search|taylorwilsdon/google_workspace_mcp
+MCP-0075|RED|southleft/figma-console-mcp|Your design system as an API. Connect AI to Figma for extraction, creation, and |southleft/figma-console-mcp
+MCP-1112|RED|DIYgod/pinky|Let AI use your iPhone or Android phone, with you in the loop: any MCP agent fro|DIYgod/pinky
+MCP-0076|YELLOW|langchain-ai/langchain-mcp-adapters|LangChain 🔌 MCP|langchain-ai/langchain-mcp-adapters
+MCP-0077|YELLOW|ahujasid/ableton-mcp|Control Ableton Live with any LLM: create tracks, arrange clips & compose music |ahujasid/ableton-mcp
+MCP-1113|RED|glincker/thesvg|The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP)|glincker/thesvg
+MCP-1114|RED|huangjunsen0406/py-xiaozhi|Open-source AI assistant ecosystem with MCP integrations, multimodal workflows, |huangjunsen0406/py-xiaozhi
+MCP-0078|GREEN|liaokongVFX/MCP-Chinese-Getting-Started-Guide|Model Context Protocol(MCP) 编程极速入门|liaokongVFX/MCP-Chinese-Getting-Started-Guide
+MCP-1115|RED|fabio-rovai/open-ontologies|Plan, apply and roll back changes to a production ontology, with a blast radius |fabio-rovai/open-ontologies
+MCP-0079|YELLOW|crystaldba/postgres-mcp|Postgres MCP Pro provides configurable read/write access and performance analysi|crystaldba/postgres-mcp
+MCP-1116|RED|textbee/textbee|Open-source SMS gateway. Turn your Android phone into an SMS API: send and recei|textbee/textbee
+MCP-0080|YELLOW|PleasePrompto/notebooklm-mcp|MCP server for NotebookLM - Let your AI agents (Claude Code, Codex) research doc|PleasePrompto/notebooklm-mcp
+MCP-1133|YELLOW|thomiceli/opengist|Self-hosted pastebin powered by Git, open-source alternative to Github Gist.|thomiceli/opengist
+MCP-0081|YELLOW|vibheksoni/stealth-browser-mcp|Stealth browser automation for AI agents over MCP and the Chrome DevTools Protoc|vibheksoni/stealth-browser-mcp
+MCP-1117|RED|xpf0000/FlyEnv|Native local development environment for Windows, macOS & Linux. A modern altern|xpf0000/FlyEnv
+MCP-1105|YELLOW|aoci-spec/aoci-code|A persistent, Git-versioned map of your whole codebase and database schema that |aoci-spec/aoci-code
+MCP-1118|YELLOW|chrisryugj/kordoc|📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서|chrisryugj/kordoc
+MCP-0082|YELLOW|browserbase/mcp-server-browserbase|Allow LLMs to control a browser with Browserbase and Stagehand|browserbase/mcp-server-browserbase
+MCP-0083|YELLOW|openags/paper-search-mcp|MCP, CLI, Skills for searching and downloading academic papers from multiple sou|openags/paper-search-mcp
+MCP-0084|YELLOW|blazickjp/arxiv-mcp-server|A local MCP server for agent literature work. Original-LaTeX section reads, BibT|blazickjp/arxiv-mcp-server
+MCP-1147|RED|shaongitbd/doory|Open source canva alternative|shaongitbd/doory
+MCP-0085|YELLOW|zhizhuodemao/js-reverse-mcp|AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可|zhizhuodemao/js-reverse-mcp
+MCP-0086|YELLOW|Jpisnice/shadcn-ui-mcp-server|A mcp server to allow LLMS gain context about shadcn ui component structure,usag|Jpisnice/shadcn-ui-mcp-server
+MCP-1148|RED|Vexa-ai/vexa|Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom. A|Vexa-ai/vexa
+MCP-0087|YELLOW|zinja-coder/jadx-ai-mcp|Plugin for JADX to integrate MCP server|zinja-coder/jadx-ai-mcp
+MCP-0088|YELLOW|supermemoryai/apple-mcp|Collection of apple-native tools for the model context protocol.|supermemoryai/apple-mcp
+MCP-1149|RED|supercorp-ai/supergateway|MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE o|supercorp-ai/supergateway
+MCP-0089|YELLOW|supabase/mcp|Connect Supabase to your AI assistants|supabase/mcp
+MCP-1150|RED|silexlabs/Silex|Silex is an online tool for visually creating static sites with dynamic data. Wi|silexlabs/Silex
+MCP-1151|RED|zzet/gortex|Fast code graph and code intelligence with real-time updates. Connect code, infr|zzet/gortex
+MCP-0090|YELLOW|nerding-io/n8n-nodes-mcp|n8n custom node for MCP|nerding-io/n8n-nodes-mcp
+MCP-0091|GREEN|duty1g/x64dbg-mcp-server|x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg tha|duty1g/x64dbg-mcp-server
+MCP-0092|YELLOW|chrisryugj/korean-law-mcp|⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 |chrisryugj/korean-law-mcp
+MCP-0093|YELLOW|zcaceres/markdownify-mcp|A Model Context Protocol server for converting almost anything to Markdown|zcaceres/markdownify-mcp
+MCP-0094|RED|samanhappy/mcphub|Self-hosted MCP gateway and control plane for connecting, controlling, and opera|samanhappy/mcphub
+MCP-0095|RED|jgravelle/jcodemunch-mcp|Symbol-level code retrieval for AI agents: fetch the function you need, not the |jgravelle/jcodemunch-mcp
+MCP-0096|YELLOW|sparfenyuk/mcp-proxy|A bridge between Streamable HTTP and stdio MCP transports|sparfenyuk/mcp-proxy
+MCP-0097|YELLOW|brightdata/brightdata-mcp|A powerful Model Context Protocol (MCP) server that provides an all-in-one solut|brightdata/brightdata-mcp
+MCP-0098|YELLOW|yctimlin/mcp_excalidraw|MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to|yctimlin/mcp_excalidraw
+MCP-0099|YELLOW|srbhptl39/MCP-SuperAssistant|Brings MCP to ChatGPT, DeepSeek, Perplexity, Grok, Gemini, Google AI Studio, Ope|srbhptl39/MCP-SuperAssistant
+MCP-1134|YELLOW|nteract/semiotic|React data visualization library for streaming, networks, and AI-assisted develo|nteract/semiotic
+MCP-0100|YELLOW|dsphper/lanhu-mcp|⚡ 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图|dsphper/lanhu-mcp
+MCP-0101|YELLOW|figma/mcp-server-guide|A guide on how to use the Figma MCP server|figma/mcp-server-guide
+MCP-0102|YELLOW|Joooook/12306-mcp|This is a 12306 ticket search server based on the Model Context Protocol (MCP).|Joooook/12306-mcp
+MCP-0103|YELLOW|tavily-ai/tavily-mcp|Production ready MCP server with real-time search, extract, map & crawl.|tavily-ai/tavily-mcp
+MCP-0104|YELLOW|AminForou/mcp-gsc|Google Search Console Insights with Claude AI for SEOs|AminForou/mcp-gsc
+MCP-0105|YELLOW|knowsuchagency/mcp2cli|Turn any MCP, OpenAPI, or GraphQL server into a CLI — at runtime, with zero code|knowsuchagency/mcp2cli
+MCP-0107|YELLOW|Get-Concord-AI/concord-mcp|Live messaging for coding agents|Get-Concord-AI/concord-mcp
+MCP-0108|YELLOW|containers/kubernetes-mcp-server|Model Context Protocol (MCP) server for Kubernetes and OpenShift|containers/kubernetes-mcp-server
+MCP-0110|YELLOW|jamubc/gemini-mcp-tool|MCP server that enables AI assistants to interact with agy CLI, leveraging Gemin|jamubc/gemini-mcp-tool
+MCP-0111|RED|chigwell/telegram-mcp|Telegram MCP server powered by Telethon to let MCP clients read chats, manage gr|chigwell/telegram-mcp
+MCP-0112|YELLOW|coleam00/mcp-crawl4ai-rag|Web Crawling and RAG Capabilities for AI Agents and AI Coding Assistants|coleam00/mcp-crawl4ai-rag
+MCP-0113|RED|Dicklesworthstone/mcp_agent_mail|Deprecated: superseded by mcp_agent_mail_rust, the maintained Rust rewrite. Orig|Dicklesworthstone/mcp_agent_mail
+MCP-0114|YELLOW|benborla/mcp-server-mysql|A Model Context Protocol server that provides read-only access to MySQL database|benborla/mcp-server-mysql
+MCP-0115|YELLOW|joshuayoes/ios-simulator-mcp|MCP server for interacting with the iOS simulator|joshuayoes/ios-simulator-mcp
+MCP-0116|RED|doobidoo/mcp-memory-service|Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen|doobidoo/mcp-memory-service
+MCP-0117|YELLOW|louislva/claude-peers-mcp|Allow all your Claude Codes to message each other ad-hoc!|louislva/claude-peers-mcp
+MCP-0118|YELLOW|modelcontextprotocol/mcpb|Desktop Extensions: One-click local MCP server installation in desktop apps|modelcontextprotocol/mcpb
+MCP-0119|YELLOW|chongdashu/unreal-mcp|Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control |chongdashu/unreal-mcp
+MCP-0120|RED|zereight/gitlab-mcp|MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and|zereight/gitlab-mcp
+MCP-0121|YELLOW|cjo4m06/mcp-shrimp-task-manager|Shrimp Task Manager is a task tool built for AI Agents, emphasizing chain-of-tho|cjo4m06/mcp-shrimp-task-manager
+MCP-0122|YELLOW|chatmcp/mcpso|directory for Awesome MCP Servers|chatmcp/mcpso
+MCP-0123|YELLOW|mcp-router/mcp-router|MCP Router — development, support and security updates ended 2026-09-18. Histori|mcp-router/mcp-router
+MCP-0124|YELLOW|microsoft/azure-devops-mcp|The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to |microsoft/azure-devops-mcp
+MCP-0125|YELLOW|GongRzhe/Office-Word-MCP-Server|A Model Context Protocol (MCP) server for creating, reading, and manipulating Mi|GongRzhe/Office-Word-MCP-Server
+MCP-0126|YELLOW|mattt/iMCP|A macOS app that provides an MCP server to your Messages, Contacts, Reminders an|mattt/iMCP
+MCP-0127|YELLOW|P4nda0s/IDA-NO-MCP|Say goodbye to the complex, verbose, and laggy interaction mode of IDA Pro MCP|P4nda0s/IDA-NO-MCP
+MCP-0128|YELLOW|MicrosoftDocs/mcp|Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents w|MicrosoftDocs/mcp
+MCP-0129|GREEN|anysearch-ai/anysearch-mcp-server|Unified real-time search MCP server supporting general web search, vertical doma|anysearch-ai/anysearch-mcp-server
+MCP-0130|GREEN|googlecolab/colab-mcp|An MCP server for interacting with Google Colab|googlecolab/colab-mcp
+MCP-0131|YELLOW|CoderGamester/mcp-unity|Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for |CoderGamester/mcp-unity
+MCP-1106|RED|BetterDB-inc/monitor|The Valkey and Redis monitor that fixes what it finds. Detects the problem, prop|BetterDB-inc/monitor
+MCP-0132|YELLOW|arabold/docs-mcp-server|Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tool|arabold/docs-mcp-server
+MCP-0133|YELLOW|matlab/matlab-mcp-server|Run MATLAB® using AI applications with the official MATLAB MCP Server from MathW|matlab/matlab-mcp-server
+MCP-0134|GREEN|WordPress/mcp-adapter|An MCP adapter that bridges the Abilities API to the Model Context Protocol, ena|WordPress/mcp-adapter
+MCP-1135|YELLOW|stack-chan/stack-chan|A JavaScript-driven M5Stack-embedded super-kawaii robot.|stack-chan/stack-chan
+MCP-0135|RED|korotovsky/slack-mcp-server|The most powerful MCP Slack Server with no permission requirements, Apps support|korotovsky/slack-mcp-server
+MCP-0136|YELLOW|miscusi-peek/cheatengine-mcp-bridge|Connect your favorite AI agents directly to Cheat Engine via MCP. Automate rever|miscusi-peek/cheatengine-mcp-bridge
+MCP-0137|YELLOW|Mcp-Brasil/mcp-brasil|MCP Server para 70 APIs públicas brasileiras|Mcp-Brasil/mcp-brasil
+MCP-0138|YELLOW|GongRzhe/Office-PowerPoint-MCP-Server|A MCP (Model Context Protocol) server for PowerPoint manipulation using python-p|GongRzhe/Office-PowerPoint-MCP-Server
+MCP-0139|YELLOW|HexRaysSA/ida-mcp|Official Hex-Rays IDA MCP Server.|HexRaysSA/ida-mcp
+MCP-0140|YELLOW|jau123/MeiGen-AI-Design-MCP|Discover inspiration and create images and videos with the latest AI models. Wor|jau123/MeiGen-AI-Design-MCP
+MCP-0141|YELLOW|mukul975/cve-mcp-server|Production-grade MCP server giving Claude 27 security intelligence tools across |mukul975/cve-mcp-server
+MCP-0142|YELLOW|mcpp-community/d2mcpp|D2X / Modern C++ Core Language Features - "A C++ tutorial project focused on pra|mcpp-community/d2mcpp
+MCP-1046|YELLOW|awdr74100/figwright|Free, two-way Figma MCP server. Turn designs into framework-aware code, and push|awdr74100/figwright
+MCP-1047|RED|julien040/anyquery|One SQL interface for 60+ tools (e.g., GitHub, Notion, Airtable). Plug into any |julien040/anyquery
+MCP-0143|YELLOW|ravitemer/mcphub.nvim|An MCP client for Neovim that seamlessly integrates MCP servers into your editin|ravitemer/mcphub.nvim
+MCP-0144|YELLOW|bitbonsai/mcpvault|A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access|bitbonsai/mcpvault
+MCP-0145|GREEN|minecraft-linux/mcpelauncher-manifest|The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.|minecraft-linux/mcpelauncher-manifest
+MCP-0146|YELLOW|supermemoryai/supermemory-mcp|Your memories are in ChatGPT... But nowhere else. Universal Memory MCP makes you|supermemoryai/supermemory-mcp
+MCP-1073|RED|patrickchugh/terravision|Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, di|patrickchugh/terravision
+MCP-1136|YELLOW|emirmrkaljevic/usb-rea|Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol |emirmrkaljevic/usb-rea
+MCP-0147|YELLOW|punkpeye/mcp-remote|Connect an MCP Client that only supports local (stdio) servers to a Remote MCP S|punkpeye/mcp-remote
+MCP-0148|YELLOW|EL4CTEO/rust-blender-mcp|Blender MCP, in Rust. 20x faster tool calls.|EL4CTEO/rust-blender-mcp
+MCP-0149|YELLOW|noopstudios/interactive-feedback-mcp|Interactive User Feedback MCP|noopstudios/interactive-feedback-mcp
+MCP-0150|YELLOW|svnscha/mcp-windbg|Model Context Protocol for WinDbg.|svnscha/mcp-windbg
+MCP-0151|YELLOW|nicobailon/pi-mcp-adapter|Token-efficient MCP adapter for Pi coding agent|nicobailon/pi-mcp-adapter
+MCP-0152|RED|docker/mcp-gateway|docker mcp CLI plugin / MCP Gateway|docker/mcp-gateway
+MCP-0153|YELLOW|mcpjungle/MCPJungle|One place to manage & connect to all your MCP servers|mcpjungle/MCPJungle
+MCP-0154|YELLOW|Taxuspt/garmin_mcp|MCP server to access Garmin data|Taxuspt/garmin_mcp
+MCP-0155|YELLOW|brave/brave-search-mcp-server|Sem descrição no repositório.|brave/brave-search-mcp-server
+MCP-0156|YELLOW|CopilotKit/open-mcp-client|Sem descrição no repositório.|CopilotKit/open-mcp-client
+MCP-0157|YELLOW|datagouv/datagouv-mcp|Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbot|datagouv/datagouv-mcp
+MCP-0158|GREEN|theNetworkChuck/docker-mcp-tutorial|Complete tutorial materials for building MCP servers with Docker - from NetworkC|theNetworkChuck/docker-mcp-tutorial
+MCP-0159|YELLOW|f/mcptools|A command-line interface for interacting with MCP (Model Context Protocol) serve|f/mcptools
+MCP-0160|YELLOW|isaacphi/mcp-language-server|mcp-language-server gives MCP enabled clients access semantic tools like get def|isaacphi/mcp-language-server
+MCP-0161|YELLOW|leonardsellem/n8n-mcp-server|MCP server that provides tools and resources for interacting with n8n API|leonardsellem/n8n-mcp-server
+MCP-0162|YELLOW|Flux159/mcp-server-kubernetes|MCP Server for kubernetes management commands|Flux159/mcp-server-kubernetes
+MCP-0163|YELLOW|MiniMax-AI/MiniMax-MCP|Official MiniMax Model Context Protocol (MCP) server that enables interaction wi|MiniMax-AI/MiniMax-MCP
+MCP-0164|YELLOW|nickclyde/duckduckgo-mcp-server|A Model Context Protocol (MCP) server that provides web search capabilities thro|nickclyde/duckduckgo-mcp-server
+MCP-0165|RED|robotmcp/ros-mcp-server|Connect AI models like Claude & GPT with robots using MCP and ROS.|robotmcp/ros-mcp-server
+MCP-1085|YELLOW|ezyang/codemcp|Coding assistant MCP for Claude Desktop|ezyang/codemcp
+MCP-0166|YELLOW|Hexeption/MCP-Reborn|MCP-Reborn is an MCP (Mod Coder Pack) for Minecraft for making modded clients an|Hexeption/MCP-Reborn
+MCP-0167|RED|qdrant/mcp-server-qdrant|An official Qdrant Model Context Protocol (MCP) server implementation|qdrant/mcp-server-qdrant
+MCP-0168|RED|mark3labs/mcphost|A CLI host application that enables Large Language Models (LLMs) to interact wit|mark3labs/mcphost
+MCP-0169|YELLOW|GTAI-1/flow-mcp|Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows|GTAI-1/flow-mcp
+MCP-0170|YELLOW|hashicorp/terraform-mcp-server|The Terraform MCP Server provides seamless integration with Terraform ecosystem,|hashicorp/terraform-mcp-server
+MCP-0171|YELLOW|elevenlabs/elevenlabs-mcp|The official ElevenLabs MCP server|elevenlabs/elevenlabs-mcp
+MCP-0172|YELLOW|liangdabiao/amazon-sorftime-research-MCP-skill|亚马逊选品 之 Listing全维度穿透分析报告 加上 全品类分析 ，关键词分析，差评分析 ，市场调研 等等。codex/claude code agent s|liangdabiao/amazon-sorftime-research-MCP-skill
+MCP-0173|YELLOW|DaxianLee/cocos-mcp-server|一款全面的、便捷的cocos creator AI MCP服务插件，适用于3.8.0以上cocos版本，一键安装，一键启动。A comprehensive an|DaxianLee/cocos-mcp-server
+MCP-0174|YELLOW|anaisbetts/mcp-installer|An MCP server that installs other MCP servers for you|anaisbetts/mcp-installer
+MCP-0175|YELLOW|lgazo/drawio-mcp-server|Draw.io Model Context Protocol (MCP) Server|lgazo/drawio-mcp-server
+MCP-0176|RED|TensorBlock/awesome-mcp-servers|Community-curated MCP server index with project profiles, install-config preview|TensorBlock/awesome-mcp-servers
+MCP-0177|RED|sirkirby/unifi-mcp|MCP servers & Graph API for the UniFi suite of applications, Network, Protect, a|sirkirby/unifi-mcp
+MCP-0178|YELLOW|6551Team/opentwitter-mcp|Twitter/X Data · User Profiles · Tweet Search · Follower Events · KOL Tracking|6551Team/opentwitter-mcp
+MCP-0179|YELLOW|ihor-sokoliuk/mcp-searxng|Private web search for AI assistants via SearXNG — supports Claude, Cursor, and |ihor-sokoliuk/mcp-searxng
+MCP-0180|YELLOW|designcomputer/mysql_mcp_server|A Model Context Protocol (MCP) server that enables secure interaction with MySQL|designcomputer/mysql_mcp_server
+MCP-0181|YELLOW|pipeboard-co/meta-ads-mcp|Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Curso|pipeboard-co/meta-ads-mcp
+MCP-1086|RED|anypost/emailmd|Render markdown into email-safe HTML|anypost/emailmd
+MCP-0182|RED|harishsg993010/damn-vulnerable-MCP-server|Damn Vulnerable MCP Server|harishsg993010/damn-vulnerable-MCP-server
+MCP-0183|YELLOW|regenrek/deepwiki-mcp|📖 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other|regenrek/deepwiki-mcp
+MCP-0184|RED|kimsungwhee/apple-docs-mcp|MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit do|kimsungwhee/apple-docs-mcp
+MCP-0185|YELLOW|INSANE0777/Awwwards-mcp|Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cu|INSANE0777/Awwwards-mcp
+MCP-0186|YELLOW|caol64/wenyan-mcp|文颜 MCP Server 可以让 AI 自动将 Markdown 文章排版后发布至微信公众号。|caol64/wenyan-mcp
+MCP-0187|YELLOW|datalayer/jupyter-mcp-server|🪐 🔧 Model Context Protocol (MCP) Server for Jupyter.|datalayer/jupyter-mcp-server
+MCP-0188|YELLOW|googleads/google-ads-mcp|Sem descrição no repositório.|googleads/google-ads-mcp
+MCP-0189|GREEN|microsoft/powerbi-modeling-mcp|The Power BI Modeling MCP Server, brings Power BI semantic modeling capabilities|microsoft/powerbi-modeling-mcp
+MCP-0190|YELLOW|rinadelph/Agent-MCP|Agent-MCP is a framework for creating multi-agent systems that enables coordinat|rinadelph/Agent-MCP
+MCP-0191|YELLOW|cookjohn/zotero-mcp|It's a plugin extension in Zotero. Zotero MCP Plugin enables integration between|cookjohn/zotero-mcp
+MCP-1094|YELLOW|ArcadeData/arcadedb|ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP|ArcadeData/arcadedb
+MCP-0192|YELLOW|steipete/claude-code-mcp|Claude Code as one-shot MCP server to have an agent in your agent.|steipete/claude-code-mcp
+MCP-0193|YELLOW|philschmid/mcp-cli|Lighweight CLI to interact with MCP servers|philschmid/mcp-cli
+MCP-0194|YELLOW|cloudflare/mcp|MCP server for the Cloudflare API|cloudflare/mcp
+MCP-0195|RED|xyTom/coding-tools-mcp|Give any AI agent the ability to code: An MCP-native coding harness for ChatGPT,|xyTom/coding-tools-mcp
+MCP-0196|YELLOW|yzfly/douyin-mcp-server|提取抖音无水印视频链接，视频文案，douyin-mcp-server，mcp，claude skill，支持龙虾|yzfly/douyin-mcp-server
+MCP-0197|YELLOW|danielgallen/mcp-server|MCP Server for Burp|danielgallen/mcp-server
+MCP-0198|YELLOW|diivi/aseprite-mcp|MCP server for interacting with the Aseprite API|diivi/aseprite-mcp
+MCP-0199|GREEN|jaw9c/awesome-remote-mcp-servers|Remote MCP Servers|jaw9c/awesome-remote-mcp-servers
+MCP-1121|RED|Mibayy/token-savior|MCP server that gets Claude to 97.9% (188/192) on a real coding benchmark at -80|Mibayy/token-savior
+MCP-0201|RED|Softeria/ms-365-mcp-server|A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Mic|Softeria/ms-365-mcp-server
+MCP-0202|YELLOW|metoro-io/mcp-golang|Write Model Context Protocol servers in few lines of go code. Docs at https://mc|metoro-io/mcp-golang
+MCP-0203|YELLOW|mrkrsl/web-search-mcp|A simple, locally hosted Web Search MCP server for use with Local LLMs|mrkrsl/web-search-mcp
+MCP-0204|YELLOW|jerry-ai-dev/MODULAR-RAG-MCP-SERVER|A modular RAG (Retrieval-Augmented Generation) system with MCP Server architectu|jerry-ai-dev/MODULAR-RAG-MCP-SERVER
+MCP-0205|YELLOW|nspady/google-calendar-mcp|MCP integration for Google Calendar to manage events.|nspady/google-calendar-mcp
+MCP-0206|YELLOW|Azure/azure-mcp|The Azure MCP Server, bringing the power of Azure to your agents.|Azure/azure-mcp
+MCP-0207|YELLOW|atlassian/atlassian-mcp-server|Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jir|atlassian/atlassian-mcp-server
+MCP-1074|UNCHECKED|Kentucky-ai/opentakeoff|Free, open-source construction takeoff, estimating and bidding that runs on your|Kentucky-ai/opentakeoff
+MCP-0209|YELLOW|alisaitteke/photoshop-mcp|MCP for Adobe Photoshop. 118 tools. Control from Cursor, Claude or custom LLMs.|alisaitteke/photoshop-mcp
+MCP-0210|YELLOW|yjacquin/fast-mcp|A Ruby Implementation of the Model Context Protocol|yjacquin/fast-mcp
+MCP-0211|YELLOW|ref-tools/ref-tools-mcp|Helping coding agents never make mistakes working with public or private librari|ref-tools/ref-tools-mcp
+MCP-0212|YELLOW|jjsantos01/qgis_mcp|Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop|jjsantos01/qgis_mcp
+MCP-0213|GREEN|iosifache/annas-mcp|MCP server and CLI tool for searching and downloading documents from Anna's Arch|iosifache/annas-mcp
+MCP-0214|RED|mongodb-js/mongodb-mcp-server|A Model Context Protocol server to connect to MongoDB databases and MongoDB Atla|mongodb-js/mongodb-mcp-server
+MCP-0215|YELLOW|GongRzhe/Gmail-MCP-Server|A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop wi|GongRzhe/Gmail-MCP-Server
+MCP-0216|YELLOW|classfang/ssh-mcp-server|基于 SSH 的 MCP 服务 🧙‍♀️。已被MCP官方收录 🎉。 SSH MCP Server 🧙‍♀️. It has been included in t|classfang/ssh-mcp-server
+MCP-0217|RED|cisco-ai-defense/mcp-scanner|Scan MCP servers for potential threats & security findings.|cisco-ai-defense/mcp-scanner
+MCP-0218|RED|apify/mcpc|The most compatible MCP CLI client. Supports: Tools, Resources, Prompts, Complet|apify/mcpc
+MCP-0219|YELLOW|iFurySt/RedNote-MCP|🚀MCP server for accessing RedNote(XiaoHongShu, xhs).|iFurySt/RedNote-MCP
+MCP-0220|RED|ATH-MaaS/Pixelle-MCP|An Open-Source Multimodal AIGC Solution based on ComfyUI + MCP + LLM https://pix|ATH-MaaS/Pixelle-MCP
+MCP-0221|RED|ChiR24/Unreal_mcp|EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build |ChiR24/Unreal_mcp
+MCP-0222|YELLOW|flopperam/unreal-engine-mcp|This MCP is now owned by Aura! Please try out the most intelligent AI agent for |flopperam/unreal-engine-mcp
+MCP-0223|RED|ArcadeAI/arcade-mcp|MCP Server Framework and Tool Development library for building custom capabiliti|ArcadeAI/arcade-mcp
+MCP-0224|YELLOW|marc-shade/world-intel-mcp|160-tool MCP server for real-time global intelligence from free public APIs: mar|marc-shade/world-intel-mcp
+MCP-0225|YELLOW|hetpatel-11/Adobe_Premiere_Pro_MCP|Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Cl|hetpatel-11/Adobe_Premiere_Pro_MCP
+MCP-0226|RED|agentic-community/mcp-gateway-registry|Enterprise-ready MCP Gateway & Registry that centralizes AI development tools wi|agentic-community/mcp-gateway-registry
+MCP-0227|YELLOW|MiguelsPizza/WebMCP|Bringing the power of MCP to the web|MiguelsPizza/WebMCP
+MCP-0228|UNCHECKED|wjc9011/COMSOL_Multiphysics_MCP|Sem descrição no repositório.|wjc9011/COMSOL_Multiphysics_MCP
+MCP-0229|YELLOW|YuzeHao2023/Awesome-MCP-Servers|A curated list of Model Context Protocol (MCP) servers|YuzeHao2023/Awesome-MCP-Servers
+MCP-0230|YELLOW|jae-jae/fetcher-mcp|MCP server for fetch web page content using Playwright headless browser.|jae-jae/fetcher-mcp
+MCP-0231|YELLOW|DaxPerera/after-effects-mcp|MCP Server for Adobe After Effects. Enables remote control (compositions, text, |DaxPerera/after-effects-mcp
+MCP-1137|YELLOW|childrentime/reactuse|115+ production-ready React Hooks for sensors, UI, state & browser APIs. Tree-sh|childrentime/reactuse
+MCP-0232|YELLOW|NoOne-hub/JSReverser-MCP|JSReverser-MCP 是一个面向 JavaScript 逆向分析的 MCP 工具，专门用于帮助开发者在真实浏览器环境中高效定位前端核心逻辑。它 将脚本检|NoOne-hub/JSReverser-MCP
+MCP-0233|YELLOW|microsoft/lets-learn-mcp-python|MCP Python Tutorial|microsoft/lets-learn-mcp-python
+MCP-0234|YELLOW|gethopp/figma-mcp-bridge|Figma Plugin & MCP server to bypass API limits|gethopp/figma-mcp-bridge
+MCP-0235|RED|negokaz/excel-mcp-server|A Model Context Protocol (MCP) server that reads and writes MS Excel data|negokaz/excel-mcp-server
+MCP-0236|GREEN|autowp/arduino-mcp2515|Arduino MCP2515 CAN interface library|autowp/arduino-mcp2515
+MCP-0237|YELLOW|andrewngcanton-gif/MCP-SuperAssistant-G|Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit|andrewngcanton-gif/MCP-SuperAssistant-G
+MCP-0238|RED|pathintegral-institute/mcpm.sh|CLI MCP package manager & registry for all platforms and all clients. Search & c|pathintegral-institute/mcpm.sh
+MCP-0239|YELLOW|rohitg00/awesome-devops-mcp-servers|A curated list of awesome MCP servers focused on DevOps tools and capabilities.|rohitg00/awesome-devops-mcp-servers
+MCP-0240|YELLOW|xing5/mcp-google-sheets|This MCP server integrates with your Google Drive and Google Sheets, to enable c|xing5/mcp-google-sheets
+MCP-0241|RED|artokun/comfyui-mcp|Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent|artokun/comfyui-mcp
+MCP-0242|YELLOW|langchain-ai/mcpdoc|Expose llms-txt to IDEs for development|langchain-ai/mcpdoc
+MCP-0243|YELLOW|chatmcp/mcp-server-chatsum|Query and Summarize your chat messages.|chatmcp/mcp-server-chatsum
+MCP-0244|YELLOW|modelcontextprotocol/use-mcp|Sem descrição no repositório.|modelcontextprotocol/use-mcp
+MCP-0245|YELLOW|iannuttall/mcp-boilerplate|A remote Cloudflare MCP server boilerplate with user authentication and Stripe f|iannuttall/mcp-boilerplate
+MCP-0246|YELLOW|Cappybara12/mcp-use|An AI-powered content workflow that turns RSS feeds and industry discussions int|Cappybara12/mcp-use
+MCP-0247|YELLOW|QuantGeekDev/mcp-framework|The Typescript MCP Framework|QuantGeekDev/mcp-framework
+MCP-0248|YELLOW|johnhuang316/code-index-mcp|A Model Context Protocol (MCP) server that helps large language models index, se|johnhuang316/code-index-mcp
+MCP-0249|YELLOW|sbroenne/mcp-server-excel|Automate real Microsoft Excel with AI via MCP Server or CLI — Power Query, DAX, |sbroenne/mcp-server-excel
+MCP-0250|YELLOW|neo4j-contrib/mcp-neo4j|Neo4j Labs Model Context Protocol servers|neo4j-contrib/mcp-neo4j
+MCP-0251|RED|skrstop/MCPHub-Desktop|MCPHub Desktop 是一款基于 Tauri 2 构建的桌面客户端，用于在个人电脑上统一管理 MCP服务器、Skills、RAG 知识库。所有进程、配置|skrstop/MCPHub-Desktop
+MCP-0252|RED|davideast/stitch-mcp|A CLI for moving AI-generated UI designs from Google’s Stitch platform into your|davideast/stitch-mcp
+MCP-0253|YELLOW|patruff/ollama-mcp-bridge|Bridge between Ollama and MCP servers, enabling local LLMs to use Model Context |patruff/ollama-mcp-bridge
+MCP-0254|RED|rohitg00/kubectl-mcp-server|Published in CNCF Landscape: A MCP server for Kubernetes.|rohitg00/kubectl-mcp-server
+MCP-0255|YELLOW|tufantunc/ssh-mcp|MCP server exposing SSH control for Linux servers via Model Context Protocol.|tufantunc/ssh-mcp
+MCP-0256|GREEN|DevnorsAI/devnors-data-mcp|MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论|DevnorsAI/devnors-data-mcp
+MCP-0257|YELLOW|jasonjmcghee/WebMCP|Early WebMCP proposal / implementation - since evolved and worked on by much mor|jasonjmcghee/WebMCP
+MCP-0259|RED|danielealbano/android-remote-control-mcp|An MCP Server for Android running on the phone, optmized for token usage, suppor|danielealbano/android-remote-control-mcp
+MCP-0260|YELLOW|Saik0s/mcp-browser-use|Sem descrição no repositório.|Saik0s/mcp-browser-use
+MCP-0261|YELLOW|JetBrains/mcp-jetbrains|A model context protocol server to work with JetBrains IDEs: IntelliJ, PyCharm, |JetBrains/mcp-jetbrains
+MCP-0262|YELLOW|arben-adm/mcp-sequential-thinking|Local MCP work notes with persistent sessions, decisions, evidence and resumable|arben-adm/mcp-sequential-thinking
+MCP-0263|YELLOW|CursorTouch/Android-MCP|MCP Server for interacting with Android Devices.|CursorTouch/Android-MCP
+MCP-0264|YELLOW|Automattic/wordpress-mcp|WordPress MCP — This repository will be deprecated as stable releases of mcp-ada|Automattic/wordpress-mcp
+MCP-0265|RED|microsoft/mcp-gateway|MCP Gateway is a reverse proxy and management layer for MCP servers, enabling sc|microsoft/mcp-gateway
+MCP-0266|RED|jina-ai/MCP|Official Jina AI Remote MCP Server|jina-ai/MCP
+MCP-0267|YELLOW|Anarkh-Lee/universal-db-mcp|通用数据库 MCP 连接器：支持 MySQL、PostgreSQL、Oracle、MongoDB 等 17 种数据库，支持 Claude Desktop、Cur|Anarkh-Lee/universal-db-mcp
+MCP-0268|YELLOW|huggingface/mcp-course|Sem descrição no repositório.|huggingface/mcp-course
+MCP-0269|YELLOW|ClickHouse/mcp-clickhouse|Connect ClickHouse to your AI assistants.|ClickHouse/mcp-clickhouse
+MCP-0270|YELLOW|karanb192/reddit-mcp-buddy|Clean, LLM-optimized Reddit MCP server. Browse posts, search content, analyze us|karanb192/reddit-mcp-buddy
+MCP-0271|YELLOW|MobinX/awesome-mcp-list|A concise list for mcp servers|MobinX/awesome-mcp-list
+MCP-0272|YELLOW|blacktop/ida-mcp-rs|Headless IDA Pro MCP Server|blacktop/ida-mcp-rs
+MCP-0273|YELLOW|suekou/mcp-notion-server|A Model Context Protocol server for connecting Notion to MCP-compatible clients|suekou/mcp-notion-server
+MCP-0274|YELLOW|alioshr/memory-bank-mcp|A Model Context Protocol (MCP) server implementation for remote memory bank mana|alioshr/memory-bank-mcp
+MCP-0275|YELLOW|SecretiveShell/MCP-Bridge|A middleware to provide an openAI compatible endpoint that can call MCP tools|SecretiveShell/MCP-Bridge
+MCP-0276|YELLOW|GeyserMC/MCProtocolLib|A library for communication with a Minecraft client/server.|GeyserMC/MCProtocolLib
+MCP-0277|YELLOW|antfu/nuxt-mcp-dev|MCP server helping models to understand your Vite/Nuxt app better.|antfu/nuxt-mcp-dev
+MCP-0278|YELLOW|Wh0am123/MCP-Kali-Server|MCP configuration to connect AI agent to a Linux machine.|Wh0am123/MCP-Kali-Server
+MCP-0279|YELLOW|yurineko73/Godot-MCP-Native|一款支持godot开源引擎的的mcp插件，支持常见godot引擎操作，使用Godot原生实现MCPServer，无需安装依赖，开箱即用，支持多种AI工具调用。A|yurineko73/Godot-MCP-Native
+MCP-0280|YELLOW|utensils/mcp-nixos|MCP-NixOS - Model Context Protocol Server for NixOS resources|utensils/mcp-nixos
+MCP-0281|GREEN|janwilmake/openapi-mcp-server|Allow AI to wade through complex OpenAPIs using Simple Language|janwilmake/openapi-mcp-server
+MCP-1087|YELLOW|weibaohui/k8m|A light-weight, cross-platform Mini Kubernetes AI Dashboard supports large model|weibaohui/k8m
+MCP-0282|YELLOW|laravel/mcp|Rapidly build MCP servers for your Laravel applications.|laravel/mcp
+MCP-0283|YELLOW|larksuite/lark-openapi-mcp|飞书/Lark官方 OpenAPI MCP|larksuite/lark-openapi-mcp
+MCP-1048|RED|HelpCode-ai/anythingmcp|Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers an|HelpCode-ai/anythingmcp
+MCP-0284|YELLOW|ariadng/metatrader-mcp-server|Model Context Protocol (MCP) to enable AI LLMs to trade using MetaTrader platfor|ariadng/metatrader-mcp-server
+MCP-0285|YELLOW|shaneholloman/mcp-knowledge-graph|MCP server enabling persistent memory for Claude through a local knowledge graph|shaneholloman/mcp-knowledge-graph
+MCP-0286|YELLOW|guangxiangdebizi/FinanceMCP|这是一个金融领域相关的mcp,本项目通过集成 Tushare API 和 Binance API 为语言模型（如Claude）提供全面的实时金融数据访问能力，支|guangxiangdebizi/FinanceMCP
+MCP-0287|YELLOW|hyper-mcp-rs/hyper-mcp|📦️ A fast, secure MCP server that extends its capabilities through WebAssembly p|hyper-mcp-rs/hyper-mcp
+MCP-0288|YELLOW|steipete/macos-automator-mcp|An MCP server to run AppleScript and JXA (JavaScript for Automation) to macOS.|steipete/macos-automator-mcp
+MCP-0289|YELLOW|zinja-coder/jadx-mcp-server|MCP server for JADX-AI Plugin|zinja-coder/jadx-mcp-server
+MCP-0290|GREEN|php-mcp/server|Core PHP implementation for the Model Context Protocol (MCP) server|php-mcp/server
+MCP-1088|RED|aymericzip/intlayer|The i18n layer for any framework. Type-Safe. Translate with AI. Edit Visually.|aymericzip/intlayer
+MCP-0291|YELLOW|phone-harness/mcp|Connect AI agents to real iPhones and Androids|phone-harness/mcp
+MCP-0292|YELLOW|yuniko-software/minecraft-mcp-server|A Minecraft MCP Server powered by Mineflayer API. It allows to control a Minecra|yuniko-software/minecraft-mcp-server
+MCP-0293|YELLOW|jonigl/mcp-client-for-ollama|Harness the power of local LLMs with this TUI MCP Client for Ollama. Featuring a|jonigl/mcp-client-for-ollama
+MCP-0294|YELLOW|kontext-security/browser-use-mcp-server|Browse the web, directly from Cursor etc.|kontext-security/browser-use-mcp-server
+MCP-0295|YELLOW|golf-mcp/golf|Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent in|golf-mcp/golf
+MCP-0296|YELLOW|mnemox-ai/idea-reality-mcp|Pre-build reality check for AI coding agents. Scans GitHub, HN, npm, PyPI, Produ|mnemox-ai/idea-reality-mcp
+MCP-0297|YELLOW|vercel/next-devtools-mcp|Next.js Development for Coding Agent|vercel/next-devtools-mcp
+MCP-0298|YELLOW|zcaceres/fetch-mcp|A flexible HTTP fetching Model Context Protocol server.|zcaceres/fetch-mcp
+MCP-0299|YELLOW|alexander-zuev/supabase-mcp-server|Query MCP enables end-to-end management of Supabase via chat interface: read & w|alexander-zuev/supabase-mcp-server
+MCP-0300|YELLOW|slowmist/MCP-Security-Checklist|A comprehensive security checklist for MCP-based AI tools. Built by SlowMist to |slowmist/MCP-Security-Checklist
+MCP-0301|YELLOW|jacksteamdev/obsidian-mcp-tools|Add Obsidian integrations like semantic search and custom Templater prompts to C|jacksteamdev/obsidian-mcp-tools
+MCP-0302|YELLOW|symgraph/GhidrAssistMCP|An native MCP server extension for Ghidra|symgraph/GhidrAssistMCP
+MCP-0303|YELLOW|zaidmukaddam/scira-mcp-chat|A minimalistic MCP client with a good feature set.|zaidmukaddam/scira-mcp-chat
+MCP-0304|YELLOW|docling-project/docling-mcp|Making docling agentic through MCP|docling-project/docling-mcp
+MCP-0305|YELLOW|worryzyy/HowToCook-mcp|基于Anduin2017 / HowToCook （程序员在家做饭指南）的mcp server|worryzyy/HowToCook-mcp
+MCP-0306|YELLOW|minhalvp/android-mcp-server|An MCP server that provides control over Android devices via adb|minhalvp/android-mcp-server
+MCP-0307|YELLOW|line/line-bot-mcp-server|MCP server that integrates the LINE Messaging API to connect an AI Agent to the |line/line-bot-mcp-server
+MCP-0308|YELLOW|daobataotie/CAD-MCP|CAD MCP Server|daobataotie/CAD-MCP
+MCP-0309|GREEN|cline/mcp-marketplace|This is the official repository for submitting MCP servers to be included in Cli|cline/mcp-marketplace
+MCP-0310|YELLOW|Sagargupta16/awesome-mcp-servers|A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and r|Sagargupta16/awesome-mcp-servers
+MCP-0311|YELLOW|clipy-recorder/clipy-mcp|Screen recording MCP server for Clipy: Claude, Codex, Cursor and any MCP client |clipy-recorder/clipy-mcp
+MCP-0312|YELLOW|syedazharmbnr1/claude-chatgpt-mcp|A Claude MCP tool to interact with the ChatGPT desktop app on macOS|syedazharmbnr1/claude-chatgpt-mcp
+MCP-0313|YELLOW|GH05TCREW/MetasploitMCP|MCP Server for Metasploit|GH05TCREW/MetasploitMCP
+MCP-0314|RED|bhauman/clojure-mcp|Clojure MCP|bhauman/clojure-mcp
+MCP-1089|YELLOW|20000419/fauxnix|Run Linux-style commands on Windows via deterministic bash→PowerShell translatio|20000419/fauxnix
+MCP-0315|YELLOW|hyperbrowserai/mcp|A MCP server implementation for hyperbrowser|hyperbrowserai/mcp
+MCP-0316|YELLOW|caiovicentino/polymarket-mcp-server|🤖 AI-Powered MCP Server for Polymarket - Enable Claude to trade prediction marke|caiovicentino/polymarket-mcp-server
+MCP-0317|RED|msrbuilds/elementor-mcp|WordPress MCP server with 249 Free tools and 606 total with Pro for building pag|msrbuilds/elementor-mcp
+MCP-0318|RED|puran-water/autocad-mcp|MCP server for AutoCAD LT 2024+ and full AutoCAD on Windows, plus a headless DXF|puran-water/autocad-mcp
+MCP-0319|RED|toolsdk-ai/toolsdk-mcp-registry|MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database |toolsdk-ai/toolsdk-mcp-registry
+MCP-0320|RED|kanaworksai-hue/audio-studio-mcp|Local AI songs with vocals, BGM and sound effects for Claude Code and any MCP cl|kanaworksai-hue/audio-studio-mcp
+MCP-0321|YELLOW|mikechambers/adb-mcp|Sem descrição no repositório.|mikechambers/adb-mcp
+MCP-1075|YELLOW|eat-pray-ai/yutu|CLI, MCP server, and AI agent to automate YouTube workflows|eat-pray-ai/yutu
+MCP-0322|GREEN|ckreiling/mcp-server-docker|MCP server for Docker|ckreiling/mcp-server-docker
+MCP-0323|YELLOW|tbxark/mcp-proxy|An MCP proxy server that aggregates and serves multiple MCP resource servers thr|tbxark/mcp-proxy
+MCP-0324|YELLOW|Puliczek/awesome-mcp-security|🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️|Puliczek/awesome-mcp-security
+MCP-0325|YELLOW|StevenStavrakis/obsidian-mcp|A simple MCP server for Obsidian|StevenStavrakis/obsidian-mcp
+MCP-0326|RED|cso1z/Feishu-MCP|Feishu / Lark 飞书文档与任务管理工具，支持 MCP 服务器和 CLI + Skill 两种使用方式，可无缝集成 Cursor、Claude Cod|cso1z/Feishu-MCP
+MCP-0327|YELLOW|AgentSmithers/x64DbgMCPServer|x64DbgMCPServer made from c# with Claude, Windsurf and Cursor support|AgentSmithers/x64DbgMCPServer
+MCP-0328|YELLOW|SonicloudTech/mouse-mcp|Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voic|SonicloudTech/mouse-mcp
+MCP-0329|YELLOW|elastic/mcp-server-elasticsearch|Sem descrição no repositório.|elastic/mcp-server-elasticsearch
+MCP-0331|YELLOW|zhuowei/MCPELauncher|Source code for BlockLauncher, a launcher that patches Minecraft for Android|zhuowei/MCPELauncher
+MCP-0332|YELLOW|saidsurucu/borsa-mcp|MCP Server for Turkish & American Stock Exchange and Fund Data|saidsurucu/borsa-mcp
+MCP-0333|RED|rekog-labs/MCP-Nest|A NestJS module to effortlessly create Model Context Protocol (MCP) servers for |rekog-labs/MCP-Nest
+MCP-0334|YELLOW|ArcadeAI/blueprint-mcp|Diagram generation for understanding codebases and system architecture using Nan|ArcadeAI/blueprint-mcp
+MCP-0335|RED|cyanheads/obsidian-mcp-server|Read, write, search, and surgically edit Obsidian vault notes, tags, and frontma|cyanheads/obsidian-mcp-server
+MCP-0336|YELLOW|cohnen/mcp-google-ads|An MCP tool that connects Google Ads with Claude AI/Cursor and others, allowing |cohnen/mcp-google-ads
+MCP-0337|RED|Kymo-MCP/mcpcan|MCPCAN is a centralized management platform for MCP services. It deploys each MC|Kymo-MCP/mcpcan
+MCP-0338|RED|witchan/ios-mcp|让 Claude、Codex、Cursor 等 AI 助手看懂 iPhone 屏幕并直接操作手机的 iOS 自动化工具与 MCP Server，支持 UI 树获|witchan/ios-mcp
+MCP-0339|YELLOW|zinja-coder/apktool-mcp-server|A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites)|zinja-coder/apktool-mcp-server
+MCP-0340|GREEN|jlumbroso/passage-of-time-mcp|🤖🕰️ An MCP server that gives language models temporal awareness and time calcula|jlumbroso/passage-of-time-mcp
+MCP-0341|YELLOW|braincrew-lab/langgraph-mcp-agents|LangGraph-powered ReAct agent with Model Context Protocol (MCP) integration. A S|braincrew-lab/langgraph-mcp-agents
+MCP-0342|YELLOW|vercel-labs/mcp-handler|Easily spin up an MCP Server on Next.js, Nuxt, Svelte, and more|vercel-labs/mcp-handler
+MCP-1122|RED|joaoh82/rustunnel|Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP servi|joaoh82/rustunnel
+MCP-0343|YELLOW|im-xiangda-li/ProxmoxMCP-Plus|Use MCP and OpenAPI to safely control Proxmox VE VMs, LXCs, backups, and snapsho|im-xiangda-li/ProxmoxMCP-Plus
+MCP-1076|RED|genomoncology/biomcp|Free biomedical MCP server and command line tool. Search PubMed, ClinicalTrials.|genomoncology/biomcp
+MCP-0344|YELLOW|YMuskrat/arcticdb_mcp|MCP server for ArcticDB|YMuskrat/arcticdb_mcp
+MCP-0345|YELLOW|SonarSource/sonarqube-mcp-server|Official SonarQube MCP Server for code quality and security in AI agents|SonarSource/sonarqube-mcp-server
+MCP-0346|GREEN|mark3labs/mcp-filesystem-server|Go server implementing Model Context Protocol (MCP) for filesystem operations.|mark3labs/mcp-filesystem-server
+MCP-0347|RED|mozilla/firefox-mcp|Model Context Protocol (MCP) server that lets AI agents browse the web and debug|mozilla/firefox-mcp
+MCP-0348|YELLOW|a-bonus/google-docs-mcp|The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. Th|a-bonus/google-docs-mcp
+MCP-0349|YELLOW|arinspunk/claude-talk-to-figma-mcp|A Model Context Protocol (MCP) that allows Claude Desktop and other AI tools (Cl|arinspunk/claude-talk-to-figma-mcp
+MCP-0350|RED|jasonjgardner/blockbench-mcp-plugin|Adds MCP server to Blockbench|jasonjgardner/blockbench-mcp-plugin
+MCP-0351|YELLOW|leancoderkavy/premiere-pro-mcp|Adobe Premiere Pro MCP — independent, local-first server for supported workflows|leancoderkavy/premiere-pro-mcp
+MCP-0352|YELLOW|semgrep/mcp|A MCP server for using Semgrep to scan code for security vulnerabilities.|semgrep/mcp
+MCP-0353|GREEN|coleam00/mcp-mem0|MCP server for long term agent memory with Mem0. Also useful as a template to ge|coleam00/mcp-mem0
+MCP-0354|RED|U-C4N/Autocad-MCP|AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to|U-C4N/Autocad-MCP
+MCP-0355|YELLOW|ThinkInAIXYZ/go-mcp|Go-MCP is a powerful Go(Golang) version of the MCP SDK that implements the Model|ThinkInAIXYZ/go-mcp
+MCP-1095|YELLOW|planetscale/cli|The CLI for PlanetScale Database|planetscale/cli
+MCP-0356|RED|adhikasp/mcp-client-cli|A simple CLI to run LLM prompt and implement MCP client.|adhikasp/mcp-client-cli
+MCP-0357|YELLOW|neondatabase/mcp-server-neon|MCP server for interacting with Neon Management API and databases|neondatabase/mcp-server-neon
+MCP-0358|YELLOW|abhiemj/manim-mcp-server|Sem descrição no repositório.|abhiemj/manim-mcp-server
+MCP-0359|YELLOW|hald/things-mcp|Things.app MCP Server|hald/things-mcp
+MCP-0360|GREEN|SaseQ/discord-mcp|A MCP server for the Discord integration. Enable your AI assistants to seamlessl|SaseQ/discord-mcp
+MCP-0361|YELLOW|mem0ai/mem0-mcp|Sem descrição no repositório.|mem0ai/mem0-mcp
+MCP-0362|RED|gogoymh/auto-ontology-mcp|NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP se|gogoymh/auto-ontology-mcp
+MCP-0363|YELLOW|8beeeaaat/touchdesigner-mcp|MCP server for TouchDesigner|8beeeaaat/touchdesigner-mcp
+MCP-0364|GREEN|youichi-uda/godot-mcp-pro|Let your AI assistant work in the Godot 4 editor: build scenes, write scripts, r|youichi-uda/godot-mcp-pro
+MCP-0365|YELLOW|hustcc/mcp-mermaid|❤️ Generate mermaid diagram and chart with AI MCP dynamically.|hustcc/mcp-mermaid
+MCP-0367|RED|harsha-iiiv/openapi-mcp-generator|A tool that converts OpenAPI specifications to MCP server|harsha-iiiv/openapi-mcp-generator
+MCP-0368|YELLOW|redis/mcp-redis|The official Redis MCP Server is a natural language interface designed for agent|redis/mcp-redis
+MCP-0369|RED|yacy/yacy_grid_mcp|The YaCy Grid Master Connect Program|yacy/yacy_grid_mcp
+MCP-0371|YELLOW|24mlight/a-share-mcp-is-just-i-need|Sem descrição no repositório.|24mlight/a-share-mcp-is-just-i-need
+MCP-0372|YELLOW|cloudflare/workers-mcp|Talk to a Cloudflare Worker from Claude Desktop!|cloudflare/workers-mcp
+MCP-0373|YELLOW|mhyrr/sketchup-mcp|Sketchup Model Context Protocol|mhyrr/sketchup-mcp
+MCP-0374|YELLOW|marianfoo/sap-ai-mcp-servers|A complete list of SAP MCP Servers and SAP AI Skills|marianfoo/sap-ai-mcp-servers
+MCP-0375|YELLOW|ZubeidHendricks/youtube-mcp-server|MCP Server for YouTube API, enabling video management, Shorts creation, and adva|ZubeidHendricks/youtube-mcp-server
+MCP-0376|RED|cyproxio/mcp-for-security|MCP for Security: A collection of Model Context Protocol servers for popular sec|cyproxio/mcp-for-security
+MCP-0377|YELLOW|dbt-labs/dbt-mcp|A MCP (Model Context Protocol) server for interacting with dbt.|dbt-labs/dbt-mcp
+MCP-0378|YELLOW|StuMason/coolify-mcp|MCP server for Coolify — 42 optimized tools for managing self-hosted PaaS throug|StuMason/coolify-mcp
+MCP-0379|GREEN|MightyDillah/apple-doc-mcp|MCP server providing seamless access to Apple Developer Documentation with smart|MightyDillah/apple-doc-mcp
+MCP-0380|RED|andthattoo/mem-agent-mcp|mem-agent mcp server|andthattoo/mem-agent-mcp
+MCP-0381|GREEN|automation-ai-labs/mcp-link|Convert Any OpenAPI V3 API to MCP Server|automation-ai-labs/mcp-link
+MCP-0382|RED|ankimcp/anki-mcp-server|A Model Context Protocol (MCP) server that enables AI assistants to interact wit|ankimcp/anki-mcp-server
+MCP-0383|YELLOW|argoproj-labs/mcp-for-argocd|An implementation of Model Context Protocol (MCP) server for Argo CD.|argoproj-labs/mcp-for-argocd
+MCP-0384|GREEN|ee0pdt/Godot-MCP|An MCP for Godot that lets you create and edit games in the Godot game engine wi|ee0pdt/Godot-MCP
+MCP-0385|YELLOW|kimtaeyoon83/mcp-server-youtube-transcript|This is an MCP server that allows you to directly download transcripts of YouTub|kimtaeyoon83/mcp-server-youtube-transcript
+MCP-0386|YELLOW|vladimir-kharin/1c_mcp|Инструмент для создания MCP-серверов в 1С:Предприятие путем разработки расширени|vladimir-kharin/1c_mcp
+MCP-0387|YELLOW|WhiteNightShadow/camoufox-reverse-mcp|🔧 反检测浏览器 MCP Server / 39 个 JS 逆向工具 + C++ 引擎层 JSVMP 指纹追踪|WhiteNightShadow/camoufox-reverse-mcp
+MCP-0388|GREEN|varunneal/spotify-mcp|MCP to connect your LLM with Spotify.|varunneal/spotify-mcp
+MCP-0389|GREEN|demcp/awesome-web3-mcp-servers|DeMCP is the first Decentralized MCP network, offering SSE proxies for MCP servi|demcp/awesome-web3-mcp-servers
+MCP-0390|YELLOW|Wasdubya/x64dbgMCP|Model Context Protocol for x64dbg & x32dbg|Wasdubya/x64dbgMCP
+MCP-0391|RED|kvick-games/UnrealMCP|MCP to allow AI agents to control Unreal|kvick-games/UnrealMCP
+MCP-0392|RED|ooples/token-optimizer-mcp|91.5% fewer tokens on tool output on Headroom's own benchmark, where Headroom re|ooples/token-optimizer-mcp
+MCP-0393|YELLOW|0xKoda/WireMCP|An MCP for WireShark (tshark). Empower LLM's with realtime network traffic analy|0xKoda/WireMCP
+MCP-0394|RED|oss-invisible/playwright_mcp|invisible playwright mcp: Playwright MCP server undetected by anti-bots and capt|oss-invisible/playwright_mcp
+MCP-0395|RED|jkudish/jev-mcp|Fast, cheap, typed judgments from TypeSafe's Jev model, as MCP tools.|jkudish/jev-mcp
+MCP-0396|YELLOW|chroma-core/chroma-mcp|A Model Context Protocol (MCP) server implementation that provides database capa|chroma-core/chroma-mcp
+MCP-0397|RED|SalesforceAIResearch/MCP-Universe|MCP-Universe is a comprehensive framework designed for RL training, benchmarking|SalesforceAIResearch/MCP-Universe
+MCP-0398|RED|jfarcand/mirroir-mcp|Let your agent use your real iPhone: errands across your apps, automations, even|jfarcand/mirroir-mcp
+MCP-0399|YELLOW|docker/mcp-registry|Official Docker MCP registry|docker/mcp-registry
+MCP-0400|YELLOW|etsd-tech/mcp-pointer|MCP tool: let you point at DOM elements for your favorite agentic coding tool. L|etsd-tech/mcp-pointer
+MCP-0401|GREEN|lizqwerscott/mcp.el|An Mcp client inside Emacs|lizqwerscott/mcp.el
+MCP-0402|YELLOW|microsoft/DebugMCP|Gift your VS Code agent a real debugger: breakpoints, stepping, inspection.|microsoft/DebugMCP
+MCP-1107|RED|leeguooooo/iphone-use|Response: Token, Let AI respond (Claude Code, Codex, any MCP channel) drive a re|leeguooooo/iphone-use
+MCP-0403|YELLOW|resend/resend-mcp|The official MCP server to send emails and interact with Resend|resend/resend-mcp
+MCP-0404|YELLOW|KelvinQiu802/llm-mcp-rag|LLM + MCP + RAG = Magic|KelvinQiu802/llm-mcp-rag
+MCP-0405|YELLOW|oOo0oOo/lean-lsp-mcp|Lean Theorem Prover MCP|oOo0oOo/lean-lsp-mcp
+MCP-0406|GREEN|soxoj/awesome-osint-mcp-servers|🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!|soxoj/awesome-osint-mcp-servers
+MCP-0407|RED|bvisible/mcp-ssh-manager|MCP server for SSH: let Claude Code, Codex and any MCP client run commands, tran|bvisible/mcp-ssh-manager
+MCP-0408|YELLOW|spences10/mcp-sequentialthinking-tools|🧠 An adaptation of the MCP Sequential Thinking Server to guide tool usage. This |spences10/mcp-sequentialthinking-tools
+MCP-0409|YELLOW|vivekVells/mcp-pandoc|MCP server for document format conversion using pandoc.|vivekVells/mcp-pandoc
+MCP-0410|YELLOW|freestylefly/mcp-server-weread|微信读书MCP|freestylefly/mcp-server-weread
+MCP-1096|YELLOW|joinly-ai/joinly|Make your meetings accessible to AI Agents|joinly-ai/joinly
+MCP-0411|YELLOW|esxr/langgraph-mcp|LangGraph solution template for MCP|esxr/langgraph-mcp
+MCP-0412|YELLOW|neiltron/apple-health-mcp|Local-first Apple Health MCP server. Lets AI assistants answer questions about y|neiltron/apple-health-mcp
+MCP-0413|YELLOW|openbnb-org/mcp-server-airbnb|MCP server for searching Airbnb listings. Runs locally; hosted version at openbn|openbnb-org/mcp-server-airbnb
+MCP-0414|GREEN|webfansplz/vite-plugin-vue-mcp|Vite plugin that enables a MCP server helping models to understand your Vue app |webfansplz/vite-plugin-vue-mcp
+MCP-0415|YELLOW|ferrislucas/iterm-mcp|A Model Context Protocol server that executes commands in the current iTerm sess|ferrislucas/iterm-mcp
+MCP-0416|RED|maquina-app/rails-mcp-server|A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails pro|maquina-app/rails-mcp-server
+MCP-0417|YELLOW|tevonsb/homeassistant-mcp|A MCP server for Home Assistant|tevonsb/homeassistant-mcp
+MCP-0418|YELLOW|tugcantopaloglu/godot-mcp|MCP server for full Godot 4.x engine control: 162 tools for AI-driven game devel|tugcantopaloglu/godot-mcp
+MCP-0419|RED|todoist/todoist-mcp|Tools for AI agents to use Todoist on a user's behalf. Includes MCP support.|todoist/todoist-mcp
+MCP-0420|YELLOW|badchars/darknet-mcp-server|66-tool MCP server for dark web intelligence — breach data, ransomware tracking,|badchars/darknet-mcp-server
+MCP-0421|YELLOW|DaxianLee/godot-mcp|一款支持godot开源引擎的的mcp插件，支持常见godot引擎操作，一键配置服务。This is an MCP plugin that supports th|DaxianLee/godot-mcp
+MCP-0422|YELLOW|AnkleBreaker-Studio/unity-mcp-server|Unity MCP Server: 330+ tools for AI-assisted game development. Connect Claude, C|AnkleBreaker-Studio/unity-mcp-server
+MCP-0423|RED|chrisdoc/hevy-mcp|Manage your Hevy workouts, routines, folders, and exercise templates. Create and|chrisdoc/hevy-mcp
+MCP-0424|YELLOW|SetsunaYukiOvO/x64dbg-mcp|MCP server plugin for x64dbg debugger - enables AI agents and external tools to |SetsunaYukiOvO/x64dbg-mcp
+MCP-0425|YELLOW|anyproto/anytype-mcp|An MCP server enabling AI assistants to interact with Anytype - your encrypted, |anyproto/anytype-mcp
+MCP-0426|GREEN|Gennadiyev/STS2MCP|Full agentic runs for Slay the Spire 2. A mod that exposes in-game state, and th|Gennadiyev/STS2MCP
+MCP-0427|GREEN|NicholasGoh/fastapi-mcp-langgraph-template|A modern template for agentic orchestration — built for rapid iteration and scal|NicholasGoh/fastapi-mcp-langgraph-template
+MCP-0429|RED|riseandignite/mcp-shield|Security scanner for MCP servers|riseandignite/mcp-shield
+MCP-0430|RED|db-lyon/ue-mcp|Complete Unreal Engine development toolkit exposed as MCP tools.|db-lyon/ue-mcp
+MCP-0431|YELLOW|anaisbetts/mcp-youtube|A Model-Context Protocol Server for YouTube|anaisbetts/mcp-youtube
+MCP-1049|RED|1mcp-app/agent|A unified Model Context Protocol server implementation that aggregates multiple |1mcp-app/agent
+MCP-1097|YELLOW|centralmind/gateway|Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.|centralmind/gateway
+MCP-0432|YELLOW|eyfel/mcp-server-solidworks|This MCP server integrates with SolidWorks API and structuring it into Claude-co|eyfel/mcp-server-solidworks
+MCP-0433|YELLOW|motherduckdb/mcp-server-motherduck|Local MCP server for DuckDB and MotherDuck|motherduckdb/mcp-server-motherduck
+MCP-0434|YELLOW|MxIris-Reverse-Engineering/ida-mcp-server|A Model Context Protocol server for IDA|MxIris-Reverse-Engineering/ida-mcp-server
+MCP-0435|YELLOW|lamaalrajih/kicad-mcp|Model Context Protocol server for KiCad on Mac, Windows, and Linux|lamaalrajih/kicad-mcp
+MCP-0436|RED|bulaofen0036-coder/TIA_Portal_Openness_MCP|Drive Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) from any MCP client — c|bulaofen0036-coder/TIA_Portal_Openness_MCP
+MCP-0437|RED|reading-plus-ai/mcp-server-data-exploration|Sem descrição no repositório.|reading-plus-ai/mcp-server-data-exploration
+MCP-0438|YELLOW|stuzero/pg-mcp-server|Sem descrição no repositório.|stuzero/pg-mcp-server
+MCP-1098|YELLOW|subnetmarco/pgmcp|An MCP server to query any Postgres database in natural language.|subnetmarco/pgmcp
+MCP-0439|YELLOW|marcelmarais/spotify-mcp-server|Lightweight MCP server for Spotify|marcelmarais/spotify-mcp-server
+MCP-0440|YELLOW|hanlulong/stata-mcp|Stata MCP Extension for VS Code, Cursor, and Antigravity IDE|hanlulong/stata-mcp
+MCP-0441|YELLOW|penpot/penpot-mcp|Penpot's official MCP Server|penpot/penpot-mcp
+MCP-0442|RED|ssesweb/local-mcp|LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local s|ssesweb/local-mcp
+MCP-0443|RED|DMontgomery40/bambu-printer-mcp|MCP server for Bambu Lab 3D printers — STL manipulation, BambuStudio or FULU/orc|DMontgomery40/bambu-printer-mcp
+MCP-0444|YELLOW|QuixiAI/dolphin-mcp|Sem descrição no repositório.|QuixiAI/dolphin-mcp
+MCP-0445|RED|MHaggis/Security-Detections-MCP|MCP to help Defenders Detection Engineer Harder and Smarter|MHaggis/Security-Detections-MCP
+MCP-0446|YELLOW|freee/freee-mcp|Model Context Protocol (MCP) server for freee API integration|freee/freee-mcp
+MCP-1108|YELLOW|Muvon/octocode|Structural code intelligence for AI agents — semantic search, knowledge graphs, |Muvon/octocode
+MCP-0447|YELLOW|TKasperczyk/thunderbird-mcp|MCP server for Thunderbird - enables AI assistants to access email, contacts, an|TKasperczyk/thunderbird-mcp
+MCP-0448|YELLOW|ravitemer/mcp-hub|A centralized manager for Model Context Protocol (MCP) servers with dynamic serv|ravitemer/mcp-hub
+MCP-0449|YELLOW|halby24/RenderDocMCP|Sem descrição no repositório.|halby24/RenderDocMCP
+MCP-0450|RED|appium/appium-mcp|Appium MCP on Steroids!|appium/appium-mcp
+MCP-0451|YELLOW|pab1it0/prometheus-mcp-server|A Model Context Protocol (MCP) server that enables AI agents and LLMs to query a|pab1it0/prometheus-mcp-server
+MCP-0452|YELLOW|leancodepl/marionette_mcp|MCP server enabling AI agents to interact with Flutter apps at runtime - let the|leancodepl/marionette_mcp
+MCP-0453|YELLOW|jackwrichards/UnityMCP|Sem descrição no repositório.|jackwrichards/UnityMCP
+MCP-0454|YELLOW|jobsonlook/xhs-mcp|小红书MCP服务 x-s x-t js逆向|jobsonlook/xhs-mcp
+MCP-0455|RED|alex-ilgayev/MCPSpy|MCP Monitoring with eBPF|alex-ilgayev/MCPSpy
+MCP-0456|RED|Accenture/mcp-bench|MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via |Accenture/mcp-bench
+MCP-0457|YELLOW|sysprog21/zhtw-mcp|A linguistic linter for Traditional Chinese (zh-TW)|sysprog21/zhtw-mcp
+MCP-0458|YELLOW|harish-gaggar/mcp-server-gateway|MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII gua|harish-gaggar/mcp-server-gateway
+MCP-0459|YELLOW|nkarasiak/qgis-mcp|Connect QGIS to AI agent through the Model Context Protocol (MCP)|nkarasiak/qgis-mcp
+MCP-0460|YELLOW|xfey/MCP-Zero|MCP-Zero: Active Tool Discovery for Autonomous LLM Agents|xfey/MCP-Zero
+MCP-0461|YELLOW|muthuishere/mcp-server-bash-sdk|MCP server SDK/example implemented entirely in bash — build a Model Context Prot|muthuishere/mcp-server-bash-sdk
+MCP-0462|YELLOW|cablate/mcp-google-map|18 Google Maps tools and 3 Agent Skills for place search, routes, travel plannin|cablate/mcp-google-map
+MCP-0463|YELLOW|shanselman/sandbox-mcp|Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI t|shanselman/sandbox-mcp
+MCP-1123|YELLOW|jasonjmcghee/claude-debugs-for-you|Enable any LLM (e.g. Claude) to interactively debug any language for you via MCP|jasonjmcghee/claude-debugs-for-you
+MCP-0464|YELLOW|r-huijts/strava-mcp|A Model Context Protocol (MCP) server that connects to Strava API, providing too|r-huijts/strava-mcp
+MCP-0465|YELLOW|mcp-servers-for-revit/mcp-servers-for-revit|🔥💧🤖 Sparx fork of the mcp-servers-for-revit/revit-mcp project|mcp-servers-for-revit/mcp-servers-for-revit
+MCP-0466|YELLOW|Roblox/studio-rust-mcp-server|Standalone Roblox Studio MCP Server|Roblox/studio-rust-mcp-server
+MCP-0467|GREEN|xpzouying/x-mcp|小红书创作中心|xpzouying/x-mcp
+MCP-0468|YELLOW|dnakov/frida-mcp|MCP stdio server for frida|dnakov/frida-mcp
+MCP-0469|YELLOW|boshyxd/robloxstudio-mcp|Create agentic AI workflows in ROBLOX Studio|boshyxd/robloxstudio-mcp
+MCP-0470|YELLOW|jkawamoto/mcp-youtube-transcript|MCP server retrieving transcripts of YouTube videos|jkawamoto/mcp-youtube-transcript
+MCP-0471|YELLOW|ast-grep/ast-grep-mcp|Sem descrição no repositório.|ast-grep/ast-grep-mcp
+MCP-0472|RED|GlitterKill/sdl-mcp|Symbol Delta Ledger (SDL-MCP) is a policy-centered context budget layer for codi|GlitterKill/sdl-mcp
+MCP-0473|YELLOW|VikashLoomba/copilot-mcp|A VSCode extension that lets you find and install Agent Skills and MCP Apps to u|VikashLoomba/copilot-mcp
+MCP-0474|RED|jdcodes1/facebook-marketplace-mcp|MCP server for searching Facebook Marketplace via Chrome session cookies|jdcodes1/facebook-marketplace-mcp
+MCP-0475|YELLOW|ip2a/mcpstore|MCP Is All You Need|ip2a/mcpstore
+MCP-0476|YELLOW|PV-Bhat/vibe-check-mcp-server|Vibe Check is a tool that provides mentor-like feedback to AI Agents, preventing|PV-Bhat/vibe-check-mcp-server
+MCP-0477|YELLOW|QuantGeekDev/docker-mcp|A docker MCP Server (modelcontextprotocol)|QuantGeekDev/docker-mcp
+MCP-0478|YELLOW|mcp-servers-for-revit/revit-mcp|AI-Powered Revit Modeling|mcp-servers-for-revit/revit-mcp
+MCP-0479|YELLOW|michaellatman/mcp-get|Archived: mcp-get is no longer maintained.|michaellatman/mcp-get
+MCP-0480|YELLOW|obra/private-journal-mcp|A lightweight MCP server that provides Claude with a private journaling capabili|obra/private-journal-mcp
+MCP-0481|RED|oracle/mcp|Repository containing MCP (Model Context Protocol) servers that provides a suite|oracle/mcp
+MCP-0482|GREEN|punkpeye/awesome-mcp-devtools|A curated list of developer tools, SDKs, libraries, and testing utilities for Mo|punkpeye/awesome-mcp-devtools
+MCP-0483|YELLOW|fosdickio/binary_ninja_mcp|A Binary Ninja plugin containing an MCP server that enables seamless integration|fosdickio/binary_ninja_mcp
+MCP-0484|YELLOW|baryhuang/mcp-remote-macos-use|The only general AI agent that does NOT requires extra API key, giving you full |baryhuang/mcp-remote-macos-use
+MCP-0485|YELLOW|salesforcecli/mcp|MCP Server for interacting with Salesforce instances|salesforcecli/mcp
+MCP-0486|YELLOW|FreePeak/db-mcp-server|A powerful multi-database server implementing the Model Context Protocol (MCP) t|FreePeak/db-mcp-server
+MCP-0487|YELLOW|guanyue91141/GhidraMCP-AI-rename|基于Ghidra逆向Mcp的快速脚本，批量自动重命名函数、批量导出函数txt文件。分析完可以调用樱桃或者cursor更有逻辑地分析。|guanyue91141/GhidraMCP-AI-rename
+MCP-0488|RED|Mats2208/MCP-Packet-Tracer|AI-powered Cisco Packet Tracer automation over MCP. Describe a network in natura|Mats2208/MCP-Packet-Tracer
+MCP-0489|YELLOW|merajmehrabi/puppeteer-mcp-server|This MCP server provides browser automation capabilities through Puppeteer, allo|merajmehrabi/puppeteer-mcp-server
+MCP-0490|YELLOW|MarkusPfundstein/mcp-gsuite|MCP Server to interact with Google Gsuite prodcuts|MarkusPfundstein/mcp-gsuite
