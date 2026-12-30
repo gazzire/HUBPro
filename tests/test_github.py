@@ -72,6 +72,28 @@ class GithubTest(unittest.TestCase):
             self.assertTrue(server.call("github_files", {"repo": "acme/tool", "path": "a/../../x"})["isError"])
             get.assert_not_called()
 
+    def test_comments_show_author_text_and_reactions(self):
+        issue = {"state": "closed", "title": "Crash", "comments": 2, "user": {"login": "ana"}, "body": "It breaks"}
+        said = [{"user": None, "created_at": "2026-12-01T10:00:00Z", "body": "Fixed in 2.0",
+                 "reactions": {"+1": 3, "heart": 0}}]
+        with mock.patch("hubpro.web.get_json", side_effect=lambda url, *a: said if "/comments" in url else issue):
+            text = server.call("github_comments", {"repo": "acme/tool", "number": 7})["content"][0]["text"]
+        for part in ("#7 [closed] Crash", "It breaks", "deleted user, 2026-12-01 [+1 3]:\nFixed in 2.0",
+                     "Only the first 1 comments"):
+            self.assertIn(part, text)
+
+    def test_comments_need_a_number(self):
+        with mock.patch("hubpro.web.get_json") as get:
+            for bad in ("7", 0, True, None):
+                self.assertTrue(server.call("github_comments", {"repo": "acme/tool", "number": bad})["isError"], bad)
+            get.assert_not_called()
+
+    def test_repo_shows_topics(self):
+        data = {**REPO, "language": "Python", "forks_count": 0, "open_issues_count": 0,
+                "pushed_at": "2026-12-01T00:00:00Z", "html_url": "u", "topics": ["mcp", "claude"]}
+        with mock.patch("hubpro.web.get_json", return_value=data):
+            self.assertIn("Topics: mcp, claude", server.call("github_repo", {"repo": "acme/tool"})["content"][0]["text"])
+
     def test_rejects_bad_names(self):
         with mock.patch("hubpro.web.get_json") as get:
             for bad in ("../x", "a/..", "a/b?x=1", "a"):

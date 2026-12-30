@@ -30,7 +30,7 @@ claude mcp add hubpro -- python C:\HUBPro\run.py
 | `search_library`, `check_item` | Catálogo [Alexandria](https://github.com/gazzire/Alexandria-Biblioteca), com o risco encontrado |
 | `my_skills`, `load_skill` | Habilidades do seu computador (`~/.claude/skills` e `HUBPRO_SKILLS`) |
 | `load_library_skill` | Habilidade de terceiro, só depois do seu ok |
-| `github_search`, `github_repo`, `github_readme`, `github_files`, `github_issues`, `github_user`, `github_releases`, `github_commits` | Dados públicos do GitHub (cerca de 60 pedidos por hora) |
+| `github_search`, `github_repo`, `github_readme`, `github_files`, `github_issues`, `github_comments`, `github_user`, `github_releases`, `github_commits` | Dados públicos do GitHub (cerca de 60 pedidos por hora) |
 | `hn_front_page`, `hn_search` | Hacker News |
 | `read_page` | Página pública como texto; endereços locais são recusados |
 
