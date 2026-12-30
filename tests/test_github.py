@@ -1,3 +1,4 @@
+import base64
 import unittest
 from unittest import mock
 
@@ -46,6 +47,30 @@ class GithubTest(unittest.TestCase):
         with mock.patch("hubpro.web.get_json", return_value=data):
             text = server.call("github_commits", {"repo": "acme/tool"})["content"][0]["text"]
         self.assertEqual(text, "abcdef1 2026-12-01 Ana: Join [merge, signed]")
+
+    def test_files_reads_one_file_and_a_folder(self):
+        def item(path, data):
+            return {"type": "file", "path": path, "size": len(data), "encoding": "base64",
+                    "content": base64.b64encode(data).decode()}
+        one, two = item("src/a.py", b"x = 1\n"), item("src/b.bin", b"\0\1")
+        folder = [one, two, {"type": "dir", "path": "src/sub", "size": 0}]
+
+        def fake(url, *a):
+            return one if url.endswith("a.py") else two if url.endswith("b.bin") else folder
+        with mock.patch("hubpro.web.get_json", side_effect=fake):
+            single = server.call("github_files", {"repo": "acme/tool", "path": "src/a.py"})["content"][0]["text"]
+            listed = server.call("github_files", {"repo": "acme/tool", "path": "src"})["content"][0]["text"]
+            read = server.call("github_files", {"repo": "acme/tool", "path": "src", "read": True})["content"][0]["text"]
+        self.assertIn("x = 1", single)
+        self.assertIn("dir src/sub", listed)
+        self.assertNotIn("x = 1", listed)
+        self.assertIn("--- src/a.py ---\nx = 1", read)
+        self.assertIn("(not a text file)", read)
+
+    def test_files_rejects_paths_that_climb(self):
+        with mock.patch("hubpro.web.get_json") as get:
+            self.assertTrue(server.call("github_files", {"repo": "acme/tool", "path": "a/../../x"})["isError"])
+            get.assert_not_called()
 
     def test_rejects_bad_names(self):
         with mock.patch("hubpro.web.get_json") as get:
