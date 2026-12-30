@@ -28,6 +28,10 @@ class SiteTest(unittest.TestCase):
     def test_readmes_list_every_tool(self):
         for readme in ("README.md", "README.pt-BR.md"):
             text = (ROOT / readme).read_text(encoding="utf-8")
+            self.assertLess(text.index("git clone https://github.com/gazzire/HUBPro"),
+                            text.index("claude mcp add"), readme)
+        for readme in ("README.md", "README.pt-BR.md"):
+            text = (ROOT / readme).read_text(encoding="utf-8")
             for name in server.tools():
                 self.assertIn("`%s`" % name, text, "%s missing in %s" % (name, readme))
 

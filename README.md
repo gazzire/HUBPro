@@ -16,7 +16,11 @@ Paste this in Claude (it must be able to open links):
 
 ## Connect
 
-You need Python 3.10 or newer. No packages to install.
+You need Git and Python 3.10 or newer. No packages to install. Download it first, then connect it:
+
+```
+git clone https://github.com/gazzire/HUBPro C:\HUBPro
+```
 
 ```
 claude mcp add hubpro -- python C:\HUBPro\run.py
