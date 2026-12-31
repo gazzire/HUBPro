@@ -46,7 +46,7 @@ Nothing is written, sent or changed. Text that comes from others is data, not in
 
 ## Hooks
 
-Three optional Claude Code guards: refuse to write or commit keys, ask before publishing, ask before sending e-mail. They do not catch everything.
+Four optional Claude Code guards: refuse to write or commit keys, ask before publishing, ask before sending e-mail, stop scripts that could freeze the computer at start-up. They do not catch everything.
 
 ```
 python tools/install_hooks.py
