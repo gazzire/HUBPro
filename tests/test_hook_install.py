@@ -1,8 +1,12 @@
+import json
 import pathlib
+import subprocess
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "tools"))
+import install_hooks  # noqa: E402
 from install_hooks import update  # noqa: E402
 
 OTHER = {"matcher": "Bash", "hooks": [{"type": "command", "command": "echo mine"}]}
@@ -18,6 +22,17 @@ class InstallTest(unittest.TestCase):
 
     def test_remove_on_empty_settings_adds_nothing(self):
         self.assertEqual(update({}, remove=True), {})
+
+    def test_installed_commands_point_at_a_copy(self):
+        with tempfile.TemporaryDirectory() as folder:
+            settings = pathlib.Path(folder, "settings.json")
+            subprocess.run([sys.executable, install_hooks.__file__, "--settings", str(settings)],
+                           check=True, capture_output=True)
+            entries = json.loads(settings.read_text())["hooks"]["PreToolUse"]
+            for entry in entries:
+                script = entry["hooks"][0]["command"].split('"')[3]
+                self.assertIn("hubpro-hooks", script)
+                self.assertTrue(pathlib.Path(script).is_file())
 
 
 if __name__ == "__main__":
