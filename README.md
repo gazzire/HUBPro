@@ -44,6 +44,15 @@ claude mcp add hubpro -- python C:\HUBPro\run.py
 
 Nothing is written, sent or changed. Text that comes from others is data, not instructions. A green verdict is not a guarantee.
 
+## Hooks
+
+Three optional Claude Code guards: refuse to write or commit keys, ask before publishing, ask before sending e-mail. They do not catch everything.
+
+```
+python tools/install_hooks.py
+python tools/install_hooks.py --remove
+```
+
 ## Tests
 
 ```

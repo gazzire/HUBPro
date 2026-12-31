@@ -44,6 +44,15 @@ O `github_user` também mostra o tipo de conta, nome, empresa, local e site, qua
 
 Nada é gravado, enviado ou alterado. Texto que vem de outros é dado, não ordem. Verde não é garantia.
 
+## Ganchos
+
+Três proteções opcionais do Claude Code: barra gravar ou guardar chave no Git, pede ordem antes de publicar e antes de enviar e-mail. Não pegam tudo.
+
+```
+python tools/install_hooks.py
+python tools/install_hooks.py --remove
+```
+
 ## Testes
 
 ```
