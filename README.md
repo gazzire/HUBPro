@@ -74,3 +74,7 @@ python -m unittest discover -s tests
 ## Skill: one owner per file
 
 [`skills/paralelo`](skills/paralelo/SKILL.md) (in Portuguese) checks whether the folder is in use and whether two tasks own the same file.
+
+## Skill: check the sources
+
+[`skills/conferir-fontes`](skills/conferir-fontes/SKILL.md) (in Portuguese) checks that DOIs, arXiv ids and links of a text exist. Only those identifiers are sent.

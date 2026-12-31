@@ -74,3 +74,7 @@ python -m unittest discover -s tests
 ## Habilidade: um dono por arquivo
 
 [`skills/paralelo`](skills/paralelo/SKILL.md) confere se a pasta está em uso e se duas tarefas têm o mesmo arquivo.
+
+## Habilidade: conferir as fontes
+
+[`skills/conferir-fontes`](skills/conferir-fontes/SKILL.md) confere se DOI, artigo do arXiv e link de um texto existem. Só esses identificadores são enviados.
