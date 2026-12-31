@@ -1,4 +1,5 @@
 """PreToolUse hook: refuse to write or publish a password or key."""
+import pathlib
 import re
 import subprocess
 
@@ -37,15 +38,25 @@ def added_lines(diff):
     return "\n".join(line[1:] for line in diff.splitlines() if line.startswith("+"))
 
 
+def new_files(folder):
+    """Files "git add" is about to take in; large ones are skipped."""
+    for name in git(folder, "ls-files", "-z", "--others", "--exclude-standard").split("\0"):
+        path = pathlib.Path(folder, name)
+        if name and path.is_file() and path.stat().st_size < 1_000_000:
+            yield path.read_text("utf-8", "replace")
+
+
 def text_to_check(event):
     data = event.get("tool_input") or {}
     parts = [str(data.get(key, "")) for key in ("content", "new_string", "new_source", "command")]
     command = str(data.get("command", ""))
     folder = event.get("cwd") or "."
     if re.search(r"\bgit\b.*\bcommit\b", command):
-        # "HEAD" also covers "git commit -a" and "git add x; git commit".
+        # "HEAD" also covers "git commit -a".
         parts.append(added_lines(git(folder, "diff", "HEAD")))
         parts.append(added_lines(git(folder, "diff", "--cached")))
+        if re.search(r"\bgit\b.*\badd\b", command):
+            parts.extend(new_files(folder))
     if re.search(r"\bgit\b.*\bpush\b", command):
         parts.append(added_lines(git(folder, "log", "-p", "HEAD", "--not", "--remotes")))
     return "\n".join(parts)

@@ -32,6 +32,13 @@ class SecretGuardTest(unittest.TestCase):
             subprocess.run(["git", "-C", folder, "add", "a.py"], check=True)
             self.assertEqual(self.check("Bash", {"command": "git commit -m x"}, folder), "deny")
 
+    def test_blocks_add_and_commit_of_a_new_file(self):
+        with tempfile.TemporaryDirectory() as folder:
+            subprocess.run(["git", "init", "-q", folder], check=True)
+            pathlib.Path(folder, "a.py").write_text(f"T = '{KEY}'\n")
+            command = "git add a.py && git commit -m x"
+            self.assertEqual(self.check("Bash", {"command": command}, folder), "deny")
+
 
 if __name__ == "__main__":
     unittest.main()
