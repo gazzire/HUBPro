@@ -53,6 +53,10 @@ python tools/install_hooks.py
 python tools/install_hooks.py --remove
 ```
 
+## Skill: proof before "done"
+
+[`skills/provar`](skills/provar/SKILL.md) (in Portuguese) makes the assistant compare each claim with proof. Copy the folder to `~/.claude/skills`.
+
 ## Tests
 
 ```

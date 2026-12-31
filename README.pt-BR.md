@@ -53,6 +53,10 @@ python tools/install_hooks.py
 python tools/install_hooks.py --remove
 ```
 
+## Habilidade: prova antes do "pronto"
+
+[`skills/provar`](skills/provar/SKILL.md) faz o assistente comparar cada afirmação com a prova. Copie a pasta para `~/.claude/skills`.
+
 ## Testes
 
 ```
