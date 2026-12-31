@@ -70,3 +70,7 @@ python -m unittest discover -s tests
 ```
 
 [MIT](LICENSE)
+
+## Habilidade: um dono por arquivo
+
+[`skills/paralelo`](skills/paralelo/SKILL.md) confere se a pasta está em uso e se duas tarefas têm o mesmo arquivo.
