@@ -16,7 +16,7 @@ class InstallTest(unittest.TestCase):
     def test_install_twice_then_remove_keeps_what_was_there(self):
         settings = {"theme": "auto", "hooks": {"PreToolUse": [OTHER]}}
         update(update(settings))
-        self.assertEqual(len(settings["hooks"]["PreToolUse"]), 5)
+        self.assertEqual(len(settings["hooks"]["PreToolUse"]), 6)
         update(settings, remove=True)
         self.assertEqual(settings, {"theme": "auto", "hooks": {"PreToolUse": [OTHER]}})
 
