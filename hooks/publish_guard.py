@@ -47,7 +47,9 @@ def decide(command):
 
 def main():
     data = read_event().get("tool_input") or {}
-    result = decide(str(data.get("command", "")))
+    # A file tool must not write the release file either.
+    target = str(data.get("command") or data.get("file_path") or "")
+    result = decide(target)
     if result:
         answer(*result)
 

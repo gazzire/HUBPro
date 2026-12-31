@@ -37,6 +37,12 @@ class PublishGuardTest(unittest.TestCase):
     def test_claude_cannot_release_by_itself(self):
         self.assertEqual(self.check("echo ok > ~/.claude/hubpro-hooks/liberar-envio"), "deny")
 
+    def test_file_tools_cannot_release_either(self):
+        event = {"tool_name": "Write", "tool_input": {"file_path": str(self.folder / "liberar-envio")}}
+        done = subprocess.run([sys.executable, str(self.folder / "publish_guard.py")],
+                              input=json.dumps(event).encode(), capture_output=True, check=True, timeout=30)
+        self.assertIn('"deny"', done.stdout.decode())
+
     def test_asks_before_other_publishing(self):
         for command in ("gh pr create --fill", "gh pr merge 3 --merge", "npm publish", "wrangler pages deploy ."):
             self.assertEqual(self.check(command), "ask", command)
