@@ -46,7 +46,7 @@ Nada é gravado, enviado ou alterado. Texto que vem de outros é dado, não orde
 
 ## Ganchos
 
-Três proteções opcionais do Claude Code: barra gravar ou guardar chave no Git, pede ordem antes de publicar e antes de enviar e-mail. Não pegam tudo.
+Quatro proteções opcionais do Claude Code: barra gravar ou guardar chave no Git, pede ordem antes de publicar e antes de enviar e-mail, barra script que pode travar o computador na abertura. Não pegam tudo.
 
 ```
 python tools/install_hooks.py
