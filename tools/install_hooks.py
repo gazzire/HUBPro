@@ -18,6 +18,7 @@ MATCHERS = {
     "publish_guard.py": "Write|Edit|Bash|PowerShell",
     "email_guard.py": "Bash|PowerShell|mcp__.*",
     "freeze_guard.py": "Write|Edit",
+    "destroy_guard.py": "Bash|PowerShell",
 }
 
 

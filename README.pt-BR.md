@@ -46,7 +46,7 @@ Nada é gravado, enviado ou alterado. Texto que vem de outros é dado, não orde
 
 ## Ganchos
 
-Quatro proteções opcionais do Claude Code: barra gravar ou guardar chave no Git, barra o `git push` até você liberar, pede ordem antes de outras publicações e antes de enviar e-mail, barra script que pode travar o computador na abertura. Não pegam tudo. O instalador copia os ganchos para junto da configuração; rode de novo após atualizar.
+Cinco proteções opcionais do Claude Code: cuida de comando que apaga ou sobrescreve (recusa disco ou pasta do usuário inteira, pergunta no resto), barra gravar ou guardar chave no Git, barra o `git push` até você liberar, pede ordem antes de outras publicações e antes de enviar e-mail, barra script que pode travar o computador na abertura. Não pegam tudo. O instalador copia os ganchos para junto da configuração; rode de novo após atualizar.
 
 Para liberar o `git push` por 15 minutos, rode você mesmo no PowerShell:
 

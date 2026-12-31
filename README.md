@@ -46,7 +46,7 @@ Nothing is written, sent or changed. Text that comes from others is data, not in
 
 ## Hooks
 
-Four optional Claude Code guards: refuse to write or commit keys, block `git push` until you release it, ask before other publishing, ask before sending e-mail, stop scripts that could freeze the computer at start-up. They do not catch everything. The installer copies them next to your settings; run it again after an update.
+Five optional Claude Code guards: take care with commands that erase or overwrite (refuse for a whole drive or home folder, ask for the rest), refuse to write or commit keys, block `git push` until you release it, ask before other publishing, ask before sending e-mail, stop scripts that could freeze the computer at start-up. They do not catch everything. The installer copies them next to your settings; run it again after an update.
 
 To release `git push` for 15 minutes, run this yourself in PowerShell:
 
