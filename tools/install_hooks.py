@@ -2,6 +2,9 @@
 
     python tools/install_hooks.py            # ~/.claude/settings.json
     python tools/install_hooks.py --remove
+
+The hooks are copied next to the settings file, so moving this folder or
+changing its branch does not break them.
 """
 import argparse
 import json
@@ -23,14 +26,20 @@ def ours(entry):
                for hook in entry.get("hooks", []) for name in MATCHERS)
 
 
-def update(settings, remove=False):
+def copy_hooks(folder):
+    folder.mkdir(parents=True, exist_ok=True)
+    for source in HOOKS.glob("*.py"):
+        shutil.copy(source, folder / source.name)
+
+
+def update(settings, remove=False, folder=HOOKS):
     """Replace our entries and keep every other one."""
     hooks = settings.setdefault("hooks", {})
     entries = [e for e in hooks.get("PreToolUse", []) if not ours(e)]
     if not remove:
         python = pathlib.Path(sys.executable).as_posix()
         for name, matcher in MATCHERS.items():
-            command = f'"{python}" "{(HOOKS / name).as_posix()}"'
+            command = f'"{python}" "{(folder / name).as_posix()}"'
             entries.append({"matcher": matcher,
                             "hooks": [{"type": "command", "command": command, "timeout": 60}]})
     if entries:
@@ -53,7 +62,10 @@ def main():
         settings = json.loads(args.settings.read_text(encoding="utf-8-sig"))
         shutil.copy(args.settings, str(args.settings) + ".bak")
     args.settings.parent.mkdir(parents=True, exist_ok=True)
-    args.settings.write_text(json.dumps(update(settings, args.remove), indent=2) + "\n", encoding="utf-8")
+    folder = args.settings.resolve().parent / "hubpro-hooks"
+    if not args.remove:
+        copy_hooks(folder)
+    args.settings.write_text(json.dumps(update(settings, args.remove, folder), indent=2) + "\n", encoding="utf-8")
     print(("Removed from " if args.remove else "Installed in ") + str(args.settings))
 
 
