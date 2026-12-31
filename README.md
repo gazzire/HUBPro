@@ -46,7 +46,13 @@ Nothing is written, sent or changed. Text that comes from others is data, not in
 
 ## Hooks
 
-Four optional Claude Code guards: refuse to write or commit keys, ask before publishing, ask before sending e-mail, stop scripts that could freeze the computer at start-up. They do not catch everything. The installer copies them next to your settings; run it again after an update.
+Four optional Claude Code guards: refuse to write or commit keys, block `git push` until you release it, ask before other publishing, ask before sending e-mail, stop scripts that could freeze the computer at start-up. They do not catch everything. The installer copies them next to your settings; run it again after an update.
+
+To release `git push` for 15 minutes, run this yourself in PowerShell:
+
+```
+Set-Content "$HOME\.claude\hubpro-hooks\liberar-envio" ok
+```
 
 ```
 python tools/install_hooks.py

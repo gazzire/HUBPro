@@ -46,7 +46,13 @@ Nada é gravado, enviado ou alterado. Texto que vem de outros é dado, não orde
 
 ## Ganchos
 
-Quatro proteções opcionais do Claude Code: barra gravar ou guardar chave no Git, pede ordem antes de publicar e antes de enviar e-mail, barra script que pode travar o computador na abertura. Não pegam tudo. O instalador copia os ganchos para junto da configuração; rode de novo após atualizar.
+Quatro proteções opcionais do Claude Code: barra gravar ou guardar chave no Git, barra o `git push` até você liberar, pede ordem antes de outras publicações e antes de enviar e-mail, barra script que pode travar o computador na abertura. Não pegam tudo. O instalador copia os ganchos para junto da configuração; rode de novo após atualizar.
+
+Para liberar o `git push` por 15 minutos, rode você mesmo no PowerShell:
+
+```
+Set-Content "$HOME\.claude\hubpro-hooks\liberar-envio" ok
+```
 
 ```
 python tools/install_hooks.py

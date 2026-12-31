@@ -15,7 +15,7 @@ import sys
 HOOKS = pathlib.Path(__file__).resolve().parent.parent / "hooks"
 MATCHERS = {
     "secret_guard.py": "Write|Edit|NotebookEdit|Bash|PowerShell",
-    "publish_guard.py": "Bash|PowerShell",
+    "publish_guard.py": "Write|Edit|Bash|PowerShell",
     "email_guard.py": "Bash|PowerShell|mcp__.*",
     "freeze_guard.py": "Write|Edit",
 }
