@@ -1,3 +1,5 @@
+![HUBPro](capa-hubpro-animado.gif)
+
 # HUBPro
 
 **HUBPro: a tool that gives Claude new powers.**
