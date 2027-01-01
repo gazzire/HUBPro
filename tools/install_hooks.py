@@ -1,6 +1,7 @@
 """Turn the HUBPro hooks on or off in a Claude Code settings file.
 
     python tools/install_hooks.py            # ~/.claude/settings.json
+    python tools/install_hooks.py --coauthor   # also require the Claude co-author line
     python tools/install_hooks.py --remove
 
 The hooks are copied next to the settings file, so moving this folder or
@@ -20,11 +21,13 @@ MATCHERS = {
     "freeze_guard.py": "Write|Edit",
     "folder_guard.py": "Write|Edit|NotebookEdit|Bash|PowerShell",
 }
+# Only with --coauthor; once on, a new install keeps it.
+OPTIONAL = {"coauthor_guard.py": "Write|Edit|NotebookEdit|Bash|PowerShell"}
 
 
-def ours(entry):
+def ours(entry, names=(*MATCHERS, *OPTIONAL)):
     return any(name in hook.get("command", "") and "hooks" in hook.get("command", "")
-               for hook in entry.get("hooks", []) for name in MATCHERS)
+               for hook in entry.get("hooks", []) for name in names)
 
 
 def copy_hooks(folder):
@@ -33,13 +36,18 @@ def copy_hooks(folder):
         shutil.copy(source, folder / source.name)
 
 
-def update(settings, remove=False, folder=HOOKS):
+def update(settings, remove=False, folder=HOOKS, coauthor=False):
     """Replace our entries and keep every other one."""
     hooks = settings.setdefault("hooks", {})
-    entries = [e for e in hooks.get("PreToolUse", []) if not ours(e)]
+    before = hooks.get("PreToolUse", [])
+    entries = [e for e in before if not ours(e)]
     if not remove:
         python = pathlib.Path(sys.executable).as_posix()
-        for name, matcher in MATCHERS.items():
+        wanted = dict(MATCHERS)
+        for name, matcher in OPTIONAL.items():
+            if coauthor or any(ours(e, (name,)) for e in before):
+                wanted[name] = matcher
+        for name, matcher in wanted.items():
             command = f'"{python}" "{(folder / name).as_posix()}"'
             entries.append({"matcher": matcher,
                             "hooks": [{"type": "command", "command": command, "timeout": 60}]})
@@ -57,6 +65,7 @@ def main():
     parser.add_argument("--settings", type=pathlib.Path,
                         default=pathlib.Path.home() / ".claude" / "settings.json")
     parser.add_argument("--remove", action="store_true")
+    parser.add_argument("--coauthor", action="store_true")
     args = parser.parse_args()
     settings = {}
     if args.settings.exists():
@@ -66,7 +75,7 @@ def main():
     folder = args.settings.resolve().parent / "hubpro-hooks"
     if not args.remove:
         copy_hooks(folder)
-    args.settings.write_text(json.dumps(update(settings, args.remove, folder), indent=2) + "\n", encoding="utf-8")
+    args.settings.write_text(json.dumps(update(settings, args.remove, folder, args.coauthor), indent=2) + "\n", encoding="utf-8")
     print(("Removed from " if args.remove else "Installed in ") + str(args.settings))
 
 
