@@ -20,6 +20,14 @@ class InstallTest(unittest.TestCase):
         update(settings, remove=True)
         self.assertEqual(settings, {"theme": "auto", "hooks": {"PreToolUse": [OTHER]}})
 
+    def test_coauthor_hook_only_when_asked_and_then_kept(self):
+        settings = update({})
+        self.assertNotIn("coauthor_guard", json.dumps(settings))
+        update(update(settings, coauthor=True))
+        self.assertEqual(json.dumps(settings).count("coauthor_guard"), 1)
+        update(settings, remove=True)
+        self.assertEqual(settings, {})
+
     def test_remove_on_empty_settings_adds_nothing(self):
         self.assertEqual(update({}, remove=True), {})
 
