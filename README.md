@@ -59,6 +59,20 @@ python tools/install_hooks.py
 python tools/install_hooks.py --remove
 ```
 
+### Co-author line (optional)
+
+Blocks a commit made through Claude Code, and `gh pr merge`, when `Co-authored-by: Claude <noreply@anthropic.com>` is missing (it counts for GitHub's Pair Extraordinaire). Commits you type yourself are not checked. It is off unless you ask:
+
+```
+python tools/install_hooks.py --coauthor
+```
+
+To release it for 15 minutes, run this yourself in PowerShell:
+
+```
+Set-Content "$HOME\.claude\hubpro-hooks\liberar-sem-coautoria" ok
+```
+
 ## Skill: proof before "done"
 
 [`skills/provar`](skills/provar/SKILL.md) (in Portuguese) makes the assistant compare each claim with proof. Copy the folder to `~/.claude/skills`.

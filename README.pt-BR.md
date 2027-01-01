@@ -59,6 +59,20 @@ python tools/install_hooks.py
 python tools/install_hooks.py --remove
 ```
 
+### Linha de coautoria (opcional)
+
+Barra o commit feito pelo Claude Code, e o `gh pr merge`, quando falta `Co-authored-by: Claude <noreply@anthropic.com>` (conta para o Pair Extraordinaire do GitHub). Commit digitado por você não é conferido. Só liga se você pedir:
+
+```
+python tools/install_hooks.py --coauthor
+```
+
+Para liberar por 15 minutos, rode você mesmo no PowerShell:
+
+```
+Set-Content "$HOME\.claude\hubpro-hooks\liberar-sem-coautoria" ok
+```
+
 ## Habilidade: prova antes do "pronto"
 
 [`skills/provar`](skills/provar/SKILL.md) faz o assistente comparar cada afirmação com a prova. Copie a pasta para `~/.claude/skills`.
