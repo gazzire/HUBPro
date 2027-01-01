@@ -1,3 +1,4 @@
+import json
 import pathlib
 import sys
 import tempfile
@@ -52,6 +53,19 @@ class Guard(unittest.TestCase):
         self.ok("git log --grep commit")
         self.ok('rg "git commit" .')
         self.ok("git commit-tree abc")
+
+    def test_merge(self):
+        good = json.dumps({"commits": [{"messageHeadline": "a", "messageBody": L}]})
+        bad = json.dumps({"commits": [{"messageHeadline": "a", "messageBody": ""}]})
+        with mock.patch.object(guard, "run", return_value=good) as run:
+            self.ok("gh pr merge 7 --merge -R o/r")
+            self.assertEqual(run.call_args[0][0], ["gh", "pr", "view", "7", "--repo", "o/r", "--json", "commits"])
+        for output in (bad, None):
+            with mock.patch.object(guard, "run", return_value=output):
+                self.no("gh pr merge 7 --merge")
+        self.no("gh pr merge 7 --squash")
+        self.ok(f'gh pr merge 7 --squash --body "x\n\n{L}"')
+        self.no("gh api repos/o/r/pulls/7/merge -X PUT")
 
     def test_release(self):
         self.released.return_value = True

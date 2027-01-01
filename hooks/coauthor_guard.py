@@ -1,8 +1,9 @@
-"""PreToolUse hook: every commit must carry the Claude co-author line.
+"""PreToolUse hook: every commit and PR merge must carry the Claude co-author line.
 
 This is what counts for GitHub's "Pair Extraordinaire". The person can release
 it for a short time by writing the file "liberar-sem-coautoria" next to this hook.
 """
+import json
 import pathlib
 import re
 import subprocess
@@ -20,6 +21,10 @@ PLACED = r"(?:\n[ \t]*\n|(?:\s-m|--message)[ =]*[\"']|--trailer[ =]+[\"']?)" + F
 START = r"(?:^|[;&|\n({]|\bthen\b|\bdo\b)[ \t]*(?:\w+=\S+[ \t]+)*"
 OPTS = r"(?:[ \t]+-[Cc][ \t]+(?:\"[^\"]*\"|'[^']*'|\S+))*"
 COMMIT = START + r"git(?:\.exe)?" + OPTS + r"[ \t]+commit(?![\w-])"
+MERGE = START + r"gh(?:\.exe)?[ \t]+pr[ \t]+merge(?![\w-])([^;&|\n]*)"
+API_MERGE = r"\bgh\s+api\b[^\n]*(?:pulls/\d+/merge|mergePullRequest)"
+VALUE_FLAGS = {"-b", "--body", "-F", "--body-file", "-t", "--subject", "-A",
+               "--author-email", "--match-head-commit", "-R", "--repo"}
 HOW = f"End the message with a blank line and exactly one line: {LINE}"
 
 
@@ -85,12 +90,53 @@ def check_commit(command, cwd):
     return "Commit without the co-author line. " + HOW
 
 
+def check_merge(command, arguments, cwd):
+    tokens = [unquote(t) for t in re.findall(r"\"[^\"]*\"|'[^']*'|\S+", arguments)]
+    where = folder(command, cwd)
+    if {"--squash", "-s"} & set(tokens):
+        body = command + "\n" + file_text(command, where, "-F|--body-file")
+        if re.search(FOUND, body, re.I):
+            return None
+        return f"Squash merge needs --body ending with a blank line and: {LINE}"
+    view = ["gh", "pr", "view"]
+    skip = False
+    for i, token in enumerate(tokens):
+        if skip:
+            skip = False
+        elif token in VALUE_FLAGS:
+            skip = True
+            if token in ("-R", "--repo") and i + 1 < len(tokens):
+                view += ["--repo", tokens[i + 1]]
+        elif not token.startswith("-") and len(view) < 20:
+            view.insert(3, token)
+    output = run(view + ["--json", "commits"], where)
+    try:
+        commits = json.loads(output)["commits"]
+    except (TypeError, ValueError, KeyError):
+        return "Could not read the PR commits to check the co-author line, so the merge is blocked."
+    missing = [c.get("messageHeadline", "?") for c in commits
+               if not c.get("messageHeadline", "").startswith("Merge ")
+               and not re.search(FOUND, c.get("messageBody", ""), re.I)]
+    if missing or not commits:
+        return "PR has commits without the co-author line: " + "; ".join(missing[:5])
+    return None
+
+
 def decide(command, cwd=""):
     """Return (decision, reason), or None to let the command run."""
     command = command.replace("\r\n", "\n")
     if RELEASE.name in command.lower():
         return "deny", "HUBPro: only the person may release this. (Só você libera.)"
-    problem = check_commit(command, cwd) if re.search(COMMIT, command) else None
+    problem = None
+    if re.search(COMMIT, command):
+        problem = check_commit(command, cwd)
+    if not problem:
+        for match in re.finditer(MERGE, command):
+            problem = check_merge(command, match[1], cwd)
+            if problem:
+                break
+    if not problem and re.search(API_MERGE, command, re.I):
+        problem = "Merge with 'gh pr merge' so the co-author line can be checked."
     if not problem or released():
         return None
     return "deny", (f"HUBPro: {problem} The person can release it for {MINUTES} minutes by writing "
