@@ -1,4 +1,4 @@
-![HUBPro](capa-hubpro-animado.gif)
+![HUBPro](capa-hubpro-grande.gif)
 
 # HUBPro
 
